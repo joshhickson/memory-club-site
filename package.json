@@ -1,0 +1,27 @@
+{
+  "name": "memory-club-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small static website for a student memory club",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "eleventy --serve --quiet",
+    "build": "node scripts/clean.mjs && eleventy --quiet",
+    "test": "node --test scripts/settings.test.mjs",
+    "check": "npm run build && node scripts/check.mjs",
+    "check:launch": "node scripts/ready-to-launch.mjs",
+    "screenshots": "npm run build && node scripts/screenshots.mjs",
+    "social-image": "npm run build && node scripts/social-image.mjs"
+  },
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "js-yaml": "^5.6.1"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1",
+    "playwright": "^1.66.1"
+  }
+}

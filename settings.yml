@@ -1,0 +1,55 @@
+# ─────────────────────────────────────────────────────────────
+#  CLUB SETTINGS: the one file for facts that may change
+# ─────────────────────────────────────────────────────────────
+#  * Change only what is between the quotation marks.
+#  * Leave "" (empty) for anything not decided. The site will say
+#    "To be announced".
+#  * Lines that start with # are notes. The site ignores them.
+
+# The club's name, everywhere on the site.
+name: "Memory Club"
+
+# Shown after the name in the page title, header and social cards.
+# Once the club is chartered, change this to "" to remove the label.
+status_label: "Interest Group"
+
+# The big line on the home page, and the sentence under it.
+tagline: "One technique per meeting. Bring your notes."
+description: "Learn memory techniques used by memory athletes, plus the study habits with the strongest research behind them, and apply them to your own classes."
+
+# Shown at the bottom of every page.
+disclaimer: "Student-run club; not an official Sierra College website."
+
+# Where people can reach the club. Use a club address, not a personal one.
+contact_email: ""
+
+# The full link to the sign-up form. It must start with https://
+join_link: ""
+
+# The site's full web address, for example
+# "https://example.github.io/memory-club-site/" or "https://example.org/".
+# If this is empty, publishing uses the address GitHub gives the site.
+address: ""
+
+# Keep this false until the club is ready to be public. While it is false,
+# search engines are told to stay away and the publish button refuses to run.
+launched: false
+
+# The usual time and place, once they are known.
+usual_meeting:
+  day: ""
+  time: ""
+  room: ""
+
+# One block per meeting. To add the first one, delete the [] below, then copy
+# the example under it without the # marks. Keep the spaces at the start.
+# Only the date is required. It goes year-month-day.
+#   technique: a file name from content/techniques, without .md
+#   slides: the name of a file in content/slides, or a link
+meetings: []
+#  - date: "2027-02-28"
+#    time: "3:00 to 3:50 pm"
+#    room: ""
+#    topic: "What the meeting is about"
+#    technique: "link-method"
+#    slides: ""
