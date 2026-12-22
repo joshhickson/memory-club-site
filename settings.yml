@@ -33,7 +33,7 @@ address: "https://memoryclub.org/"
 
 # Keep this false until the club is ready to be public. While it is false,
 # search engines are told to stay away and the publish button refuses to run.
-launched: false
+launched: true
 
 # The usual time and place, once they are known.
 usual_meeting:
