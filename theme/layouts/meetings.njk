@@ -1,0 +1,28 @@
+---
+layout: base.njk
+---
+{% macro row(m) %}
+<li data-date="{{ m.date }}"><h3>{{ m.date | niceDate }}</h3>
+<p>Time: {{ (m.time or club.usual_meeting.time) | tba }}</p>
+<p>Room: {{ (m.room or club.usual_meeting.room) | tba }}</p>
+{% if m.topic %}<p>Topic: {{ m.topic }}</p>{% endif %}
+{% if m.technique or m.slides %}<p class="links">
+{% set t = collections.techniques | bySlug(m.technique) %}{% if t %}<a href="{{ t.url }}">{{ t.data.title }}</a>{% endif %}
+{% if m.slides %}<a href="{{ m.slides }}">Slides<span class="vh"> for {{ m.date | niceDate }}</span></a>{% endif %}</p>{% endif %}</li>
+{% endmacro %}
+<div class="wrap page">
+<h1>{{ title }}</h1>
+{% include "notice.njk" %}
+<div class="prose">{{ content | safe }}</div>
+<dl class="facts usual">
+<div><dt>Usual day</dt><dd>{{ club.usual_meeting.day | tba }}</dd></div>
+<div><dt>Usual time</dt><dd>{{ club.usual_meeting.time | tba }}</dd></div>
+<div><dt>Usual room</dt><dd>{{ club.usual_meeting.room | tba }}</dd></div>
+</dl>
+<h2>Coming up</h2>
+{% if upcoming.length %}<ul class="schedule">{% for m in upcoming %}{{ row(m) }}{% endfor %}</ul>
+{% else %}<div class="empty">{% include "rooms/link-method.svg" %}<div><p><strong>No meetings are on the calendar yet.</strong></p><p>Dates and rooms will show up here once they’re set. Until then, <a href="/start-here/">try a quick win</a> on your own notes.</p></div></div>{% endif %}
+<h2>Past meetings and slides</h2>
+{% if past.length %}<ul class="schedule">{% for m in past %}{{ row(m) }}{% endfor %}</ul>
+{% else %}<p>Slides will be posted here after the first meeting.</p>{% endif %}
+</div>

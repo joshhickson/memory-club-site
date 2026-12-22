@@ -1,0 +1,8 @@
+<div class="house">
+<svg class="roof" viewBox="0 0 600 90" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M440 60V8h50v70z"/><path d="M0 90 300 2l300 88z"/></svg>
+<ul class="rooms">
+{%- for t in collections.techniques %}
+<li class="room room-{{ t.fileSlug }}"><a href="{{ t.url }}">{% include "rooms/" + t.fileSlug + ".svg" %}<span>{{ t.data.title }}</span></a></li>
+{%- endfor %}
+</ul>
+</div>

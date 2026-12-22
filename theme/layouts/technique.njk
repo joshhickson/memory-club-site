@@ -1,0 +1,16 @@
+---
+layout: base.njk
+---
+<div class="banner room-{{ page.fileSlug }}"><div class="wrap"><h1>{{ title }}</h1>{% include "rooms/" + page.fileSlug + ".svg" %}</div></div>
+<div class="wrap page">
+{% include "notice.njk" %}
+<div class="prose">{{ content | safe }}
+<p><a href="/evidence/#{{ page.fileSlug }}">What the research says about this technique</a></p></div>
+{% set all = collections.techniques %}
+{% for t in all %}{% if t.fileSlug == page.fileSlug %}{% set i = loop.index0 %}{% endif %}{% endfor %}
+{% set prev = all[i - 1] %}{% set next = all[i + 1] %}
+<nav class="doors" aria-label="More techniques">
+{% if prev %}<a class="room-{{ prev.fileSlug }}" href="{{ prev.url }}"><small>Previous room</small> {{ prev.data.title }}</a>{% endif %}
+{% if next %}<a class="room-{{ next.fileSlug }} on" href="{{ next.url }}"><small>Next room</small> {{ next.data.title }}</a>{% endif %}
+</nav>
+</div>

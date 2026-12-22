@@ -1,0 +1,14 @@
+---
+layout: base.njk
+---
+<div class="wrap page sheet-page">
+<div class="sheet-tools">
+<p>This sheet prints on one US Letter page in black and white{% if page.fileSlug == "spacing-tracker" %}, sideways{% endif %}. Use your browser’s Print command.</p>
+<p class="actions"><button class="button" type="button" data-print hidden>Print this page</button> <a href="/templates/{{ page.fileSlug }}.txt">Text version to fill in on a device</a> <a href="/templates/">All templates</a></p>
+</div>
+<article class="sheet sheet-{{ page.fileSlug }}">
+<h1>{{ title }}</h1>
+{{ content | safe }}
+{% if page.fileSlug == "retrieval-card" %}<div class="print-only" aria-hidden="true">{{ content | card | withoutIds | safe }}</div>{% endif %}
+</article>
+</div>

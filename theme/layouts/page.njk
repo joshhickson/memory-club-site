@@ -1,0 +1,14 @@
+---
+layout: base.njk
+---
+<div class="wrap page">
+<h1>{{ title }}</h1>
+{% include "notice.njk" %}
+<div class="prose">{{ content | safe }}</div>
+{% if show == "contact" %}
+<div class="prose">
+<h2 id="contact">How to reach the club</h2>
+{% if club.contact_email %}<p>Email <a href="mailto:{{ club.contact_email }}">{{ club.contact_email }}</a>.</p>{% else %}<p>Contact address: {{ "" | tba }}</p>{% endif %}
+</div>
+{% endif %}
+</div>

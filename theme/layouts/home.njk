@@ -1,0 +1,37 @@
+---
+layout: base.njk
+---
+{% macro details(m) %}
+<dl class="facts">
+<div><dt>Date</dt><dd>{% if m.date %}{{ m.date | niceDate }}{% else %}{{ club.usual_meeting.day | tba }}{% endif %}</dd></div>
+<div><dt>Time</dt><dd>{{ (m.time or club.usual_meeting.time) | tba }}</dd></div>
+<div><dt>Room</dt><dd>{{ (m.room or club.usual_meeting.room) | tba }}</dd></div>
+{% if m.topic %}<div><dt>Topic</dt><dd>{{ m.topic }}</dd></div>{% endif %}
+</dl>
+{% endmacro %}
+<div class="wrap hero">
+<div class="hero-words">
+<h1>{% for s in club.tagline | sentences %}<span>{{ s }}</span> {% endfor %}</h1>
+<p class="lead">{{ club.description }}</p>
+<section class="next" aria-labelledby="next-meeting">
+<h2 id="next-meeting">Next meeting</h2>
+{% for m in upcoming %}<div data-date="{{ m.date }}"{% if not loop.first %} hidden{% endif %}>{{ details(m) }}</div>
+{% endfor %}<div data-none{% if upcoming.length %} hidden{% endif %}>{{ details({}) }}</div>
+<p class="actions"><a class="button" href="/join/">Join the club</a> <a href="/meetings/">See all meetings</a></p>
+</section>
+</div>
+<section class="hero-house" aria-labelledby="house-title">
+{% include "house.njk" %}
+<h2 id="house-title">Ten rooms, ten techniques. Pick a room to look inside.</h2>
+</section>
+</div>
+<section class="wrap wins" aria-labelledby="wins-title">
+<h2 id="wins-title">Three quick wins</h2>
+<p>Try one now. Each takes under 5 minutes.</p>
+<ul class="win-list">
+{%- for w in quickWins %}
+<li><h3><a href="/start-here/#{{ w.id }}">{{ w.title }}</a></h3><p>{{ w.time }}</p></li>
+{%- endfor %}
+</ul>
+</section>
+<section class="wrap page" aria-label="About the club"><div class="prose">{{ content | safe }}</div></section>

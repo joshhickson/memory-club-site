@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{%- set home = page.url == "/" %}
+{%- set pageTitle %}{% if home %}{{ club.fullName }}{% else %}{{ title }} | {{ club.fullName }}{% endif %}{% endset %}
+{%- set about = description or club.description %}
+<title>{{ pageTitle }}</title>
+<meta name="description" content="{{ about }}">
+{% if not club.launched %}<meta name="robots" content="noindex, nofollow">
+{% endif -%}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ club.fullName }}">
+<meta property="og:title" content="{{ pageTitle }}">
+<meta property="og:description" content="{{ about }}">
+<meta name="twitter:card" content="summary_large_image">
+{% if club.address %}<link rel="canonical" href="{{ page.url | absolute }}">
+<meta property="og:url" content="{{ page.url | absolute }}">
+<meta property="og:image" content="{{ '/assets/social.png' | absolute }}">
+<meta property="og:image:alt" content="A drawing of a house cut open to show ten colorful rooms, each with a different object in it.">
+{% endif -%}
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#fff3f1">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1d1026">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+{% macro navLinks(current) -%}
+{% for item in [
+  ["/start-here/", "Start Here"], ["/techniques/", "Techniques"], ["/meetings/", "Meetings"],
+  ["/templates/", "Templates"], ["/evidence/", "Evidence"], ["/about/", "About"],
+  ["/accessibility/", "Accessibility"], ["/join/", "Join"]] %}
+<li><a href="{{ item[0] }}"{% if current == item[0] %} aria-current="page"{% elif item[0] in current %} class="within"{% endif %}>{{ item[1] }}</a></li>
+{%- endfor %}
+{%- endmacro %}
+<header class="top">
+<div class="wrap">
+<a class="brand" href="/"{% if home %} aria-current="page"{% endif %}><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M2 15 16 3l14 12v15H2z" fill="currentColor"/><path d="M7 16h8v5H7zM17 16h8v5h-8zM7 23h8v7H7z" fill="#ffd66b"/><path d="M17 23h8v7h-8z" fill="#f49ab0"/></svg><span>{{ club.name }}{% if club.status_label %} <span class="status"><span aria-hidden="true">–</span> {{ club.status_label }}</span>{% endif %}</span></a>
+<a class="to-menu" href="#menu">Menu</a>
+<nav class="nav" aria-label="Main"><ul>{{ navLinks(page.url) }}</ul></nav>
+</div>
+</header>
+<main id="main" tabindex="-1">
+{{ content | safe }}
+</main>
+<footer class="foot">
+<div class="wrap">
+<nav id="menu" tabindex="-1" aria-label="All pages"><ul><li><a href="/"{% if home %} aria-current="page"{% endif %}>Home</a></li>{{ navLinks(page.url) }}</ul></nav>
+<p>{{ club.disclaimer }}</p>
+<p>This site has no cookies and no trackers.</p>
+</div>
+</footer>
+</body>
+</html>

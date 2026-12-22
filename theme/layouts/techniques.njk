@@ -1,0 +1,12 @@
+---
+layout: base.njk
+---
+<div class="wrap page">
+<h1>{{ title }}</h1>
+<div class="prose">{{ content | safe }}</div>
+<ul class="tech-list">
+{%- for t in collections.techniques %}
+<li><span class="thumb room-{{ t.fileSlug }}">{% include "rooms/" + t.fileSlug + ".svg" %}</span><div><h2><a href="{{ t.url }}">{{ t.data.title }}</a></h2><p>{{ t.data.description }}</p></div></li>
+{%- endfor %}
+</ul>
+</div>
