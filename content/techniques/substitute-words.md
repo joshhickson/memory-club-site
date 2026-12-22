@@ -12,7 +12,7 @@ A new term can sound like noise. Find something familiar inside the sound. Then 
 
 New vocabulary, technical terms and word parts, where you have to connect a sound to a meaning. It helps most when the meaning is something you can picture or act out.
 
-It has limits. Researchers have found that this kind of word image works for only some kinds of material, may not last long on its own, and takes time to set up. [CHECK] So use it to get a stubborn term started, then use [spaced review](/techniques/spaced-review/) to keep it.
+It has limits. Researchers have found that this kind of word image works for only some kinds of material, may not last long on its own, and takes time to set up. So use it to get a stubborn term started, then use [spaced review](/techniques/spaced-review/) to keep it.
 
 ## Worked example: a medical terminology course
 

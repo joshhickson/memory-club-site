@@ -12,7 +12,7 @@ Make a scene that acts out the formula. Then solve a problem with it. The proble
 
 Formulas you must know without looking, in math, chemistry, physics or statistics. It helps when you keep mixing up the parts, the signs or the order.
 
-We know of no studies that directly test memorizing formulas this way in college calculus. [CHECK] Knowing a formula removes one obstacle. Your results still depend on understanding it and practicing with it.
+We know of no studies that directly test memorizing formulas this way in college calculus. Knowing a formula removes one obstacle. Your results still depend on understanding it and practicing with it.
 
 ## Worked example: a first calculus course
 

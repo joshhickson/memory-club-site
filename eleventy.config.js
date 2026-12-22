@@ -10,6 +10,10 @@ function prepare(content, data) {
   let text = fillNames(content)
     .replace(/^\s*# .*\n/, "") // the layout already shows the title
     .replaceAll("[CHECK]", '<mark class="check">[CHECK]</mark>');
+  // On the Evidence page, each technique's entry gets an address, so technique pages can link straight to it.
+  if (data.page.inputPath.endsWith("/evidence.md")) {
+    text = text.replace(/^(?=\*\*\[[^\]]+\]\(\/techniques\/([\w-]+)\/\))/gm, '<span id="$1"></span>');
+  }
   if (data.page.inputPath.includes("/templates/")) {
     text = text
       .replace(/^( *)_{4,} *$/gm, '$1<span class="line"></span>')

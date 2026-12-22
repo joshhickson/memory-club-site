@@ -12,7 +12,7 @@ Review a little on several days instead of a lot on one day. Each time, recall f
 
 Anything you'll still need next week, at the midterm or in the next course. You can add it to every other technique on this site.
 
-Spreading study out over time has strong research behind it, including studies in real classrooms. [CHECK]
+Spreading study out over time has strong research behind it, including studies in real classrooms.
 
 ## Worked example: a Spanish course
 

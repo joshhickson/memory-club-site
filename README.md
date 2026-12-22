@@ -47,10 +47,10 @@ A red X means nothing was published, and the old site is still up. Click the run
 
 1. Finish the words. No page may contain `[CHECK]` or `[Placeholder`, and no page may say `placeholder: true` at the top. Publishing stops if one does.
 2. Read `QUESTIONS.md` and settle what's open.
-3. In `settings.yml`, fill in `join_link` and `contact_email`. Leave `address` empty.
+3. In `settings.yml`, fill in `join_link` and `contact_email`. `address` is already set to the club's domain. If you won't use that domain, make it `""`.
 4. In **Settings → General → Danger Zone**, change the repository's visibility to public. GitHub's free plan needs this for a website.
 5. In **Settings → Pages**, under "Build and deployment", set **Source** to **GitHub Actions**.
-6. If the club has its own domain, enter it under **Custom domain** on the same page and follow GitHub's instructions. Wait until it says the check passed.
+6. If the club has its own domain, enter it under **Custom domain** on the same page and click **Save**. Only then change the domain's DNS records, using the table in `DOMAIN.md`. Wait until GitHub says the check passed, then turn on **Enforce HTTPS**.
 7. In `settings.yml`, change `launched: false` to `launched: true`.
 8. Follow [Publish a change](#publish-a-change).
 9. Open the site on a phone and a computer, and try the join link.

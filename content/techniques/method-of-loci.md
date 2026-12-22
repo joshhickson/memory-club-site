@@ -12,7 +12,7 @@ Choose a place you know well. Leave one idea at each stop. To remember them, go 
 
 Longer ordered lists, the points of a speech, or the parts of a topic you want to keep together. You can use a different place for each unit, which is one way to keep the units apart.
 
-Memory athletes use this method. [CHECK] In studies, training with it helped beginners recall lists of words. [CHECK] Many of those studies used word lists and had weaknesses in how they were run, so they tell us less about real coursework. [CHECK]
+Memory athletes use this method. In studies, training with it helped beginners recall lists of words. Many of those studies used word lists and had weaknesses in how they were run, so they tell us less about real coursework.
 
 ## Worked example: a health sciences course
 

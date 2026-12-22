@@ -12,7 +12,7 @@ Put the notes away and try to answer. Then check. That is the whole method.
 
 Almost anything you need to know without your notes: terms, steps, explanations or formulas. It also shows you what you don't know yet, while there's still time to fix it.
 
-It is one of the study habits with the strongest research behind it. In studies, people who tested themselves usually remembered more later than people who spent the time rereading. [CHECK]
+It is one of the study habits with the strongest research behind it. In studies, people who tested themselves usually remembered more later than people who spent the time rereading. The benefit is less certain for math.
 
 ## Worked example: an introductory psychology course
 

@@ -1,77 +1,46 @@
 ---
 title: Evidence
-description: What research supports, how strong it is, and its limits.
-placeholder: true
+description: What research says about each technique, how strong it is, and where it runs out.
 ---
-This page covers what research supports, how strong it is, and where its limits are.
 
-## Link Method
+# Evidence
 
-- **What research supports:** [Placeholder]
-- **How strong it is:** [Placeholder]
-- **Limits:** [Placeholder]
-- **Source:** [Placeholder]
+Some of these techniques have been tested many times. Others have only a few small studies behind them. This page says which is which.
 
-## Peg System
+We don't promise grades. Most of these studies measured how much people remembered, not how they did in a course.
 
-- **What research supports:** [Placeholder]
-- **How strong it is:** [Placeholder]
-- **Limits:** [Placeholder]
-- **Source:** [Placeholder]
+## Strong evidence
 
-## Method of Loci
+**[Retrieval practice](/techniques/retrieval-practice/).** Across many studies, including real classrooms, students who tested themselves usually remembered more later than students who reread. The benefit is less certain for math. [Review of classroom studies](https://doi.org/10.1037/bul0000309) · [Review of math studies](https://doi.org/10.1007/s10648-025-10035-1)
 
-- **What research supports:** [Placeholder]
-- **How strong it is:** [Placeholder]
-- **Limits:** [Placeholder]
-- **Source:** [Placeholder]
+**[Spaced review](/techniques/spaced-review/).** Studies in real classrooms find that spaced review usually leads to better memory than cramming the same material. No single schedule is best. Our 1, 3 and 7 days are a handy starting point. [Review of classroom studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC12189222/)
 
-## Retrieval Practice
+## Good evidence for some uses
 
-- **What research supports:** [Placeholder]
-- **How strong it is:** [Placeholder]
-- **Limits:** [Placeholder]
-- **Source:** [Placeholder]
+**[Interleaving](/techniques/interleaving/).** In studies of math and physics classes, students who mixed their practice did better on later tests. It takes longer and feels harder. For learning lists of words, mixing can hurt. [College physics study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8589969/) · [Seventh-grade math study](https://files.eric.ed.gov/fulltext/ED595322.pdf) · [Review](https://doi.org/10.1037/bul0000209)
 
-## Spaced Review
+**[Method of loci](/techniques/method-of-loci/).** Studies generally find that it helps people recall lists in order. Many of the studies are small or have weaknesses, so the true size of the benefit is unclear. [Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12514325/)
 
-- **What research supports:** [Placeholder]
-- **How strong it is:** [Placeholder]
-- **Limits:** [Placeholder]
-- **Source:** [Placeholder]
+**[Names and faces](/techniques/names-and-faces/).** In an experiment at a real party, people who practiced recalling names remembered more of them one to three days later. Making a picture for each name did not help there, though it has helped in some lab studies. [Party study](https://doi.org/10.1002/acp.1115)
 
-## Substitute Words
+## Mixed or limited evidence
 
-- **What research supports:** [Placeholder]
-- **How strong it is:** [Placeholder]
-- **Limits:** [Placeholder]
-- **Source:** [Placeholder]
+**[Substitute words](/techniques/substitute-words/).** They can help you learn new vocabulary at first, but the memory may fade quickly without more practice. [Review of ten study techniques](https://doi.org/10.1177/1529100612453266)
 
-## Formula Images
+**[Peg system](/techniques/peg-system/).** In a study of college students, pegs and memory palaces worked best for recalling words in the right order. There are few studies, and most are old. [Study summary](https://profiles.wustl.edu/en/publications/the-effectiveness-of-four-mnemonics-in-ordering-recall/)
 
-- **What research supports:** [Placeholder]
-- **How strong it is:** [Placeholder]
-- **Limits:** [Placeholder]
-- **Source:** [Placeholder]
+**[Link method](/techniques/link-method/).** In one small study, college students who turned word lists into stories later remembered far more of the words. We need more than one small study to be sure. [Story study](https://doi.org/10.3758/BF03332778)
 
-## Names and Faces
+**[Chunking](/techniques/chunking/).** In lab studies, people remembered word lists much better when the words were organized into meaningful categories. We found little research on teaching it as a study habit. [Word list study](https://doi.org/10.1016/S0022-5371%2869%2980124-6)
 
-- **What research supports:** [Placeholder]
-- **How strong it is:** [Placeholder]
-- **Limits:** [Placeholder]
-- **Source:** [Placeholder]
+## No direct evidence yet
 
-## Chunking
+**[Formula images](/techniques/formula-images/).** We found no studies that test pictures for formulas in college math. Spreading out practice has better support: in a college precalculus course, it helped students remember the math into the next course. [Precalculus study](https://doi.org/10.1007/s10648-019-09489-x)
 
-- **What research supports:** [Placeholder]
-- **How strong it is:** [Placeholder]
-- **Limits:** [Placeholder]
-- **Source:** [Placeholder]
+## If you don't see mental pictures
 
-## Interleaving
+You don't need vivid pictures. In one study of word pairs, people who see few or no mental images benefited just as much from being told to imagine the two things together. [Imagery study](https://doi.org/10.3758/s13421-022-01347-6)
 
-- **What research supports:** [Placeholder]
-- **How strong it is:** [Placeholder]
-- **Limits:** [Placeholder]
-- **Source:** [Placeholder]
+## How we chose these sources
 
+We looked for original studies and reviews, not news stories. We read some in full and others only as summaries. "We found no studies" means we looked and didn't find any. It doesn't prove there are none.

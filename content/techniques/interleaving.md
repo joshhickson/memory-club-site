@@ -10,9 +10,9 @@ Homework sections often use one method at a time, so you know what to do before 
 
 ## What it's for
 
-Courses where you solve problems and have to pick the method: math, statistics, physics, chemistry or accounting. It also helps with things that look alike, such as art styles or types of rock.
+Courses where you solve problems and have to pick the method: math, statistics, physics, chemistry or accounting. It also helps with things that look alike, such as art styles.
 
-In one large study, seventh-grade math students who did mixed practice scored higher on a later test than students who did one type at a time. [CHECK] College courses may differ, so try it and see how it works for you.
+In one large study, seventh-grade math students who did mixed practice scored higher on a later test than students who did one type at a time. A study in a college physics course also found a benefit.
 
 ## Worked example: an introductory statistics course
 
@@ -55,7 +55,7 @@ Suppose you called B a proportion. The arithmetic isn't the problem. You need to
 - **Mixing too soon.** If you can't do a problem type by itself, mixing only adds confusion.
 - **Mixing things nobody confuses.** Calculus with Spanish verbs is variety. It doesn't teach you to choose between methods.
 - **Keeping the labels.** If the page says "Section 7.2," you haven't had to choose.
-- **Quitting because it feels slower.** You may make more mistakes than in one-type practice. [CHECK] Use them to find the clues you're missing.
+- **Quitting because it feels slower.** You may make more mistakes than in one-type practice. Use them to find the clues you're missing.
 - **Checking only the final answer.** Always check whether you picked the right method.
 
 ## Without pictures

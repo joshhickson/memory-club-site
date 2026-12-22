@@ -45,7 +45,7 @@ This is the [link method](/techniques/link-method/).
 
 The marks are the useful part. They show you what to study next, so you don't spend time on what you already know.
 
-Testing yourself is one of the study habits with the strongest research behind it, and it tends to help later recall more than rereading does. [CHECK]
+Testing yourself is one of the study habits with the strongest research behind it, and it tends to help later recall more than rereading does.
 
 **Without writing:** record yourself talking through the page, then play it back while you check your notes.
 
@@ -61,7 +61,7 @@ Take the page you just used. Put three short reviews in your calendar or phone:
 
 At each one, close your notes and recall first. Then check. Five minutes is enough.
 
-Spreading reviews over several days also has strong research behind it. [CHECK]
+Spreading reviews over several days also has strong research behind it.
 
 This is [spaced review](/techniques/spaced-review/).
 
@@ -76,4 +76,4 @@ Pick one. Use it on your own class material for a week before you add another.
 
 ## What these techniques can and can't do
 
-They can help you hold on to facts, terms, steps and formulas. [CHECK] They don't replace understanding the ideas, doing the assigned problems or going to class. We don't promise grades.
+They can help you hold on to facts, terms and lists. Pictures for formulas haven't been tested in studies we know of. They don't replace understanding the ideas, doing the assigned problems or going to class. We don't promise grades.

@@ -31,7 +31,7 @@ On the way out, you go over the three names once more. That night, you try them 
 3. **Notice one lasting thing.** Try a voice, a smile, a way of moving or something they told you. Clothes and hair can change by next week.
 4. **Find a hook.** What does the name sound like or remind you of? You may already know someone with that name.
 5. **Join the two** in one quick scene.
-6. **Use the name** once in the conversation and once when you say goodbye.
+6. **Use the name** once in the conversation and once when you say goodbye. Recall the name silently a minute or so later.
 7. **Go over it** later that day, the next day and before you meet again.
 
 ## 5-minute practice

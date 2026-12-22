@@ -19,6 +19,9 @@ Choices made while building, by S6a Bricks. None was confirmed by the user unles
 | 11 | S5's text is unchanged except for the items below | Prompt 5 says not to change any claim |
 | 12 | Each template also has a plain text version | The Accessibility page says people can fill templates in as text files |
 
+| 13 | `address` is `https://memoryclub.org/`, the domain the user registered on 2026-12-22 | Publishing now stops if GitHub is set to use any other address. The steps are in `DOMAIN.md` |
+| 14 | The Evidence page uses S4b Door's text word for word. The build adds a hidden link target to each technique's entry | Each technique page links to its own entry |
+
 ## Changes to S5's text
 
 - "Memory Club" on the Accessibility page, and the last line of each template, now come from the settings file, as S5 asked.
@@ -27,3 +30,10 @@ Choices made while building, by S6a Bricks. None was confirmed by the user unles
 - **Shown on the web page but not printed:** the retrieval card's filled-in example and "Better questions" (S5 asked for this), and the exit ticket's note to whoever runs the meeting (my choice, because attendees get that sheet).
 - **Accessibility page:** line breaks were added after the bold "If you…" lines, so they stand on their own as S5 laid them out.
 - **Spacing tracker:** prints sideways, as S5 asked.
+
+**From S4b Door's evidence brief, sections 5 and 6:**
+
+- **Start Here:** "facts, terms, steps and formulas" became "facts, terms and lists", with a line saying pictures for formulas haven't been tested in studies we know of.
+- **Retrieval Practice:** added "The benefit is less certain for math."
+- **Interleaving:** the line about college courses now mentions a college physics study. "Types of rock" was cut.
+- **Names and Faces, step 6:** added recalling the name silently a minute or so later.

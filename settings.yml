@@ -29,7 +29,7 @@ join_link: ""
 # The site's full web address, for example
 # "https://example.github.io/memory-club-site/" or "https://example.org/".
 # If this is empty, publishing uses the address GitHub gives the site.
-address: ""
+address: "https://memoryclub.org/"
 
 # Keep this false until the club is ready to be public. While it is false,
 # search engines are told to stay away and the publish button refuses to run.
