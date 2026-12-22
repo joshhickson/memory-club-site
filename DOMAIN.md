@@ -2,11 +2,15 @@
 
 **Created:** 2026-12-22 · **Updated:** 2026-12-22
 
-The site's address will be `https://memoryclub.org/`. `www.memoryclub.org` will send people there. The domain is registered at GoDaddy until 2027-12-22.
+The site's address is `https://memoryclub.org/`. `www.memoryclub.org` sends people there. The domain is registered at GoDaddy until 2027-12-22.
 
-**Nothing here has been done yet.** Part 1 is safe at any time. Part 2 makes the site public, so it waits for the club's decision to launch.
+**Where it stands (2026-12-22):** the site is live, and all the DNS records below are in place. Two-step sign-in, auto-renew, domain privacy and the domain lock are on. GitHub has verified the domain for the `joshhickson` account.
 
-## Part 1: Protect the domain (now)
+**Still pending when this was written:** the security certificate. GitHub issues it by itself, which can take up to 24 hours. Then turn on **Enforce HTTPS** in the repository's **Settings → Pages**. If there's no certificate after a day, remove the custom domain there and enter it again.
+
+The steps stay here for whoever sets this up again, for example after a move to a club account.
+
+## Part 1: Protect the domain
 
 1. In GoDaddy, turn on two-step sign-in and auto-renew.
 2. Decide where the site's repository will live at launch: a personal account or a GitHub organization for the club. Do the next steps in that account's settings. If the repository moves to another account later, repeat them there.

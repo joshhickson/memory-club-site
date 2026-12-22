@@ -21,6 +21,7 @@ Choices made while building, by S6a Bricks. None was confirmed by the user unles
 
 | 13 | `address` is `https://memoryclub.org/`, the domain the user registered on 2026-12-22 | Publishing now stops if GitHub is set to use any other address. The steps are in `DOMAIN.md` |
 | 14 | The Evidence page uses S4b Door's text word for word. The build adds a hidden link target to each technique's entry | Each technique page links to its own entry |
+| 15 | Launched on 2026-12-22, before S6b Fix's check | The user asked for it. The repository became public with its history, which shows the committer's name and GitHub's no-reply address |
 
 ## Changes to S5's text
 
