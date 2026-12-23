@@ -10,7 +10,7 @@ Twelve loose facts are hard to hold. Three groups with a reason behind each give
 
 ## What it's for
 
-Long lists with no order of their own: terms, parts, examples, ions or dates. Chunking is also a good first step before a [link](/techniques/link-method/) or a [palace](/techniques/method-of-loci/).
+Long lists with no order of their own: terms, parts, examples, ions or dates. Chunking is also a good first step before you use the [link method](/techniques/link-method/) (a chain of small scenes) or the [method of loci](/techniques/method-of-loci/) (a route through a place you know).
 
 ## Worked example: a general chemistry course
 
@@ -66,7 +66,7 @@ Before you start, ask your instructor whether an ion chart is provided on exams.
 - **Grouping by first letter.** It can help you list things, but it tells you nothing about them. Look for meaning first.
 - **Groups that are too big.** A group of nine is another long list. Split it.
 - **A "miscellaneous" pile.** Ask what makes each odd item odd. That can be its label.
-- **Stretching a rule too far.** Check where a pattern stops working. The -ate and -ite rule helps with names and oxygen, but it doesn't tell you the charge.
+- **Stretching a rule too far.** Check where a pattern stops working. The -ate and -ite rule says the two charges in a pair match, but you still have to learn what that charge is.
 - **Copying someone else's groups.** The sorting is where you do the thinking. Do it yourself, then compare.
 
 ## Without pictures

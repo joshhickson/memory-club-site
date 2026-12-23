@@ -1,16 +1,16 @@
 ---
 title: Peg Sheet
 order: 2
-description: A printable sheet with ten number pegs and space for one numbered list.
+description: Ten number pegs, with space for one numbered list.
 ---
 
 # Peg Sheet
 
-**Use it with:** [Peg System](/techniques/peg-system/)
+**Use it with:** the [peg system](/techniques/peg-system/). A peg is an object that stands for a number, so you can find any item on a list by its number.
 
 **How to use it**
 
-1. Choose the shape pegs, the sound pegs or your own. Use one set and keep it.
+1. Choose the shape pegs (they look like the number), the sound pegs (they rhyme with it) or your own. Use one set and keep it.
 2. Learn the pegs before you add a list.
 3. Write one item per number and how it meets the peg.
 4. Cover the last two columns and test yourself out of order.

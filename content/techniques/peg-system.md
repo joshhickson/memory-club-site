@@ -29,7 +29,7 @@ Each object looks a little like its number.
 | 9 | Balloon | A round top on a string |
 | 10 | Bat and ball | A stick beside a circle |
 
-If another object comes to mind first, use yours. Then keep it. Changing pegs later is confusing.
+If another object comes to mind first, use yours and stick with it. If you change a peg later, the old object can still come to mind.
 
 ## Worked example: an American government course
 
@@ -81,5 +81,5 @@ You can also use touch. Give each finger a number, and tap that finger while you
 ## When not to use it
 
 - **The numbers mean nothing.** If you never need "item 6," the [link method](/techniques/link-method/) is quicker.
-- **You have many lists.** Ten pegs fill up fast. Use a different [set of places](/techniques/method-of-loci/) for each list.
+- **You have many lists.** Ten pegs fill up fast. Use the [method of loci](/techniques/method-of-loci/) instead, with a different place for each list.
 - **You haven't understood the items yet.** A number and a picture won't explain a law or a theory.

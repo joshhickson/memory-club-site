@@ -56,7 +56,7 @@ The little ′ mark means "this one is changing." The scene also warns you about
 - **Minute 3:** write the formula from memory, and check each symbol.
 - **Minutes 4 and 5:** use it on one short problem from your homework.
 
-Put the formula on a [retrieval card](/templates/retrieval-card/), with the condition on the back.
+Then put the formula on our printable flashcard, the [retrieval card](/templates/retrieval-card/), and write when it applies on the back.
 
 ## Common mistakes
 
@@ -75,6 +75,6 @@ Put the formula on a [retrieval card](/templates/retrieval-card/), with the cond
 
 ## When not to use it
 
-- **You get a formula sheet.** Ask your instructor. If you do, practice choosing and using the formulas.
+- **Your exam comes with a formula sheet.** Ask your instructor whether it does. If so, practice choosing and using the formulas instead.
 - **You can work it out in seconds.** Then it isn't worth a scene.
 - **You don't know what the symbols mean.** Get help with the idea first.

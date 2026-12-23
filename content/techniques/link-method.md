@@ -73,6 +73,6 @@ Build a chain of words. Write one short sentence per link, with a strong verb: "
 
 ## When not to use it
 
-- **You need to jump to item 6.** A chain has to be run from the start. Use the [peg system](/techniques/peg-system/).
-- **The list is long, or you have several that are alike.** Chains can get mixed up. Use the [method of loci](/techniques/method-of-loci/).
+- **You need to jump to item 6.** A chain has to be run from the start. Use the [peg system](/techniques/peg-system/), which gives each number its own object.
+- **The list is long, or you have several that are alike.** Chains can get mixed up. Use the [method of loci](/techniques/method-of-loci/), which puts items along a route you know.
 - **The order comes from a reason you can explain.** If each step causes the next, learn the reason first. You may not need a chain.

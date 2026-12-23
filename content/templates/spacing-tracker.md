@@ -1,20 +1,20 @@
 ---
 title: Spacing Tracker
 order: 5
-description: A printable page for planning reviews 1, 3 and 7 days after you learn something.
+description: Plan short reviews 1, 3 and 7 days after you learn something.
 ---
 
 # Spacing Tracker
 
-**Use it with:** [Spaced Review](/techniques/spaced-review/)
+**Use it with:** [spaced review](/techniques/spaced-review/), which means short reviews spread over several days.
 
 **How to use it**
 
-1. When you learn a set, write its name and today's date.
+1. When you learn a set (a few facts, such as eight vocabulary words), write its name and today's date.
 2. Fill in all three review dates straight away.
 3. On each date, recall first, then check. Write your score, such as 6 of 8.
-4. If you miss an item, start that item again on a new line.
-5. If you miss a date, do the review the next day you can.
+4. If you get an item wrong, start it again on a new line. In the example, *quis-* moved, so the set went from 8 to 7.
+5. If you skip a date, do the review the next day you can.
 
 | Set | Date learned | 1 day: date | Score | 3 days: date | Score | 7 days: date | Score | Items to restart |
 |---|---|---|---|---|---|---|---|---|

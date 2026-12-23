@@ -1,19 +1,19 @@
 ---
 title: Retrieval Card
 order: 4
-description: Printable question cards with space for the answer, the reason and three reviews.
+description: Flashcards with space for the question, the answer, why it's right and three review dates.
 ---
 
 # Retrieval Card
 
-**Use it with:** [Retrieval Practice](/techniques/retrieval-practice/), [Substitute Words](/techniques/substitute-words/) and [Formula Images](/techniques/formula-images/)
+**Use it with:** [retrieval practice](/techniques/retrieval-practice/) (testing yourself), [substitute words](/techniques/substitute-words/) (sound-alikes for new terms) and [formula images](/techniques/formula-images/) (scenes for formulas).
 
 **How to use it**
 
 1. Put one question on each card.
 2. Answer aloud or on scrap paper before you turn it over.
 3. Mark the card honestly. A peek counts as a miss.
-4. If you miss it, start its reviews over at day 1.
+4. If you miss it, start its three reviews over: 1, 3 and 7 days from now.
 
 **Print note:** two cards to a page. Cut along the solid lines, then fold each card along the dashed line so the answer is on the back.
 
@@ -75,7 +75,7 @@ ______________________________________________
 - Answer: The derivative of the first times the second, plus the first times the derivative of the second. (f · g)′ = f′ · g + f · g′
 - When it applies: Two functions multiplied together, when both have derivatives
 - Problem: The derivative of x² · sin x is 2x · sin x + x² · cos x
-- Hook: Fran and Gus take turns changing
+- Hook: Fran (f) and Gus (g) take turns changing. "Changing" means taking the derivative
 
 ## Better questions
 

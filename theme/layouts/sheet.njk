@@ -11,4 +11,5 @@ layout: base.njk
 {{ content | safe }}
 {% if page.fileSlug == "retrieval-card" %}<div class="print-only" aria-hidden="true">{{ content | card | withoutIds | safe }}</div>{% endif %}
 </article>
+{% include "club.njk" %}
 </div>

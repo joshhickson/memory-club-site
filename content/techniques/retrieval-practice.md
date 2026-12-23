@@ -53,7 +53,7 @@ Rereading the page might not have shown you that gap. Answering the question did
 - **Minute 4:** check, and correct what you missed.
 - **Minute 5:** answer the missed ones again. If you missed none, write a harder question for next time.
 
-The [retrieval card](/templates/retrieval-card/) has space for the question, the answer and the reason.
+Our printable flashcard, the [retrieval card](/templates/retrieval-card/), has space for the question, the answer and the reason.
 
 ## Common mistakes
 
@@ -65,7 +65,7 @@ The [retrieval card](/templates/retrieval-card/) has space for the question, the
 
 ## Without pictures
 
-This method needs no pictures at all. Choose the form that suits you:
+Some techniques on this site ask you to picture things. This one needs no pictures at all. Choose the form that suits you:
 
 - **Aloud:** explain the topic to a friend, a pet or a wall.
 - **Audio:** record your questions with a pause after each one, then answer during the pauses.

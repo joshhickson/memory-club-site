@@ -41,7 +41,7 @@
 <header class="top">
 <div class="wrap">
 <a class="brand" href="/"{% if home %} aria-current="page"{% endif %}><svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M2 15 16 3l14 12v15H2z" fill="currentColor"/><path d="M7 16h8v5H7zM17 16h8v5h-8zM7 23h8v7H7z" fill="#ffd66b"/><path d="M17 23h8v7h-8z" fill="#f49ab0"/></svg><span>{{ club.name }}{% if club.status_label %} <span class="status"><span aria-hidden="true">–</span> {{ club.status_label }}</span>{% endif %}</span></a>
-<a class="to-menu" href="#menu">Menu</a>
+<details class="menu"><summary>Menu</summary><nav aria-label="Menu"><ul>{{ navLinks(page.url) }}</ul></nav></details>
 <nav class="nav" aria-label="Main"><ul>{{ navLinks(page.url) }}</ul></nav>
 </div>
 </header>
@@ -50,7 +50,7 @@
 </main>
 <footer class="foot">
 <div class="wrap">
-<nav id="menu" tabindex="-1" aria-label="All pages"><ul><li><a href="/"{% if home %} aria-current="page"{% endif %}>Home</a></li>{{ navLinks(page.url) }}</ul></nav>
+<nav aria-label="All pages"><ul><li><a href="/"{% if home %} aria-current="page"{% endif %}>Home</a></li>{{ navLinks(page.url) }}</ul></nav>
 <p>{{ club.disclaimer }}</p>
 <p>This site has no cookies and no trackers.</p>
 </div>

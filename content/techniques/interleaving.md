@@ -32,7 +32,7 @@ You've learned to estimate three things: one proportion, one mean, and the diffe
 
 Only then do you solve them.
 
-Suppose you called B a proportion. The arithmetic isn't the problem. You need to practice one question: "Does each person or thing give me a yes or no, or a measurement?" Three separate homework sections would have hidden that.
+Suppose you called B a proportion. You'd be using a method for yes-or-no answers on a list of weights, and perfect arithmetic wouldn't fix that. The question to practice is: "Does each person or thing give me a yes or no, or a measurement?" Three separate homework sections would have hidden that.
 
 ## Steps
 
@@ -53,7 +53,7 @@ Suppose you called B a proportion. The arithmetic isn't the problem. You need to
 ## Common mistakes
 
 - **Mixing too soon.** If you can't do a problem type by itself, mixing only adds confusion.
-- **Mixing things nobody confuses.** Calculus with Spanish verbs is variety. It doesn't teach you to choose between methods.
+- **Mixing things nobody confuses.** You'd never mistake a calculus problem for a Spanish verb, so mixing them gives you no practice at choosing a method.
 - **Keeping the labels.** If the page says "Section 7.2," you haven't had to choose.
 - **Quitting because it feels slower.** You may make more mistakes than in one-type practice. Use them to find the clues you're missing.
 - **Checking only the final answer.** Always check whether you picked the right method.
@@ -70,5 +70,5 @@ There's nothing to picture here. To avoid shuffling paper:
 ## When not to use it
 
 - **The method is brand new.** Practice it alone first.
-- **You're learning plain facts.** Use [retrieval practice](/techniques/retrieval-practice/) and [spaced review](/techniques/spaced-review/).
+- **You're learning plain facts.** Use [retrieval practice](/techniques/retrieval-practice/) (testing yourself) and [spaced review](/techniques/spaced-review/) (short reviews over several days).
 - **Your homework has a set order.** Do it the way your instructor asks. Mix problems in your extra practice.

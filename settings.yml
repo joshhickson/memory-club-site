@@ -17,6 +17,10 @@ status_label: "Interest Group"
 tagline: "One technique per meeting. Bring your notes."
 description: "Learn memory techniques used by memory athletes, plus the study habits with the strongest research behind them, and apply them to your own classes."
 
+# Who the club is for, in a sentence or two. Shown on the home, About and Join
+# pages, and at the end of each technique and template.
+intro: "We’re a new, student-run club for Sierra College students. It’s free, and you don’t need any experience or a good memory."
+
 # Shown at the bottom of every page.
 disclaimer: "Student-run club; not an official Sierra College website."
 

@@ -3,8 +3,9 @@ import { EleventyHtmlBasePlugin, IdAttributePlugin } from "@11ty/eleventy";
 import { loadSettings, unfinishedFiles, TBA } from "./scripts/settings.mjs";
 
 const club = loadSettings();
-// Used in Markdown pages: {club} is the club's name, {club and label} adds "Interest Group" while it applies.
-const fillNames = (text) => text.replaceAll("{club}", club.name).replaceAll("{club and label}", club.fullName);
+// Used in Markdown pages: {club} is the club's name, {club and label} adds "Interest Group" while it applies,
+// and {intro} is the sentence about who the club is for.
+const fillNames = (text) => text.replaceAll("{club}", club.name).replaceAll("{club and label}", club.fullName).replaceAll("{intro}", club.intro);
 
 function prepare(content, data) {
   let text = fillNames(content)
@@ -61,6 +62,8 @@ export default function (config) {
       weekday: "long", month: "long", day: "numeric", year: "numeric", timeZone: "UTC",
     }));
   config.addFilter("absolute", (p) => (club.address ? new URL(p.replace(/^\//, ""), club.address).href : ""));
+  // The page before (-1) or after (1) the one with this file name.
+  config.addFilter("beside", (pages, slug, step) => pages[pages.findIndex((p) => p.fileSlug === slug) + step]);
   config.addFilter("bySlug", (pages, slug) => pages.find((p) => p.fileSlug === slug));
 
   for (const kind of ["techniques", "templates"]) {

@@ -33,6 +33,9 @@ for (const p of pages) {
   }
   const all = [...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
   for (const id of new Set(all.filter((x, i) => all.indexOf(x) !== i))) fail(p, `two parts share the name "${id}"`);
+  for (const [, inside] of html.matchAll(/<(?:nav|ul|ol)\b[^>]*>([\s\S]*?)<\/(?:nav|ul|ol)>/g)) {
+    if (!inside.replace(/<[^>]+>/g, "").trim()) fail(p, "a menu or list is empty");
+  }
   const title = html.match(/<title>([^<]*)/)[1];
   if (!title.includes(club.fullName)) fail(p, `the page title doesn't include "${club.fullName}"`);
   if (!html.includes(club.disclaimer)) fail(p, "the disclaimer is missing");

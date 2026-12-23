@@ -1,12 +1,12 @@
 ---
 title: Palace Map
 order: 1
-description: A printable sheet for ten stops along a route you know.
+description: Ten stops along a route you know, with one thing to remember at each. For the method of loci, or "memory palace."
 ---
 
 # Palace Map
 
-**Use it with:** [Method of Loci](/techniques/method-of-loci/)
+**Use it with:** the [method of loci](/techniques/method-of-loci/), or "memory palace." You picture a place you know and leave one thing to remember at each stop.
 
 **How to use it**
 
@@ -24,7 +24,7 @@ description: A printable sheet for ten stops along a route you know.
 
 | Stop | Place on the route | Item to remember | What happens there |
 |---|---|---|---|
-| Example | Kitchen sink | Mode of transmission | A car transmission leaks oil into the sink |
+| Example | Kitchen sink | Mode of transmission (how a disease spreads) | A car transmission leaks oil into the sink |
 | 1 | | | |
 | 2 | | | |
 | 3 | | | |

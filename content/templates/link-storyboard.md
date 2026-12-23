@@ -1,12 +1,12 @@
 ---
 title: Link Storyboard
 order: 3
-description: A printable sheet for turning up to ten items into one chain.
+description: Turn a list of up to ten items into one chain of small scenes.
 ---
 
 # Link Storyboard
 
-**Use it with:** [Link Method](/techniques/link-method/)
+**Use it with:** the [link method](/techniques/link-method/), which joins the items in a list into one chain of small scenes.
 
 **How to use it**
 
@@ -21,7 +21,7 @@ description: A printable sheet for turning up to ten items into one chain.
 
 | Number | Item | Stand-in, if it needs one | What it does to the next item |
 |---|---|---|---|
-| Example | Network | Fishing net | The net swings up and catches a bus |
+| Example | Network | Fishing net | The net catches a bus (the stand-in for the next item, Transport) |
 | 1 | | | |
 | 2 | | | |
 | 3 | | | |

@@ -1,5 +1,6 @@
 ---
 title: Accessibility
+show: contact
 description: How to use every technique without pictures, what we aim for on this website, and how to tell us about a problem.
 ---
 
@@ -68,11 +69,9 @@ Our goal is to meet the Web Content Accessibility Guidelines (WCAG) 2.2, Level A
 - captions and transcripts for any video or audio we post
 - no meaning shown by color alone
 
-A goal is not a guarantee. We may have missed something.
-
 ## Tell us about a problem
 
-Use the form on the [Join page](/join/). It helps to include:
+We may have missed something. If you find a problem, use the contact address under “How to reach the club” below. It helps to include:
 
 - the page or activity
 - what you were trying to do

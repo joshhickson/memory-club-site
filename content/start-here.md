@@ -76,4 +76,4 @@ Pick one. Use it on your own class material for a week before you add another.
 
 ## What these techniques can and can't do
 
-They can help you hold on to facts, terms and lists. Pictures for formulas haven't been tested in studies we know of. They don't replace understanding the ideas, doing the assigned problems or going to class. We don't promise grades.
+They can help you hold on to facts, terms and lists. They don't replace understanding the ideas, doing the assigned problems or going to class, and we don't promise grades. Pictures for formulas haven't been tested in studies we know of.

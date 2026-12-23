@@ -1,12 +1,12 @@
 ---
 title: Exit Ticket
 order: 6
-description: A printable one-page check for the last five minutes of a meeting.
+description: Three short questions for the last five minutes of a club meeting, plus a card for your review dates.
 ---
 
 # Exit Ticket
 
-**For the last five minutes of a meeting.** Please don't write your name. This isn't graded.
+**For the last five minutes of a {club} meeting.** Please don't write your name. This isn't graded.
 
 **Today's technique:** ____________________ **Date:** ____________________
 
@@ -36,15 +36,15 @@ Now open your notes and correct your answers.
 
 **I'm still unsure about:** ______________________________
 
-**The version I used:** pictures / words / places / sound / touch or movement / something else
+**I remembered it with:** pictures / words / places / sound / touch or movement / something else
 
 **The pace was:** too slow / about right / too fast
 
 <div class="tear"></div>
 
-*Tear here. Leave the top with us if you'd like to. Keep the part below.*
+*Tear here. If you'd like to, give the top to whoever is running the meeting. Keep the part below.*
 
-## My spacing card
+## My review card
 
 **What I'll review:** ______________________________
 
@@ -56,7 +56,7 @@ Now open your notes and correct your answers.
 
 **Where and when I'll do it:** ______________________________
 
-At each review, recall first and check second.
+Test yourself again 1, 3 and 7 days from today. Each time, recall first and check second.
 
 **Other ways to answer:** say your answers to a partner, type them, or answer in your head. You don't have to hand anything in.
 

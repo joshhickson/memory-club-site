@@ -13,7 +13,7 @@ We don't promise grades. Most of these studies measured how much people remember
 
 **[Retrieval practice](/techniques/retrieval-practice/).** Across many studies, including real classrooms, students who tested themselves usually remembered more later than students who reread. The benefit is less certain for math. [Review of classroom studies](https://doi.org/10.1037/bul0000309) · [Review of math studies](https://doi.org/10.1007/s10648-025-10035-1)
 
-**[Spaced review](/techniques/spaced-review/).** Studies in real classrooms find that spaced review usually leads to better memory than cramming the same material. No single schedule is best. Our 1, 3 and 7 days are a handy starting point. [Review of classroom studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC12189222/)
+**[Spaced review](/techniques/spaced-review/).** Studies in real classrooms find that spaced review usually leads to better memory than cramming the same material. No single schedule is best. The 1, 3 and 7 days we suggest on this site are a handy starting point. [Review of classroom studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC12189222/)
 
 ## Good evidence for some uses
 
@@ -27,9 +27,9 @@ We don't promise grades. Most of these studies measured how much people remember
 
 **[Substitute words](/techniques/substitute-words/).** They can help you learn new vocabulary at first, but the memory may fade quickly without more practice. [Review of ten study techniques](https://doi.org/10.1177/1529100612453266)
 
-**[Peg system](/techniques/peg-system/).** In a study of college students, pegs and memory palaces worked best for recalling words in the right order. There are few studies, and most are old. [Study summary](https://profiles.wustl.edu/en/publications/the-effectiveness-of-four-mnemonics-in-ordering-recall/)
+**[Peg system](/techniques/peg-system/).** In a study of college students that compared four techniques, pegs and the method of loci (memory palaces) worked best for recalling words in the right order. There are few studies, and most are old. [Study summary](https://profiles.wustl.edu/en/publications/the-effectiveness-of-four-mnemonics-in-ordering-recall/)
 
-**[Link method](/techniques/link-method/).** In one small study, college students who turned word lists into stories later remembered far more of the words. We need more than one small study to be sure. [Story study](https://doi.org/10.3758/BF03332778)
+**[Link method](/techniques/link-method/).** In one small study, college students who turned word lists into stories later remembered far more of the words than students who studied the same lists for the same time. We need more than one small study to be sure. [Story study](https://doi.org/10.3758/BF03332778)
 
 **[Chunking](/techniques/chunking/).** In lab studies, people remembered word lists much better when the words were organized into meaningful categories. We found little research on teaching it as a study habit. [Word list study](https://doi.org/10.1016/S0022-5371%2869%2980124-6)
 

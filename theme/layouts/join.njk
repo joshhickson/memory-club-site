@@ -6,8 +6,8 @@ layout: base.njk
 {% include "notice.njk" %}
 {% if club.join_link %}<p class="actions"><a class="button" href="{{ club.join_link }}">Open the sign-up form</a></p>
 <p>The form opens on another website.</p>
-{% else %}<p class="notice"><strong>Sign-up form:</strong> {{ "" | tba }}</p>{% endif %}
+{% else %}<p class="notice"><strong>The sign-up form isn’t open yet.</strong> Its link is to be announced and will be posted here.</p>{% endif %}
 <div class="prose">{{ content | safe }}
 <h2 id="questions">Questions</h2>
-{% if club.contact_email %}<p>Email <a href="mailto:{{ club.contact_email }}">{{ club.contact_email }}</a>.</p>{% else %}<p>Contact address: {{ "" | tba }}</p>{% endif %}</div>
+{% if club.contact_email %}<p>Email <a href="mailto:{{ club.contact_email }}">{{ club.contact_email }}</a>.</p>{% else %}<p>We don’t have a contact address yet. It’s to be announced and will be posted here.</p>{% endif %}</div>
 </div>

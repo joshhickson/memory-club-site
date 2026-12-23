@@ -60,6 +60,6 @@ Don't keep notes about people where others can read them.
 
 ## When not to use it
 
-- **Getting it wrong could cause harm.** With patients, records or medicines, check identity the way your program teaches, every time. Don't rely on memory.
+- **Getting it wrong could cause harm.** With patients, records or medicines, check identity the way you were trained to, every time. Don't rely on memory.
 - **You'd have to stare or ask personal questions.** Use what people offer.
-- **You have a list to use.** For a big class, read the class list first, so that the names are familiar when you hear them.
+- **It's a big class and you can see the list.** Read the class list first, so that the names are familiar when you hear them.

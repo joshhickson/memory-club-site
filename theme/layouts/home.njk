@@ -13,16 +13,17 @@ layout: base.njk
 <div class="hero-words">
 <h1>{% for s in club.tagline | sentences %}<span>{{ s }}</span> {% endfor %}</h1>
 <p class="lead">{{ club.description }}</p>
+<p>{{ club.intro }}</p>
 <section class="next" aria-labelledby="next-meeting">
 <h2 id="next-meeting">Next meeting</h2>
 {% for m in upcoming %}<div data-date="{{ m.date }}"{% if not loop.first %} hidden{% endif %}>{{ details(m) }}</div>
-{% endfor %}<div data-none{% if upcoming.length %} hidden{% endif %}>{{ details({}) }}</div>
-<p class="actions"><a class="button" href="/join/">Join the club</a> <a href="/meetings/">See all meetings</a></p>
+{% endfor %}<div data-none{% if upcoming.length %} hidden{% endif %}>{% if club.usual_meeting.day or club.usual_meeting.time or club.usual_meeting.room %}{{ details({}) }}{% else %}<p>No meetings are scheduled yet. Date, time and room: to be announced.</p>{% endif %}</div>
+<p class="actions"><a class="button" href="/join/">How to join</a> <a href="/meetings/">See all meetings</a></p>
 </section>
 </div>
 <section class="hero-house" aria-labelledby="house-title">
 {% include "house.njk" %}
-<h2 id="house-title">Ten rooms, ten techniques. Pick a room to look inside.</h2>
+<h2 id="house-title">Ten techniques, one in each room of the house. Pick one to see how it works.</h2>
 </section>
 </div>
 <section class="wrap wins" aria-labelledby="wins-title">

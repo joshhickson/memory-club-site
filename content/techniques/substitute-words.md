@@ -12,7 +12,7 @@ A new term can sound like noise. Find something familiar inside the sound. Then 
 
 New vocabulary, technical terms and word parts, where you have to connect a sound to a meaning. It helps most when the meaning is something you can picture or act out.
 
-It has limits. Researchers have found that this kind of word image works for only some kinds of material, may not last long on its own, and takes time to set up. So use it to get a stubborn term started, then use [spaced review](/techniques/spaced-review/) to keep it.
+It has limits. Researchers have found that word images like these help with only some kinds of material, and the memory may not last long on its own. They also take time to make. So use one to get a stubborn term started, then use [spaced review](/techniques/spaced-review/) to keep it.
 
 ## Worked example: a medical terminology course
 
@@ -46,13 +46,13 @@ After a few reviews, you may stop needing King Arthur. That's a good sign. The l
 - **Minute 4:** cover the meanings and test yourself. Then cover the terms and test the other way.
 - **Minute 5:** use each term in a sentence.
 
-You can write the sound-alike on the "hook" line of a [retrieval card](/templates/retrieval-card/).
+Our printable flashcard, the [retrieval card](/templates/retrieval-card/), has a "Hook" line for your sound-alike.
 
 ## Common mistakes
 
 - **Hunting for a perfect match.** "Heap of hats" isn't quite *hepat-*. It only has to remind you.
 - **Leaving out the meaning.** A funny heap of hats is useless if there's no liver on the plate.
-- **Testing in one direction.** Knowing *nephr-* means kidney doesn't mean you can come up with *nephr-* yourself.
+- **Testing in one direction.** You may know what *nephr-* means when you see it and still not come up with it when you start from "kidney."
 - **Learning the sound-alike's spelling.** Write the real term each time you practice.
 - **Making one for every word.** Many terms stick by themselves. Save this for the ones that don't.
 

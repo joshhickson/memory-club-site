@@ -13,7 +13,7 @@ Choices made while building, by S6a Bricks. None was confirmed by the user unles
 | 5 | The publish button refuses to run while `launched` is false, while any page has `[CHECK]` or placeholder text, or if any check fails | Nothing can go public by accident |
 | 6 | `launched` also controls `noindex` | One switch for launch |
 | 7 | The picture for shared links has no words. The name and label are in the card's title | It stays right when the name or label changes. The picture appears only once an address is set |
-| 8 | On small screens, "Menu" jumps to the full list of pages at the bottom | Works without JavaScript |
+| 8 | On small screens, "Menu" opens a list of pages in the header. It used to jump to the list at the bottom, which confused a blind reviewer | Works without JavaScript |
 | 9 | JavaScript does two things: it skips past meetings on the home page, and shows a print button | The site is only rebuilt when published, so a passed meeting could otherwise look like the next one |
 | 10 | S5's page names are used (`method-of-loci`, `peg-system`, `spaced-review`, `formula-images`), not the short names in the build brief | S5 allowed either. This leaves the links and text as written |
 | 11 | S5's text is unchanged except for the items below | Prompt 5 says not to change any claim |
@@ -22,6 +22,8 @@ Choices made while building, by S6a Bricks. None was confirmed by the user unles
 | 13 | `address` is `https://memoryclub.org/`, the domain the user registered on 2026-12-22 | Publishing now stops if GitHub is set to use any other address. The steps are in `DOMAIN.md` |
 | 14 | The Evidence page uses S4b Door's text word for word. The build adds a hidden link target to each technique's entry | Each technique page links to its own entry |
 | 15 | Launched on 2026-12-22, before S6b Fix's check | The user asked for it. The repository became public with its history, which shows the committer's name and GitHub's no-reply address |
+| 16 | `intro` in `settings.yml` says who the club is for. It shows on the home and About pages and under every technique and template | Blind reviewers who landed on those pages couldn't tell what the site was |
+| 17 | With no meeting set, the home and Meetings pages say so in one sentence instead of three "To be announced" rows | Reviewers read the empty rows as an abandoned site |
 
 ## Changes to S5's text
 
@@ -38,3 +40,11 @@ Choices made while building, by S6a Bricks. None was confirmed by the user unles
 - **Retrieval Practice:** added "The benefit is less certain for math."
 - **Interleaving:** the line about college courses now mentions a college physics study. "Types of rock" was cut.
 - **Names and Faces, step 6:** added recalling the name silently a minute or so later.
+
+**From the blind audit of the live site, 2026-12-22** (reports are in the private `memory-club-hq` repo):
+
+- **New:** "Who can join" on the Join page, the 50-minute plan on the Meetings page (master plan §7.1), and what "Interest Group" means on the About page.
+- **Technique pages:** names of other techniques now come with a few words of explanation. Lines with an unclear "it", "them" or "miss" were reworded.
+- **Templates:** each one now says what its technique is, and the example rows explain themselves.
+- **Evidence page (S4b Door's text):** three clarifications. It now says that the peg study compared four techniques, what the story group was compared with, and where the 1, 3 and 7 days come from. The first two follow §2 of the evidence brief.
+- **Kept on purpose:** the approved home page wording, including "memory athletes" and "strongest research".

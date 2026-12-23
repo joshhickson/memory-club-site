@@ -14,14 +14,14 @@ layout: base.njk
 <h1>{{ title }}</h1>
 {% include "notice.njk" %}
 <div class="prose">{{ content | safe }}</div>
-<dl class="facts usual">
+{% if club.usual_meeting.day or club.usual_meeting.time or club.usual_meeting.room %}<dl class="facts usual">
 <div><dt>Usual day</dt><dd>{{ club.usual_meeting.day | tba }}</dd></div>
 <div><dt>Usual time</dt><dd>{{ club.usual_meeting.time | tba }}</dd></div>
 <div><dt>Usual room</dt><dd>{{ club.usual_meeting.room | tba }}</dd></div>
-</dl>
+</dl>{% endif %}
 <h2>Coming up</h2>
 {% if upcoming.length %}<ul class="schedule">{% for m in upcoming %}{{ row(m) }}{% endfor %}</ul>
-{% else %}<div class="empty">{% include "rooms/link-method.svg" %}<div><p><strong>No meetings are on the calendar yet.</strong></p><p>Dates and rooms will show up here once they’re set. Until then, <a href="/start-here/">try a quick win</a> on your own notes.</p></div></div>{% endif %}
+{% else %}<div class="empty">{% include "rooms/link-method.svg" %}<div><p><strong>No meetings are on the calendar yet.</strong></p><p>Date, time and room: to be announced. They’ll be posted here. Until then, <a href="/start-here/">try a quick win</a> on your own notes.</p></div></div>{% endif %}
 <h2>Past meetings and slides</h2>
 {% if past.length %}<ul class="schedule">{% for m in past %}{{ row(m) }}{% endfor %}</ul>
 {% else %}<p>Slides will be posted here after the first meeting.</p>{% endif %}

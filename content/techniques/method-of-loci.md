@@ -6,13 +6,13 @@ description: Put what you want to remember in spots along a route you know well,
 
 # Method of Loci
 
-Choose a place you know well. Leave one idea at each stop. To remember them, go back through the place and pick them up. People also call this a memory palace. *Loci* (say "LOW-sigh") is Latin for "places."
+Choose a place you know well and a route through it. In your mind, leave one idea at each stop. To remember the ideas, walk the route again and pick them up. People also call this a memory palace. *Loci* (say "LOW-sigh") is Latin for "places."
 
 ## What it's for
 
 Longer ordered lists, the points of a speech, or the parts of a topic you want to keep together. You can use a different place for each unit, which is one way to keep the units apart.
 
-Memory athletes use this method. In studies, training with it helped beginners recall lists of words. Many of those studies used word lists and had weaknesses in how they were run, so they tell us less about real coursework.
+People who compete in memory contests use this method. In studies, training with it helped beginners recall lists of words. Many of those studies used word lists and had weaknesses in how they were run, so they tell us less about real coursework.
 
 ## Worked example: a health sciences course
 
@@ -21,7 +21,7 @@ You need the six links in the chain of infection, in order. Your place is a smal
 | Stop | Link | What you find there |
 |---|---|---|
 | 1. Front door | Infectious agent | A germ in dark glasses and a suit, like a secret agent, blocks the door |
-| 2. Shoe rack | Reservoir | Every shoe is full to the top, like a small lake |
+| 2. Shoe rack | Reservoir | Every shoe is filled to the top with water, like a small lake |
 | 3. Couch | Portal of exit | An EXIT sign glows between the cushions, and germs dive out under it |
 | 4. Kitchen sink | Mode of transmission | A car's transmission sits in the sink, leaking oil |
 | 5. Fridge | Portal of entry | The fridge door has a turnstile marked ENTER, and germs push through |
@@ -70,6 +70,6 @@ You don't have to see the place. You only have to know what comes next.
 
 ## When not to use it
 
-- **You have only four or five items.** A [link](/techniques/link-method/) or a sentence is faster.
+- **You have only four or five items.** A chain of small scenes (the [link method](/techniques/link-method/)) or a sentence is faster.
 - **You need to solve problems with the material.** A palace can hold the steps, but it can't give you the practice. Do the problems.
 - **The topic is mainly about how ideas connect.** Draw or explain the connections first. Then store only the parts you keep forgetting.
