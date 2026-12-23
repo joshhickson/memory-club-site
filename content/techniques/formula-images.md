@@ -1,80 +1,282 @@
 ---
 title: Formula Images
 order: 7
-description: Turn a formula into a small scene that shows how its parts behave, then use it on a problem straight away.
+description: Turn a formula you keep getting wrong into a small scene that shows what each part does. With full examples from calculus and chemistry.
 ---
 
 # Formula Images
 
-Make a scene that acts out the formula. Then solve a problem with it. The problem is part of the technique.
+Turn a formula you keep getting wrong into a small scene. Each part of the scene does what that part of the formula does. Then solve a problem with it, because the problem is part of the technique.
 
-## What it's for
+**On this page:** [before you make a picture](#before-you-make-a-picture) · [calculus example](#example-1-calculus) · [find the part you miss](#find-the-part-you-miss) · [steps](#steps) · [practice on your notes](#practice-on-your-own-notes) · [when not to use it](#when-not-to-use-it) · [chemistry example](#example-2-chemistry) · [reading list](#reading-list)
 
-Formulas you must know without looking, in math, chemistry, physics or statistics. It helps when you keep mixing up the parts, the signs or the order.
+## Why use it
 
-We know of no studies that directly test memorizing formulas this way in college calculus. Knowing a formula removes one obstacle. Your results still depend on understanding it and practicing with it.
+On a closed-book test, one swapped sign gives you a wrong answer even when you understand the problem. Reading the formula again doesn't tell you which way the sign goes. A good scene does, because it gives you a reason for the sign.
 
-## Worked example: a first calculus course
+## Before you make a picture
 
-You need the product rule. For two functions *f* and *g* that both have derivatives:
+Pictures are for the few formulas you keep missing. Most formulas don't need one. Do these first:
 
-> (f · g)′ = f′ · g + f · g′
+1. **Learn what it means.** Say what each symbol stands for and when the formula is true.
+2. **Look for a pattern.** If the formula belongs to a family, one rule may give you several formulas at once. See [chunking](/techniques/chunking/).
+3. **Practice.** Write the formula from memory, then use it on a problem. Do it again on another day.
 
-**In words:** the derivative of the first times the second, plus the first times the derivative of the second.
+If you still miss the same spot, make a picture for that spot. In [two experiments with chemistry concepts](/evidence/#formula-images), testing yourself worked about as well as making memory aids and took about half the time. That's why practice comes first.
 
-**The scene:** Fran (*f*) and Gus (*g*) share a tiny dressing room, with space for only one person to change at a time.
+## How it works
 
-- First, Fran changes while Gus stands still. That's f′ · g.
-- Then Gus changes while Fran stands still. That's f · g′.
-- Both turns count, so you **add** them.
+Say you need the area of a rectangle, base times height.
 
-The little ′ mark means "this one is changing." The scene also warns you about a common error. Fran and Gus never change at the same time, so the answer is not f′ · g′.
+- **Not a formula image:** a bee climbs a ladder, for *b* and *h*. It gives you two letters, but not what to do with them.
+- **A formula image:** you cover a floor with square tiles. The base tells you how many tiles fit in a row, and the height tells you how many rows. Now you can see why you multiply.
 
-**Use it.** Find the derivative of x² · sin x.
+Picture what the parts **do**, not what the letters look like. Letters change from book to book, and they can mislead you. In a [study of middle school students](/evidence/#formula-images), more of them misread an expression when *c* stood for the price of a cake than when the letter was *x*. Some took *c* to mean the cake itself.
 
-- Fran is x². Her change is 2x.
-- Gus is sin x. His change is cos x.
-- Answer: 2x · sin x + x² · cos x
+These questions help you find what a part does:
 
-**Check it on something easy.** You know that the derivative of x · x, or x², is 2x. The rule gives 1 · x + x · 1 = 2x. It works. The wrong version, f′ · g′, would give 1.
+| In the formula | Ask |
+|---|---|
+| Two things multiplied | What happens if one of them doubles? What if it's zero? |
+| Something on the bottom of a fraction | What is being shared, and who shares it? |
+| A plus or minus sign | Does this part push the answer up or down? |
+| A square or a root | Why does this number count twice, or less than you'd expect? |
+
+## Example 1: calculus
+
+### What you're learning
+
+A *derivative* tells you how fast something is changing right now. The derivative of *f* is written *f*′ and read "f prime." A *quotient* is one thing divided by another. The **quotient rule** gives you the derivative of a quotient:
+
+> <math display="block" style="font-size: 1.35em"><msup><mrow><mo>(</mo><mfrac><mi>f</mi><mi>g</mi></mfrac><mo>)</mo></mrow><mo>′</mo></msup><mo>=</mo><mfrac><mrow><msup><mi>f</mi><mo>′</mo></msup><mo>·</mo><mi>g</mi><mo>−</mo><mi>f</mi><mo>·</mo><msup><mi>g</mi><mo>′</mo></msup></mrow><msup><mi>g</mi><mn>2</mn></msup></mfrac></math>
+>
+> **In words:** the derivative of the top times the bottom, minus the top times the derivative of the bottom, all divided by the bottom squared.
+
+**When it's true:** *f* and *g* both have derivatives at that point, and *g* isn't zero there.
+
+**The common error:** swapping the two parts on top. That flips the sign of your answer.
+
+### The scene
+
+You're at a pizza party. *f* is the number of slices, and *g* is the number of guests. Everyone shares equally, so *f* divided by *g* is **one person's share**. How fast is that share changing?
+
+1. **More pizza arrives.** That's *f*′. Shares go **up**. The new slices are split among *g* guests, so each share gains *f*′ / *g*.
+2. **More guests arrive.** That's *g*′. Shares go **down**. Each new guest needs a share, which is *f* / *g*. The *g* guests who are already there give that up between them, so you divide by *g* again. Each share loses *f* · *g*′ / *g*².
+3. **Put them together.** The change is *f*′ / *g* minus *f* · *g*′ / *g*². Write both parts over *g*², and you have the rule.
+
+Now each part has a reason:
+
+- **The part with *f*′ is plus,** because more pizza is good news.
+- **The part with *g*′ is minus,** because more guests means less for you.
+- **The bottom is squared,** because you split among the guests twice: once to make a share, and once to spread the loss.
+- ***g* can't be zero,** because with no guests there are no shares.
+
+### Try it with numbers
+
+There are 12 slices and 4 guests, so a share is 3 slices. Right now, pizza is arriving at 2 slices a minute and guests at 1 a minute.
+
+- **Top:** 2 · 4 − 12 · 1 = 8 − 12 = −4
+- **Bottom:** 4² = 16
+- **Answer:** −4 / 16 = −0.25
+
+Shares are shrinking by a quarter of a slice per minute. That makes sense: a new guest needs 3 slices, and only 2 arrive with them. With the top swapped, you'd get +0.25, and shares would be growing. The scene tells you that's wrong.
+
+The answer is the speed at this moment. One minute later the share is 14 / 5 = 2.8 slices, a drop of 0.2 and not 0.25, because the speed keeps changing as guests arrive.
+
+### Use it on a problem
+
+Find the derivative of x² / (3x + 1).
+
+1. **Top:** *f* = x², so *f*′ = 2x.
+2. **Bottom:** *g* = 3x + 1, so *g*′ = 3.
+3. **Top of the answer:** 2x · (3x + 1) − x² · 3 = 6x² + 2x − 3x² = 3x² + 2x
+4. **Bottom of the answer:** (3x + 1)²
+
+> <math display="block" style="font-size: 1.35em"><mfrac><mrow><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>2</mn><mi>x</mi></mrow><msup><mrow><mo>(</mo><mn>3</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>)</mo></mrow><mn>2</mn></msup></mfrac></math>
+>
+> **In words:** 3x squared plus 2x, all divided by the square of 3x plus 1.
+
+This is true wherever 3x + 1 isn't zero, so x can't be −1/3.
+
+**Check the rule on something easy.** When x isn't zero, x³ / x is just x², and you know its derivative is 2x. The rule gives (3x² · x − x³ · 1) / x². That's 2x³ / x², which is 2x. It works.
+
+### Check yourself
+
+1. There are 20 slices and 5 guests. Pizza arrives at 3 slices a minute and guests at 1 a minute. How fast is each share changing?
+2. No guests are arriving, so *g*′ = 0. What does the rule turn into, and does the scene agree?
+
+**Answers:** (1) (3 · 5 − 20 · 1) / 5² = −5 / 25 = −0.2. Each share is shrinking by 0.2 of a slice per minute. (2) It becomes *f*′ · *g* / *g*², which is *f*′ / *g*. The scene agrees: only pizza is arriving, and *g* people split it.
+
+## Find the part you miss
+
+A picture should protect the exact spot where you go wrong. When you write a formula in your notes, add the common error beside it. The error tells you what the picture has to show.
+
+### The square of a sum
+
+- **Formula:** (a + b)² = a² + 2ab + b²
+- **When it's true:** for any numbers.
+- **Common error:** leaving out 2ab.
+- **The picture has to show the two extra strips.** A square garden has sides of length *a*. Each side grows by *b*. The garden gains two long strips, each with an area of *a* · *b*, and a small corner, *b*².
+- **Easy check:** if a and b are both 1, (1 + 1)² is 4. Without 2ab, you'd get 2.
+
+### The product rule
+
+- **Formula:** (*f* · *g*)′ = *f*′ · *g* + *f* · *g*′
+- **When it's true:** when *f* and *g* both have derivatives at that point.
+- **Common error:** writing *f*′ · *g*′.
+- **The picture has to show two changes, added.** A rectangle is *f* wide and *g* tall. As it gets wider, it gains a strip on the side: *f*′ · *g*. As it gets taller, it gains a strip along the top: *f* · *g*′. The corner where the strips meet is too tiny to count.
+- **Easy check:** x · x has the derivative 1 · x + x · 1 = 2x. The wrong version gives 1.
+
+### The standard error of a mean
+
+This tells you how much an average would vary from one sample to the next. Here, σ (sigma) is how spread out the individual values are, and n is how many are in your sample.
+
+- **Formula:** standard error = σ / √n
+- **When it's true:** when each value is picked independently, at random, from the same population.
+- **Common error:** dividing by n and not by its square root.
+- **The picture has to show the root.** A wave as high as σ rolls toward n people standing in a square block. Only the front row splits it. With 9 people the block is 3 by 3, so you divide by 3.
+- **Easy check:** if n is 1, your "average" is just one value, so the standard error is σ. To cut it in half, you need four times as many people, because that doubles the front row.
+
+The block only helps you remember the root. The reason for it is in your statistics book.
 
 ## Steps
 
-1. Copy the formula from your course materials. Check every sign, exponent and symbol.
-2. Say it in words, including when it applies.
-3. Ask what each part does. Does it change, shrink, repeat or cancel?
-4. Make a scene where characters do the same things. Give a sign or condition its own action if you tend to forget it.
-5. Close your notes. Run the scene, and write the formula from it.
-6. Check it symbol by symbol.
-7. Solve one problem that uses it right away, and another one tomorrow.
-8. Review after 1, 3 and 7 days. Count a review as done only when you can write the formula **and** use it.
+1. **Copy the formula from your course materials.** Check every sign, exponent and symbol.
+2. **Say it in words.** Say what each symbol means, its units, and when the formula is true.
+3. **Circle the part you get wrong.** Look at old homework if you aren't sure.
+4. **Push each part.** Finish this sentence: "If this goes up, the answer goes ___, because ___."
+5. **Find a small situation that behaves the same way,** such as sharing food, filling a room or pushing on a wall. Give the part you circled its own action.
+6. **Try to break it.** Change one thing in the scene and see if the formula agrees. Then swap two parts of the formula. If the scene still seems fine, it isn't protecting you yet.
+7. **Close your notes.** Run the scene, write the formula, and check it symbol by symbol.
+8. **Test an easy case** where you already know the answer.
+9. **Solve a real problem with it now,** and a different one tomorrow.
 
-## 5-minute practice
+Make your own scene when you can. In [experiments with chemistry facts](/evidence/#link-method), people who made up their own memory aids remembered more than people who were given someone else's.
 
-- **Minute 1:** pick one formula you keep getting wrong. Say it in words.
-- **Minute 2:** make a scene for the part you get wrong.
-- **Minute 3:** write the formula from memory, and check each symbol.
-- **Minutes 4 and 5:** use it on one short problem from your homework.
+## Practice on your own notes
 
-Then put the formula on our printable flashcard, the [retrieval card](/templates/retrieval-card/), and write when it applies on the back.
+Set aside about 20 minutes, for **one** formula.
+
+1. Look through old homework and quizzes for a formula you've missed more than once. Circle the exact part you missed.
+2. Write what each symbol means and when the formula is true. If you can't, go back to your textbook first.
+3. Do the "if this goes up" sentence for each part.
+4. Write your scene in two sentences, or sketch it.
+5. Turn the page over. Write the formula, then check every symbol.
+6. Solve one homework problem that uses it.
+
+Then make a [retrieval card](/templates/retrieval-card/) with four things: the formula, when it's true, the common error, and a problem that uses it.
+
+**Tomorrow,** start with a problem and not with the scene. **In a few days,** mix it with problems that need other formulas, so you also practice choosing. [Interleaving](/techniques/interleaving/) shows how. Once you can write the formula without the scene, you can let the scene go.
 
 ## Common mistakes
 
-- **Learning it wrong.** One missed minus sign, well remembered, will cost you every time. Check it before you make the scene.
-- **Leaving out the conditions.** "Both functions must have derivatives" is part of the rule.
-- **Making a scene for everything.** If you can work a formula out quickly from one you know, practice working it out.
-- **Making a scene about the letters only.** Letters change from book to book. Tie the scene to what the parts do.
-- **Stopping at recall.** Always finish with a problem.
+- **You learn it wrong.** A missed minus sign, well remembered, costs you every time. Check the formula before you make the scene.
+- **You leave out the conditions.** "*g* isn't zero" is part of the rule. Put it in the scene, like the party with no guests.
+- **You picture the letters.** Ask what each part does.
+- **You make a scene for everything.** Pick the two or three formulas you keep missing.
+- **You treat the scene as a proof.** It's a memory aid. The proof is in your textbook.
+- **You stop at the scene.** Always finish by writing the formula and solving a problem.
 
 ## Without pictures
 
-- **Say it as a rule with a beat:** "Change the first, keep the second. Plus. Keep the first, change the second."
-- **Use your hands.** Hold up two fists. Open one and close it, then open the other. Say the matching term each time.
+The "if this goes up" sentences work with no picture at all. You can also:
+
+- **Say it as a phrase.** Many students learn the quotient rule as "low d-high minus high d-low, over low squared." *Low* is the bottom, *high* is the top, and *d* means "the derivative of."
+- **Use your hands.** For the product rule, hold up two fists. Open one and close it, then open the other. Say the matching part each time.
 - **Rebuild it.** Learn where the formula comes from, and practice working it out.
-- **Test it with numbers or easy cases,** like the x · x check above.
 
 ## When not to use it
 
-- **Your exam comes with a formula sheet.** Ask your instructor whether it does. If so, practice choosing and using the formulas instead.
-- **You can work it out in seconds.** Then it isn't worth a scene.
-- **You don't know what the symbols mean.** Get help with the idea first.
+- **You get a formula sheet.** Ask your instructor. If you do, practice choosing the right formula.
+- **You can work it out in seconds.** If you know V = I · R, you can get I = V / R as long as R isn't zero. Learn one formula, not three.
+- **You don't know what the symbols mean yet.** Get help with the idea first.
+- **You have a whole family of similar formulas.** Use [chunking](/techniques/chunking/) to find the pattern. Make a picture only for the one you still miss.
+- **You're short on time.** Test yourself and do problems.
+
+## Example 2: chemistry
+
+This one is optional. It shows a formula where the common error is a unit, not a sign.
+
+### What you're learning
+
+The **ideal gas law** connects four things you can measure about a gas:
+
+> <math display="block" style="font-size: 1.35em"><mi>P</mi><mo>·</mo><mi>V</mi><mo>=</mo><mi>n</mi><mo>·</mo><mi>R</mi><mo>·</mo><mi>T</mi></math>
+>
+> **In words:** pressure times volume equals the number of moles, times the gas constant, times the temperature.
+
+- ***P*, pressure:** how hard the gas pushes on each bit of the walls.
+- ***V*, volume:** how much space the gas has.
+- ***n*, moles:** how much gas there is. A mole is a fixed, very large number of particles.
+- ***T*, temperature in kelvin:** how much energy of motion the particles have, on average. Kelvin is Celsius plus 273.15.
+- ***R*, the gas constant:** a fixed number that makes the units agree. It's 0.08206 when you use liters, atmospheres, moles and kelvin.
+
+**When it's true:** it's a model of a perfect gas. Real gases follow it closely at low pressure, as long as they aren't too cold.
+
+**The common error:** using Celsius.
+
+### The scene
+
+A bounce house is full of kids. The kids are the gas particles. *P* is how hard they thump each bit of the walls, and *V* is the size of the house. *n* is how many kids there are, and *T* is how much energy they have. *R* never changes, so it isn't in the scene.
+
+| What happens | In the scene | In the formula |
+|---|---|---|
+| The house shrinks to half its size | The same kids hit each bit of the walls twice as often | *V* halves, so *P* doubles |
+| Twice as many kids get in | Twice as much thumping | *n* doubles, so *P* doubles |
+| The kids get more energy, and the walls can stretch | The house swells | *T* goes up, so *V* goes up |
+| The kids have no energy at all | No thumping | *T* = 0, so *P* = 0 |
+
+In each row, everything the row doesn't mention stays the same.
+
+The last row is why you need kelvin. Zero kelvin means the kids have no energy to give. Zero Celsius is only the point where water freezes, and the kids are still running. If you put 0 °C into the formula as *T* = 0, you'd get no pressure at all, as if the air stopped pushing on a freezing day.
+
+### Use it on a problem
+
+How much space does 0.500 mol of gas take up at 25 °C and 1.00 atm?
+
+1. **Change to kelvin:** 25 + 273.15 = 298.15 K
+2. **Solve for the volume:** *V* = *n* · *R* · *T* / *P*
+3. **Put in the numbers:** 0.500 · 0.08206 · 298.15 / 1.00 = 12.2 L
+
+If you forget step 1 and use 25, you get about 1.03 L, which is far too small.
+
+### Check yourself
+
+1. You heat a gas in a sealed steel tank. What happens to the pressure, and why?
+2. A gas goes from 20 °C to 40 °C, and its pressure stays the same. Does its volume double?
+
+**Answers:** (1) It goes up. The walls can't move, so kids with more energy thump them harder and more often. (2) No. In kelvin, it goes from 293.15 to 313.15, so the volume grows by only about 7%.
+
+## How good is the evidence?
+
+It's thin. We found no study that tests scenes like these on college formulas.
+
+- **Children:** stories that act out math rules helped in small studies. In one, 8-year-olds learned fraction rules through a story about joggers and a swimming pool. We read about it in a later review, not in the original.
+- **College students:** in one small calculus study, an arrow *diagram* helped students use the chain rule. That's a picture, but not a scene.
+
+Practice has better support, and spreading it over days helps. The [Evidence page](/evidence/#formula-images) has the sources.
+
+To see whether a scene helps you, pick two formulas you keep missing. Make a scene for one and only practice the other, for the same amount of time. Test both a week later.
+
+## Reading list
+
+### Free to read
+
+- [Visualizing the chain rule and product rule](https://www.3blue1brown.com/lessons/chain-rule-and-product-rule/), Grant Sanderson, 3Blue1Brown. Video and text. It shows the product rule as a growing rectangle, like the one in our table.
+- [How to Understand Derivatives: The Product, Power & Chain Rules](https://betterexplained.com/articles/derivatives-product-power-chain/), BetterExplained. Everyday meanings for each rule.
+- [How to Think About the Product and Quotient Rules](https://www.themathdoctors.org/how-to-think-about-the-product-and-quotient-rules/), The Math Doctors. Compares the "low d-high" phrase with other ways to keep the order straight, and shows where the rules come from.
+- [Using Math in Physics: Anchor Equations](https://arxiv.org/abs/2011.12761), Edward Redish. Why it helps to know a few basic equations well. It's written for physics teachers.
+- [Uses of Mnemonics in Educational Settings](https://www.jstage.jst.go.jp/article/psysoc/45/2/45_2_69/_pdf/-char/en) (PDF), Emmanuel Manalo. A research review. Pages 72 to 75 describe the math stories, with fractions as bugs and numbers as warriors.
+
+### Books to buy
+
+- [A Mind for Numbers](https://www.penguinrandomhouse.com/books/314056/a-mind-for-numbers-by-barbara-oakley-phd/), Barbara Oakley. How to study math and science, by an engineering professor. We haven't read it yet.
+- [Your Memory: How It Works and How to Improve It](https://www.hachettebookgroup.com/titles/kenneth-l-higbee-phd/your-memory/9780738212975/), Kenneth Higbee. By a psychologist who studied math stories like these. We haven't read it yet.
+
+### Learn more about the examples
+
+We checked the formulas in these free textbooks. The scenes, numbers and problems are our own.
+
+- Product and quotient rules: [Calculus Volume 1, section 3.3](https://openstax.org/books/calculus-volume-1/pages/3-3-differentiation-rules), OpenStax
+- Standard error: [Introductory Statistics 2e, section 7.1](https://openstax.org/books/introductory-statistics-2e/pages/7-1-the-central-limit-theorem-for-sample-means-averages), OpenStax
+- Ideal gas law: [Chemistry 2e, section 9.2](https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law), OpenStax
