@@ -28,6 +28,9 @@ Choices made while building, by S6a Bricks. None was confirmed by the user unles
 | 19 | Everyone starts with light colors. A button in the header switches to dark, and the visitor's own browser remembers it. It uses one saved value, `theme`; `npm run check` still blocks any other storage | The user's choice (hub D-37). Without saving, the switch would reset on every page |
 | 20 | New Home, About and Join wording: a headline that says what the site is, the user's mission and vision, and a shorter "Who can join". The three quick wins left the home page | The user's review, in the hub's `website-review-log.md`. This replaces the old approved wording |
 | 21 | Sierra College is named only on the Join page | Hub D-36 |
+| 22 | The site uses the brain-and-house logo the user supplied on 2026-12-22, redrawn as vector art. `theme/assets/logo.svg` is the full logo; the header and browser tab use a simpler version (`mark-small.njk`, `icon.svg`) that stays clear when small | The user asked for the icons, the house and the branding to be reworked, and gave the logo |
+| 23 | The home page house is the logo opened up: brain, gable, keyhole door, chimney. The ten room drawings were redrawn with one line weight and four main object colors, and one main idea each | So the house, the drawings and the logo look like one set |
+| 24 | Dark green and rust now come from the logo. Main buttons are dark green, and wall colors are slightly softer. The club's name is in bold capitals, as in the logo; headings keep Caprasimo | Session's choice, to match the logo |
 
 ## Changes to S5's text
 

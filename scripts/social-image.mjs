@@ -8,7 +8,7 @@ await page.goto(server.at("/"));
 await page.evaluate(() => document.body.replaceChildren(document.querySelector(".house")));
 await page.addStyleTag({ content: `
   body { display: grid; place-items: center; height: 630px; background: #fcf8ed; }
-  .house { width: 1000px; } .roof { height: 90px; } .room span { display: none !important; } .room svg { height: 105px; margin-top: 8px; }` });
+  .house { width: 660px; margin: 0; } .room span { display: none !important; } .room svg { height: 82px; margin-top: 7px; }` });
 await page.screenshot({ path: "theme/assets/social.png" });
 await browser.close();
 server.close();

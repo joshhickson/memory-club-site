@@ -4,19 +4,20 @@
 
 :root {
   color-scheme: light;
-  --ink: #26351c;
+  --ink: #1d452f;
   --paper: #fcf8ed;
   --text: #10291f;
-  --heading: #0f4a32;
+  --heading: #1d452f;
   --link: #11603f;
   --rule: #cbd6c3;
-  --wall: #31401b;
-  --roof: #16593e;
+  --wall: #1d452f;
+  --mark: #1d452f;
+  --rust: #cb5a34;
   --note: #fce5b3;
   --quote: #e7f0d8;
   --label: #fcf7e9;
-  --button: #c2da61;
-  --button-text: #10291f;
+  --button: #1d452f;
+  --button-text: #fcf8ed;
   --display: Caprasimo, "Cooper Black", Georgia, serif;
 }
 /* Used only when a visitor turns on the switch in the header. */
@@ -27,23 +28,25 @@
   --heading: #f3f0df;
   --link: #c2da61;
   --rule: #38513f;
-  --wall: #4b6b45;
-  --roof: #2f7350;
+  --wall: #6fa585;
+  --mark: #f3f0df;
+  --button: #c2da61;
+  --button-text: #10291f;
   --note: #4d3a10;
   --quote: #1a3326;
 }
 
 /* Every technique has a wall color. Rooms stay lit in dark mode. */
-.room-link-method { --room: #fcdb9f; }
-.room-peg-system { --room: #aae4e2; }
+.room-link-method { --room: #fad797; }
+.room-peg-system { --room: #b3dfda; }
 .room-method-of-loci { --room: #fcf1d6; }
-.room-retrieval-practice { --room: #c4daa5; }
-.room-spaced-review { --room: #dbe691; }
+.room-retrieval-practice { --room: #c7dca6; }
+.room-spaced-review { --room: #dbe59c; }
 .room-substitute-words { --room: #fce5b3; }
-.room-formula-images { --room: #a1e0e0; }
-.room-names-and-faces { --room: #adddb0; }
+.room-formula-images { --room: #b3dfda; }
+.room-names-and-faces { --room: #b4dbb4; }
 .room-chunking { --room: #fcedca; }
-.room-interleaving { --room: #fbd088; }
+.room-interleaving { --room: #fad797; }
 
 *, ::before, ::after { box-sizing: border-box; }
 html { font: 112.5%/1.6 Atkinson, system-ui, sans-serif; -webkit-text-size-adjust: 100%; scroll-padding-top: 1rem; }
@@ -70,10 +73,21 @@ svg { display: block; }
 .top .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1.5rem; padding-block: 1rem; }
 .brand { display: flex; align-items: center; gap: .6rem; min-width: 0; flex: 0 1 auto; font: 400 1.2rem/1.15 var(--display); color: var(--heading); text-decoration: none; }
 .brand:hover span { text-decoration: underline; }
-.brand svg { width: 2.1rem; flex: none; }
-.status { font: 500 1rem/1.2 Atkinson, system-ui, sans-serif; }
+.brand svg { width: 2.9rem; flex: none; }
+.name { font: 800 1.2rem/1.1 Atkinson, system-ui, sans-serif; letter-spacing: .01em; text-transform: uppercase; }
+/* The logo. Its colors swap in dark mode. */
+.mark-line { stroke: var(--mark); }
+.mark-solid { fill: var(--mark); }
+.mark-paper { fill: var(--paper); }
+.mark-trim { stroke: var(--paper); }
+.mark-rust { fill: var(--rust); }
+.status { display: block; font: 500 1rem/1.2 Atkinson, system-ui, sans-serif; }
 .nav { display: none; }
 .nav ul, .foot ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; }
+.foot .wrap { display: flex; flex-wrap: wrap; gap: 1.5rem 3rem; align-items: center; }
+.foot .wrap > :last-child { flex: 1 1 24rem; min-width: 0; }
+.foot-logo { display: grid; justify-items: center; gap: .6rem; color: var(--heading); }
+.foot-logo svg { width: 7.5rem; }
 .nav a, .foot nav a, .menu a { display: inline-block; padding: .35rem 0; color: var(--text); }
 .nav a { text-decoration: none; }
 .nav a:hover { text-decoration: underline; }
@@ -126,15 +140,21 @@ svg { display: block; }
 .next { margin-top: 2.25rem; max-width: 30rem; }
 .next h2 { margin-bottom: .3em; }
 .hero-house h2 { margin: 1rem 0 0; font: 500 1rem/1.4 Atkinson, system-ui, sans-serif; text-align: center; }
-.roof { width: 104%; margin-left: -2%; height: clamp(3.5rem, 10vw, 5.5rem); fill: var(--roof); }
-.rooms { list-style: none; margin: 0; padding: 6px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; background: var(--wall); }
+.house { --mark: var(--wall); margin-inline: 3.2%; }
+.roof { width: 106.667%; margin: 0 0 -1px -3.333%; }
+.house::after { content: ""; display: block; height: 7px; margin: -7px -3% 0; border-radius: 4px; background: var(--wall); }
+.rooms { list-style: none; margin: 0; padding: 0 7px 7px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 7px; background: var(--wall); }
 .room { overflow: hidden; display: flex; margin: 0; background: var(--room); }
 .room a { display: flex; flex-direction: column; justify-content: flex-end; width: 100%; color: var(--ink); font-weight: 650; line-height: 1.2; text-decoration: none; }
 .room svg { width: 100%; height: clamp(4.5rem, 24vw, 6.5rem); margin-top: .8rem; }
-.room span { flex: 1; display: block; padding: .4rem .6rem .55rem; background: var(--label); border-top: 3px solid var(--ink); }
+.room span { flex: 1; display: block; padding: .4rem .6rem .55rem; background: var(--label); border-top: 4px solid var(--ink); }
 .room a:hover span { text-decoration: underline; }
 .room a:focus-visible { outline: 4px solid var(--ink); outline-offset: -7px; }
 .room a:focus-visible span { text-decoration: underline; }
+@media (max-width: 26rem) {
+  .room a { font-size: .92rem; }
+  .room span { padding-inline: .4rem; }
+}
 @media (min-width: 40rem) {
   .rooms { grid-template-columns: repeat(6, 1fr); }
   .room { grid-column: span 2; }
@@ -142,7 +162,10 @@ svg { display: block; }
   .room:nth-child(3) { grid-column: span 4; }
 }
 @media (min-width: 62rem) {
-  .hero { grid-template-columns: 5fr 7fr; gap: 3.5rem; align-items: center; }
+  .hero { grid-template-columns: 5fr 7fr; gap: 3.5rem; align-items: start; }
+  .hero-words { padding-top: 2.5rem; }
+  .room svg { height: 5.4rem; margin-top: .6rem; }
+  .room span { padding-block: .3rem .4rem; }
 }
 .purpose { margin-top: 4.5rem; }
 
@@ -190,7 +213,7 @@ blockquote > :last-child { margin-bottom: 0; }
 .links { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
 .links a { padding-block: .2rem; }
 .empty { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center; max-width: 46rem; margin-bottom: 2.5rem; }
-.empty svg { width: 11rem; flex: none; padding-top: .6rem; background: #fcdb9f; border: 3px solid var(--ink); }
+.empty svg { width: 11rem; flex: none; padding-top: .6rem; background: #fad797; border: 3px solid var(--ink); }
 .empty div { flex: 1 1 16rem; }
 .empty p { margin-bottom: .4em; }
 
