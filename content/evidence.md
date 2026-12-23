@@ -1,6 +1,6 @@
 ---
 title: Evidence
-description: What research says about each technique, how strong it is, and where it runs out.
+description: What research says about each technique, how strong it is, and what to read if you want to learn more.
 ---
 
 # Evidence
@@ -8,6 +8,51 @@ description: What research says about each technique, how strong it is, and wher
 Some of these techniques have been tested many times. Others have only a few small studies behind them. This page says which is which.
 
 We don't promise grades. Most of these studies measured how much people remembered, not how they did in a course.
+
+**On this page:** [reading material](#reading-material) · [strong evidence](#strong-evidence) · [good evidence for some uses](#good-evidence-for-some-uses) · [mixed or limited evidence](#mixed-or-limited-evidence) · [no direct evidence yet](#no-direct-evidence-yet)
+
+## Reading material
+
+You don't have to read studies to learn this. These guides and books explain the techniques in plain language. Each technique's page has a longer list.
+
+### Free guides to start with
+
+- [Memorization Strategies](https://learningcenter.unc.edu/tips-and-tools/enhancing-your-memory/), The Learning Center at UNC-Chapel Hill. Short and made for college students. It covers understanding first, memory techniques, testing yourself and spacing.
+- [Strengthening the Student Toolbox](https://www.aft.org/ae/fall2013/dunlosky), John Dunlosky. Compares study methods and says which are worth your time. Written for teachers, but easy to follow.
+- [How to Remember Anything Forever-ish](https://ncase.me/remember/), Nicky Case. An interactive comic that quizzes you as you go. It takes about 20 minutes. It's more certain about growing gaps between reviews than the research is.
+- [Memory (Encoding, Storage, Retrieval)](https://nobaproject.com/modules/memory-encoding-storage-retrieval), Kathleen McDermott and Henry Roediger, Noba. A free college textbook chapter on how memory works.
+
+### One free guide for each technique
+
+- **Retrieval practice:** [Learn How to Study Using... Retrieval Practice](https://www.learningscientists.org/blog/2016/6/23-1), The Learning Scientists. [More to read](/techniques/retrieval-practice/#reading-list)
+- **Spaced review:** [Learn How to Study Using... Spaced Practice](https://www.learningscientists.org/blog/2016/7/21-1), The Learning Scientists. [More to read](/techniques/spaced-review/#reading-list)
+- **Interleaving:** [Learn to Study Using… Interleaving](https://www.learningscientists.org/blog/2016/8/11-1), The Learning Scientists. [More to read](/techniques/interleaving/#reading-list)
+- **Method of loci:** [Memory Strategy: Memory Palace](https://ctl.stanford.edu/memory-strategy-memory-palace), Stanford Center for Teaching and Learning. [More to read](/techniques/method-of-loci/#reading-list)
+- **Names and faces:** [How to... improve your memory](https://www.bps.org.uk/psychologist/how-improve-your-memory), British Psychological Society. [More to read](/techniques/names-and-faces/#reading-list)
+- **Substitute words:** [How to Memorize Vocabulary Words Fast](https://artofmemory.com/blog/memorize-vocabulary-words/), Art of Memory. [More to read](/techniques/substitute-words/#reading-list)
+- **Peg system:** [The Pegword Method](https://examstudyexpert.com/pegword-method/), William Wadsworth, Exam Study Expert. [More to read](/techniques/peg-system/#reading-list)
+- **Link method:** [The Link and Story Methods](https://www.mindtools.com/a0tzgns/the-link-and-story-methods/), Mind Tools. [More to read](/techniques/link-method/#reading-list)
+- **Chunking:** [How to Use Chunking to Help with Memory](https://www.understood.org/en/articles/chunking-memory-strategies), Gail Belsky, Understood.org. [More to read](/techniques/chunking/#reading-list)
+- **Formula images:** [Visualizing the chain rule and product rule](https://www.3blue1brown.com/lessons/chain-rule-and-product-rule/), Grant Sanderson, 3Blue1Brown. [More to read](/techniques/formula-images/#reading-list)
+
+### Books
+
+Your college or public library may have these for free, so check there before you buy. We've read only the first one, and only in part. We chose the others from their descriptions and chapter lists.
+
+**On memory techniques**
+
+- [You Can Have an Amazing Memory](https://www.abebooks.com/9781907486975/Amazing-Memory-Learn-Life-Changing-Techniques-1907486976/plp), Dominic O'Brien. A memory champion explains how he worked out his methods, with exercises.
+- [Your Memory: How It Works and How to Improve It](https://www.hachettebookgroup.com/titles/kenneth-l-higbee-phd/your-memory/9780738212975/), Kenneth Higbee. By a psychology professor. The publisher says it covers the link, loci and peg systems.
+- [The Memory Book](https://www.penguinrandomhouse.com/books/103600/the-memory-book-by-harry-lorayne-and-jerry-lucas/), Harry Lorayne and Jerry Lucas. A well-known popular book, with linking and sound-alikes.
+- [Remember It!](https://www.abramsbooks.com/product/remember-it_9781419732560/), Nelson Dellis. An illustrated beginner's book by a four-time USA Memory Champion.
+- [Moonwalking with Einstein](https://www.penguinrandomhouse.com/books/301277/moonwalking-with-einstein-by-joshua-foer/9781594202292/), Joshua Foer. A journalist trains for a memory contest. It's a story, not a manual.
+
+**On studying for classes**
+
+- [Study Like a Champ](https://www.apa.org/pubs/books/study-like-a-champ), Regan Gurung and John Dunlosky. Written for students by two psychology professors.
+- [Make It Stick](https://www.hup.harvard.edu/books/9780674729018), Peter Brown, Henry Roediger and Mark McDaniel. Tells the research through stories.
+- [Outsmart Your Brain](https://www.simonandschuster.com/books/Outsmart-Your-Brain/Daniel-T-Willingham/9781982167172), Daniel Willingham. Tips for lectures, reading and exams, by a psychology professor.
+- [A Mind for Numbers](https://www.penguinrandomhouse.com/books/314056/a-mind-for-numbers-by-barbara-oakley-phd/), Barbara Oakley. How to study math and science, by an engineering professor.
 
 ## Strong evidence
 
