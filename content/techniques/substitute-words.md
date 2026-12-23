@@ -48,11 +48,11 @@ Deep in the brain, under the folded outer layer, is a group of small structures.
 | Term | Hook | Scene |
 |---|---|---|
 | **Thalamus** (THAL-uh-muss) | "the llamas" | **Llamas** run a mail room. They sort letters marked SIGHT, SOUND, TOUCH and TASTE. They wear clothespins on their noses, because smell doesn't come through here. |
-| **Amygdala** (uh-MIG-duh-luh) | "Amy's gala" | At **Amy's gala**, a fancy party, every guest is laughing, sobbing or screaming. Nobody will ever forget it. |
-| **Hypothalamus** (HY-poh-THAL-uh-muss) | *hypo-* really does mean "under" | In the basement **under the llamas** is the control room, with a thermostat, a fridge and a blood pressure gauge. |
-| **Hippocampus** (HIP-oh-KAM-pus) | "hippo on campus" | A **hippo** sits in the front row and writes down everything new. No hippo, no notes. |
+| **Amygdala** (uh-MIG-duh-luh) | "Amy G. Dala" | **Amy G. Dala** throws a party where every guest is laughing, sobbing or screaming. Nobody will ever forget it. Her name gives you the spelling, not the sound. |
+| **Hypothalamus** (HY-poh-THAL-uh-muss) | *hypo-* really does mean "under" | In the basement **under the llamas** is the control room, with a thermostat, a fridge and a blood pressure gauge. Runners leave with bottles marked HORMONES. |
+| **Hippocampus** (HIP-oh-KAM-pus) | "hippo on campus" | A **hippo** sits in the front row and writes down every new fact and event. No hippo, no notes. |
 
-Each scene shows the job as well as the sound. A hippo standing on a lawn would give you the name and nothing else.
+Each scene shows the job as well as the name. A hippo standing on a lawn would give you the name and nothing else.
 
 **Watch the trap.** *Hypothalamus* and *hippocampus* both make you think of a hippo. If both get one, you'll mix them up. So the first uses its real meaning, "under the thalamus", and only the second gets the hippo.
 
@@ -110,7 +110,7 @@ Set aside about 15 minutes the first time.
 
 ## Without pictures
 
-- **Make a sentence that holds both parts:** "The **hippo** on **campus** takes notes on everything new." Say it aloud a few times.
+- **Make a sentence that holds both parts:** "The **hippo** on **campus** takes notes on every new fact and event." Say it aloud a few times.
 - **Use word families.** Put *arthritis* and *arthroscopy* side by side, and notice the part they share.
 - **Use rhythm.** Tap the syllables while you say the term and its meaning.
 - **Use your strongest language.** If English isn't your first language, a sound-alike from your own language may come faster than an English pun.
@@ -182,7 +182,7 @@ Many Spanish words look like English words and mean the same thing. A few look a
 |---|---|---|---|
 | **la sopa** | Soup | soap | You lift a spoonful of **soup**, and soap bubbles float out |
 | **la ropa** | Clothes | rope | All your **clothes** hang on one long rope |
-| **el éxito** | Success | exit | You walk out the exit, and a crowd cheers your **success** |
+| **el éxito** | Success | exit | You burst out of the exit holding a first-prize trophy. The whole street cheers your **success** |
 
 If the first picture showed only soap, you'd say "soap" on the quiz. The real meaning has to be the main thing in the scene.
 
@@ -192,7 +192,7 @@ If the first picture showed only soap, you'd say "soap" on the quiz. The real me
 - *Necesito ropa nueva.* I need new clothes.
 - *La fiesta fue un éxito.* The party was a success.
 
-**Learn the *la* or *el* too.** Spanish nouns have a gender, and it changes the words around them. Practice *la ropa*, never just *ropa*.
+**Learn the *la* or *el* too.** Spanish nouns have a gender, and it changes the words around them. Most nouns that end in *-a* take *la*, and most that end in *-o* take *el*. All three words here follow that pattern. Learn the exceptions one at a time, such as *el día* (day) and *la mano* (hand). Practice *la ropa*, never just *ropa*.
 
 ### Check yourself
 
@@ -203,6 +203,7 @@ Cover the Spanish. Say "clothes", "success" and "soup" with *la* or *el*. Then m
 It's mixed. The method can work well, but not always.
 
 - **For it:** in three papers, college students learned psychology terms, such as parts of the brain or names of phobias. Those who used sound-alikes did better than those who studied another way, and that held when they had to *apply* the terms. In one of the three, they were still ahead five days later. The same two researchers worked on all three papers, so they aren't fully independent.
+- **Also for it:** four experiments with Spanish words, in [a 1974 report](https://suppescorpus.stanford.edu/sites/g/files/sbiybj32751/files/media/file/imsss_224.pdf), all favored sound-alikes. In one, college students who used them scored 59% right after studying, against 30% for students who repeated the words. In another, students used sound-alikes for some words and any other method they liked for the rest. The lead was smaller: 54% against 45%, a few days later. In the last one, students who could ask for a sound-alike whenever they wanted one did as well as when they got one for every word.
 - **Against it:** in four classroom experiments with Latin words, plain repetition won every time.
 - **In between:** in a study of 363 high school students, it helped with words that are easy to picture and made no difference for words that aren't.
 - **Over time:** a review of ten study techniques rated this one low, partly because the gains may not last. In another study, sound-alikes *plus* testing yourself beat sound-alikes alone a week later.
@@ -224,14 +225,12 @@ To see whether it helps you, take six stubborn terms. Use hooks for three and yo
 
 ### Books to buy
 
-We haven't read these yet.
-
-- [The Memory Book](https://www.penguinrandomhouse.com/books/103600/the-memory-book-by-harry-lorayne-and-jerry-lucas/), Harry Lorayne and Jerry Lucas. A well-known popular book on memory techniques, including sound-alikes.
-- [Fluent Forever](https://www.penguinrandomhouse.ca/books/224541/fluent-forever-revised-edition-by-gabriel-wyner/9780593797495), Gabriel Wyner. For language students. It covers a wider system of images, sounds and spaced flashcards.
+- [The Memory Book](https://www.penguinrandomhouse.com/books/103600/the-memory-book-by-harry-lorayne-and-jerry-lucas/), Harry Lorayne and Jerry Lucas. Chapter 4 teaches sound-alikes with the names of the states. Chapter 7 uses them for vocabulary, with many French and Portuguese examples.
+- [Fluent Forever](https://www.penguinrandomhouse.ca/books/224541/fluent-forever-revised-edition-by-gabriel-wyner/9780593797495), Gabriel Wyner. For language students. He starts with the sounds, then uses pictures and spaced flashcards with no English on them.
 
 ### Learn more about the examples
 
-We checked the course facts in these free sources. The hooks and scenes are our own.
+We checked the course facts in these free sources. We wrote the scenes. Some of the sound-alikes, such as Amy G. Dala, are common ones.
 
 - Brain structures and H.M.: [Psychology 2e, section 3.4](https://openstax.org/books/psychology-2e/pages/3-4-the-brain-and-spinal-cord), OpenStax
 - Medical word parts: [Understanding medical words](https://medlineplus.gov/appendixa.html), MedlinePlus. A long list for making your own cards.

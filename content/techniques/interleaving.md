@@ -56,7 +56,7 @@ In x³, the *base* is x and the *exponent* is 3. It means x · x · x. The dot m
 
 You can see why by writing them out. x³ · x² is (x · x · x) · (x · x), which is five x's. (x³)² is (x · x · x) · (x · x · x), which is six.
 
-If a rule is new to you, make up three problems of that kind and do those first. Come back when the steps make sense.
+If a rule is new to you, do two or three problems of that kind first, and check the answers. For the first three kinds, do Try It 1, 2 and 3 in [College Algebra 2e, section 1.2](https://openstax.org/books/college-algebra-2e/pages/1-2-exponents-and-scientific-notation). For adding like terms, do exercises 9 and 11 in [Elementary Algebra 2e, section 6.1](https://openstax.org/books/elementary-algebra-2e/pages/6-1-add-and-subtract-polynomials). Both books are free, with the answers in the Answer Key at the end. Come back when the steps make sense.
 
 ### The mixed set
 
@@ -196,6 +196,8 @@ You often measure a small group, called a *sample*, to estimate something about 
 
 Here *n* is how many you sampled and *s* is the standard deviation. The small ₁ and ₂ mean group 1 and group 2. You get *t* from a table or calculator. It depends on the sample size.
 
+If these are new to you, do two of each kind from your textbook first, and check the answers.
+
 ### The mixed set
 
 Name the kind and the clue for all six. Then find each 95% confidence interval. All the samples are random, and the measurements are roughly bell-shaped.
@@ -241,8 +243,8 @@ This one has no calculations. It uses four terms that students often confuse.
 
 | What happened | Something is added | Something is taken away |
 |---|---|---|
-| **The behavior goes up** | Positive reinforcement | Negative reinforcement |
-| **The behavior goes down** | Positive punishment | Negative punishment |
+| **The behavior goes up** | Positive reinforcement. You visit a café and get a free cookie. You go there more. | Negative reinforcement. You close a window and the draft stops. You close it more often. |
+| **The behavior goes down** | Positive punishment. You touch a cactus and it pricks you. You touch it less. | Negative punishment. You talk during a movie and your friend takes the popcorn away. You talk less. |
 
 ### The mixed set
 
@@ -254,6 +256,8 @@ Name the kind and give the clue.
 4. A cat jumps on the counter and lands on sticky tape. It jumps up there less often.
 5. Each late lab report loses you ten points. You hand in fewer late reports.
 6. You put on headphones, and the noise in the hall goes away. You start wearing them more.
+7. You reply to a group chat at 2 a.m. and get a string of annoyed messages. You reply at night less often.
+8. You post your sketches online and people leave kind comments. You post more.
 
 Finish before you read on.
 
@@ -265,6 +269,8 @@ Finish before you read on.
 4. **Positive punishment.** Sticky tape is *added*, and jumping goes *down*.
 5. **Negative punishment.** Points are *taken away*, and late reports go *down*.
 6. **Negative reinforcement.** Noise is *taken away*, and wearing headphones goes *up*.
+7. **Positive punishment.** Annoyed messages are *added*, and replying at night goes *down*.
+8. **Positive reinforcement.** Kind comments are *added*, and posting goes *up*.
 
 **What the mixing taught you:** ask two questions, in order. *Did the behavior go up or down?* Then, *was something added or taken away?* Don't decide by whether it sounds pleasant. If you called number 1 a punishment because alarms are annoying, that's the mix-up this set is for.
 
@@ -272,6 +278,7 @@ Finish before you read on.
 
 It's good for some uses, with real limits. The [Evidence page](/evidence/#interleaving) has the sources.
 
+- **All together.** A [review of 59 studies](https://doi.org/10.1037/bul0000209) found that mixing helped a moderate amount overall, but only a small amount in math.
 - **Math.** In 54 seventh-grade classes, students did mixed or one-kind assignments for four months. On a surprise test a month later, the mixed group averaged 61% and the other group 38%.
 - **College physics.** In a course with 350 students, mixed homework led to higher averages on two surprise tests: 54% against 43%, and 47% against 27%. But on the regular midterms, there was no clear difference. The researchers point out that most students crammed for those.
 - **Science ideas.** High school students remembered more from quizzes that mixed several concepts than from quizzes that covered one at a time: 63% against 54%, a month later.
@@ -293,10 +300,8 @@ It also takes longer. All 15 teachers in the seventh-grade study said so. And so
 
 ### Books to buy
 
-We haven't read these yet. We chose them from their chapter lists and descriptions.
-
-- [Make It Stick](https://www.hup.harvard.edu/books/9780674729018), Peter Brown, Henry Roediger and Mark McDaniel. Two of the authors are memory researchers. Chapter 3, "Mix Up Your Practice," is about this method.
-- [How We Learn](https://www.penguinrandomhouse.com/books/221559/how-we-learn-by-benedict-carey/9780812984293/), Benedict Carey. By a science reporter. Chapter 8, "Being Mixed Up," is the closest part.
+- [Make It Stick](https://www.hup.harvard.edu/books/9780674729018), Peter Brown, Henry Roediger and Mark McDaniel. Two of the authors are memory researchers. Chapter 3, "Mix Up Your Practice," is about this method. It also recommends mixing whole subjects, which goes further than the studies on this page.
+- [How We Learn](https://www.penguinrandomhouse.com/books/221559/how-we-learn-by-benedict-carey/9780812984293/), Benedict Carey. By a science reporter. Chapter 8, "Being Mixed Up," is the closest part. We haven't read this one yet. We chose it from its chapter list and description.
 
 ### Learn more about the examples
 

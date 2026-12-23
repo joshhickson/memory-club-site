@@ -44,7 +44,7 @@ This page is about *when* to come back. For *what to do* when you get there, see
 |---|---|
 | In 1 week | Day 1, day 3 and the day before the test |
 | In 4 or 5 weeks | Day 1, about day 8, about day 20 and the day before the test |
-| At the end of the term | Day 1, about day 7, then about every 3 weeks |
+| At the end of the term | Day 1, about day 7, then about every 3 weeks, and the day before the test |
 
 Day 1 is the day after you learn it.
 
@@ -65,7 +65,7 @@ A *hypothesis test* uses data to decide about a claim. You start with the *null 
 | **Type I error** | Rejected the null | The null was true | A false alarm |
 | **Type II error** | Didn't reject the null | The null was false | A miss |
 
-Take a smoke alarm. The null is "there's no fire." A Type I error is the alarm going off when there's no fire. A Type II error is silence during a real fire.
+A smoke alarm is [a common way to teach this](https://www.jmp.com/en/statistics-knowledge-portal/inferential-statistics/hypothesis-testing/type-i-and-type-ii-errors). The null is "there's no fire." A Type I error is the alarm going off when there's no fire. A Type II error is silence during a real fire.
 
 ### The plan
 
@@ -86,9 +86,9 @@ The student fixes the answer, then closes the notes and explains it again before
 
 ### Check yourself
 
-A fire station gets a call. The null is "this is a false call." The crew decides not to go, and there really is a fire. Which type of error is it?
+A parking officer checks a car. The null is "this driver paid." What would a Type I error be here, and what would a Type II error be?
 
-**Answer:** Type II. The null was false, and they didn't reject it.
+**Answer:** Type I: the driver paid but gets a ticket. The null was true, and the officer rejected it. Type II: the driver didn't pay and gets no ticket. The null was false, and the officer didn't reject it.
 
 ## Steps
 
@@ -99,7 +99,9 @@ A fire station gets a call. The null is "this is a false call." The crew decides
 5. **On each day, recall before you look.** Then check, fix the misses and try those again until each has been right once.
 6. **Ask a little more each time.** First say it, then use it on a new problem, then explain why.
 7. **Mix in something old.** Give about a quarter of each session to earlier topics.
-8. **If you skip a day, do it the next day you can.** Late is fine. Don't start the whole plan again.
+8. **If you skip a day, do it the next day you can.** Late is fine, as long as it's before the test. Don't start the whole plan again.
+
+**If you're far behind,** cut back on new material until you've caught up, and start small: about five flashcards on the first day. That's Gabriel Wyner's advice in [Fluent Forever](https://www.penguinrandomhouse.ca/books/224541/fluent-forever-revised-edition-by-gabriel-wyner/9780593797495), a book about learning languages. We'd add: review each overdue topic once, nearest test first. You don't need to make up every date you missed.
 
 Later reviews go faster, because relearning is quicker than learning.
 
@@ -107,8 +109,8 @@ Later reviews go faster, because relearning is quicker than learning.
 
 Do the math before you add a lot of new material.
 
-- **New items a day** = items to learn ÷ days you have. For 60 terms in 12 days, that's 5 a day.
-- **Then count the reviews.** With three reviews each, 5 new terms a day soon means about 15 old ones a day as well.
+- **New items a day** = items to learn ÷ days you'll spend learning them. Keep the last couple of days for review only. For 60 terms in 12 days, learn them in the first 10. That's 6 a day.
+- **Then count the reviews.** With three reviews each, 6 new terms a day soon means about 18 old ones a day as well.
 
 If that's more than you have time for, start earlier or choose what matters most.
 
@@ -164,7 +166,7 @@ In 1787, delegates from the states argued about how to share power in a new Cong
 | **New Jersey Plan** | One | The same for every state | Small states |
 | **Great Compromise** | Two | By population in the House, two per state in the Senate | Both could accept it |
 
-That raised a new question: who counts as "population"? Under the *Three-Fifths Compromise*, a state could count three-fifths of the people enslaved there. That gave slaveholding states more seats in the House, while enslaved people had no say at all.
+That raised a new question: who counts as "population"? Under the *Three-Fifths Compromise*, a state could count three-fifths of the people enslaved there. That gave slaveholding states more seats in the House than if only free people had been counted, while enslaved people had no say at all.
 
 ### The plan
 
@@ -175,9 +177,9 @@ The unit has three topics, one a week. The student sets aside about 30 minutes e
 | Week 1 | The three plans | None yet |
 | Week 2 | The Three-Fifths Compromise | Redraw the table of plans |
 | Week 3 | The three branches of government | Explain both compromises |
-| Week 4, just before the exam | Nothing new | All three topics, mixed, and one practice essay |
+| Week 4, just before the exam | Nothing new | All three topics, mixed, and an outline for one practice essay |
 
-The first topic comes back three times, and there's nothing new in the last week. The student didn't need to track a single fact.
+The first topic comes back three times, and there's nothing new in the last week. The student didn't need to track a single fact. The plan skips the day 1 review to keep things simple.
 
 ### One review up close
 
@@ -186,6 +188,8 @@ It's week 2, and the notes are closed. The student writes, "The New Jersey Plan 
 **Check:** that's the Great Compromise. The New Jersey Plan had *one* house, with equal votes. The student fixes the table and adds a reason: small states wanted equal votes, because seats based on population would leave them with little power.
 
 ### Check yourself
+
+Cover the table of plans first.
 
 1. Which plan would a state with a very large population prefer, and why?
 2. Which part of today's Congress comes from the small states' side of the argument?
@@ -220,7 +224,7 @@ We haven't read the first two yet.
 
 ### Learn more about the examples
 
-We checked the course facts in these free textbooks. The cases, answers and plans are our own.
+We checked the course facts in these free textbooks. The students' answers and the plans are our own.
 
 - Type I and Type II errors: [Introductory Statistics 2e, section 9.2](https://openstax.org/books/introductory-statistics-2e/pages/9-2-outcomes-and-the-type-i-and-type-ii-errors), OpenStax
 - The plans for Congress: [American Government 4e, section 2.3](https://openstax.org/books/american-government-4e/pages/2-3-the-development-of-the-constitution), OpenStax

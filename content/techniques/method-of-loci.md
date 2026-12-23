@@ -50,8 +50,8 @@ For an infection to spread, six things have to line up. Together they're called 
 
 The place is a small apartment. You come in at the front door and always go around the same way. Picture each stop before you read the next. Each scene shows what the link *does*, so it can remind you of the meaning as well as the name.
 
-1. **Front door: infectious agent.** A spiky green germ is picking your lock. This is the one that starts all the trouble.
-2. **Shoe rack: reservoir.** The germ's whole family has moved into your shoes. They have tiny beds, a kitchen and new babies in every boot. This is where they live and multiply.
+1. **Front door: infectious agent.** A spiky green germ in dark glasses, like a secret *agent*, leans on your front door so it won't open. This is the one that causes the disease.
+2. **Shoe rack: reservoir.** Every boot is full of water, like a little *reservoir*. The germ's whole family has moved in, with new babies floating everywhere. This is where they live and multiply.
 3. **Couch: portal of exit.** Your friend on the couch gives a huge sneeze. Germs fly out of their nose, cheering, like passengers leaving a plane.
 4. **Kitchen sink: mode of transmission.** An unwashed hand reaches for the tap. Germs ride on the fingers as if they were on a bus, and hop off onto the handle.
 5. **Fridge: portal of entry.** Someone stands at the open fridge and bites into a sandwich. The germs slide in through the mouth.
@@ -97,7 +97,7 @@ Set aside about 20 minutes the first time. That's our guess, and you'll get fast
 
 1. Choose one list from this week's notes, with 5 to 8 items. Check it against your textbook, so nothing is missing.
 2. Beside each item, write one line on what it does or why it matters.
-3. List your stops on the [palace map](/templates/palace-map/). Walk the empty route twice.
+3. List your stops on the [palace map](/templates/palace-map/). Walk the empty route until you don't have to think about the next stop.
 4. Close your notes. Place one item at each stop.
 5. Walk the route, saying each item and its meaning. Mark any stop that was empty or wrong.
 6. Fix those stops, and walk it once more.
@@ -158,10 +158,10 @@ The place is a classroom. Start at the door and go around the room.
 |---|---|---|---|
 | 1. Door | Congress couldn't tax. It could only ask the states for money | The states often didn't pay, so the government couldn't pay its debts | Congress sits by the door with an empty hat while thirteen people walk past |
 | 2. Whiteboard | Congress couldn't regulate trade | Cheap British goods poured in, and states taxed each other's goods | Cheap teapots pour out of the board. Two students charge each other a toll to get by |
-| 3. Teacher's desk | Congress couldn't raise an army. It could only ask the states for soldiers | It had no troops to send when farmers in debt rebelled in Massachusetts in 1786 and 1787 (Shays' Rebellion) | Farmers with pitchforks climb onto the desk. The teacher phones for soldiers, and the phone rings and rings |
+| 3. Teacher's desk | Congress couldn't raise an army. It could only ask the states for soldiers | It had no troops to send when farmers in debt rebelled in Massachusetts in 1786 and 1787 (Shays' Rebellion) | Farmers in dark **shades** (for *Shays*) climb onto the desk with pitchforks. The teacher phones for soldiers, and the phone rings and rings |
 | 4. Student desks | Each state had one vote, whatever its size | People in large states had less say per person | A giant and a mouse sit side by side. Each holds one ballot |
 | 5. Window | Changing the Articles took a yes from every one of the thirteen states | Problems were very hard to fix | Thirteen padlocks hold the window shut. Twelve are open |
-| 6. Clock | There was no national court system | The national government had no courts to help enforce its power | A judge's robe hangs empty under the clock |
+| 6. Clock | There was no national court system | The national government had no courts to help enforce its power | A judge's empty robe is caught on the clock's hands and goes around with them. Congress holds up a law, but no judge is there to help enforce it |
 
 ### From the walk to an essay
 
@@ -184,6 +184,8 @@ The same idea works for a speech or a presentation. Put one main point at each s
 
 Studies generally find that this method helps people recall lists in order. How much it helps is unclear. A 2025 review rated the evidence for young adults as very uncertain, because many of the studies had weaknesses. Much of the research uses lists of words, not course material.
 
+Most tests came right after learning. [One study](https://pubmed.ncbi.nlm.nih.gov/10997231/) also tested people two days later. The 2025 review says this method beat simply repeating the words, especially after the delay. But people who thought of organizing or picturing the words on their own did about as well later as people who were taught this method.
+
 One study did use a real course. Medical students who had lectures plus a memory palace session on diabetes scored higher than students who had lectures plus time to study on their own. It's a single study at one college, with a high risk of bias, so it can't promise you anything about grades. The [Evidence page](/evidence/#method-of-loci) has the sources.
 
 To see whether it helps you, learn two similar lists, one with a palace and one your usual way. Spend the same time on each, including the time to set up the palace. Test both a few days later.
@@ -201,7 +203,7 @@ To see whether it helps you, learn two similar lists, one with a palace and one 
 ### Books to buy
 
 - [You Can Have an Amazing Memory](https://www.abebooks.com/9781907486975/Amazing-Memory-Learn-Life-Changing-Techniques-1907486976/plp), Dominic O'Brien. Chapters 9, 10 and 12 are the ones to read. He explains how he learned the method by trial and error, including a route of shops that failed because they looked too much alike.
-- [Remember It!](https://www.abramsbooks.com/product/remember-it_9781419732560/), Nelson Dellis. An illustrated how-to by a four-time USA Memory Champion. We haven't read it yet.
+- [Remember It!](https://www.abramsbooks.com/product/remember-it_9781419732560/), Nelson Dellis. An illustrated how-to by a four-time USA Memory Champion. Chapter 4 teaches this method, which he calls the Journey Method. Some of his sample pictures are crude, so make your own.
 - [Moonwalking with Einstein](https://www.penguinrandomhouse.com/books/301277/moonwalking-with-einstein-by-joshua-foer/9781594202292/), Joshua Foer. A journalist trains for a memory contest. It's a story, not a manual, but chapter 5 shows how a first memory palace gets built.
 
 ### Learn more about the examples

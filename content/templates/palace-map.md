@@ -12,7 +12,7 @@ description: Ten stops along a route you know, with one thing to remember at eac
 
 1. Name a place you know well.
 2. Write your stops in the order you reach them. Five is plenty for a first try.
-3. Go over the empty route twice.
+3. Go over the empty route until you don't have to think about the next stop.
 4. Put one item at each stop, and write what happens there.
 5. Fold back or cover the last two columns, and recall.
 

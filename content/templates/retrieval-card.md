@@ -10,7 +10,7 @@ description: Flashcards with space for the question, the answer, why it's right 
 
 **How to use it**
 
-1. Put one question on each card.
+1. Put one small question on each card. For a formula, [make three cards](/techniques/retrieval-practice/#write-cards-you-can-mark).
 2. Answer aloud or on scrap paper before you turn it over.
 3. Mark the card honestly. A peek counts as a miss.
 4. If you miss it, fix it and try again until you get it right once. Do it first at your next review.
@@ -40,13 +40,11 @@ ______________________________________________
 
 ## Back of the card
 
-**Answer, in my own words:** ______________________________
+**Answer, in my own words (for a problem, the steps):** ______________________________
 
-**Why, or when it applies:** ______________________________
+**Why, if it helps:** ______________________________
 
-**The usual mistake:** ______________________________
-
-**An example or problem that uses it:** ______________________________
+**The usual mistake (for a problem card):** ______________________________
 
 **Hook, if I need one (sound-alike, image or phrase):** ______________________________
 
@@ -70,16 +68,17 @@ ______________________________________________
 **Front**
 
 - Course and topic: Calculus, derivatives
-- Question: What is the product rule, and when can I use it?
+- Question: What is the derivative of x² · sin x?
 - Type: use it on a problem
 
 **Back**
 
-- Answer: The derivative of the first times the second, plus the first times the derivative of the second. (f · g)′ = f′ · g + f · g′
-- When it applies: Two functions multiplied together, when both have derivatives
-- The usual mistake: Multiplying the two derivatives, f′ · g′
-- Problem: The derivative of x² · sin x is 2x · sin x + x² · cos x
+- Answer: The first part is x², with derivative 2x. The second is sin x, with derivative cos x. So the answer is 2x · sin x + x² · cos x
+- Why: Two functions are multiplied, so use the product rule
+- The usual mistake: Multiplying the two derivatives, 2x · cos x
 - Hook: Fran (f) and Gus (g) take turns changing. "Changing" means taking the derivative
+
+Two more cards go with this one: "What is the product rule?" and "When can I use the product rule?"
 
 ## Better questions
 
@@ -87,7 +86,7 @@ ______________________________________________
 |---|---|
 | "What is osmosis?" | "Why does a raisin swell in water?" |
 | "List three causes." | "Which cause mattered most, and why?" |
-| "What's the formula?" | "What's the formula, and when does it not apply?" |
+| "What's the formula, and when does it apply?" | Two cards: "What's the formula?" and "When can I use it?" |
 
 </div>
 

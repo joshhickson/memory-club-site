@@ -164,7 +164,7 @@ Set aside about 20 minutes, for **one** formula.
 5. Turn the page over. Write the formula, then check every symbol.
 6. Solve one homework problem that uses it.
 
-Then make a [retrieval card](/templates/retrieval-card/) with four things: the formula, when it's true, the common error, and a problem that uses it.
+Then make three [retrieval cards](/templates/retrieval-card/): one asks for the formula, one asks when it's true, and one gives a problem that uses it. Put the common error on the back of the problem card.
 
 **Tomorrow,** start with a problem and not with the scene. **In a few days,** mix it with problems that need other formulas, so you also practice choosing. [Interleaving](/techniques/interleaving/) shows how. Once you can write the formula without the scene, you can let the scene go.
 
@@ -217,13 +217,13 @@ The **ideal gas law** connects four things you can measure about a gas:
 
 ### The scene
 
-A bounce house is full of kids. The kids are the gas particles. *P* is how hard they thump each bit of the walls, and *V* is the size of the house. *n* is how many kids there are, and *T* is how much energy they have. *R* never changes, so it isn't in the scene.
+A bounce house is full of kids. The kids are the gas particles. *P* is how hard they thump each bit of the walls, and *V* is the size of the house. *n* is how many kids there are, and *T* is how much energy they have. *R* never changes, so nothing in the scene acts it out. Don't leave it out of the formula, and remember that its number depends on which units you use.
 
 | What happens | In the scene | In the formula |
 |---|---|---|
 | The house shrinks to half its size | The same kids hit each bit of the walls twice as often | *V* halves, so *P* doubles |
 | Twice as many kids get in | Twice as much thumping | *n* doubles, so *P* doubles |
-| The kids get more energy, and the walls can stretch | The house swells | *T* goes up, so *V* goes up |
+| The kids get twice the energy, and the walls can stretch | The house swells to twice its size | *T* doubles in kelvin, so *V* doubles |
 | The kids have no energy at all | No thumping | *T* = 0, so *P* = 0 |
 
 In each row, everything the row doesn't mention stays the same.
@@ -270,8 +270,8 @@ To see whether a scene helps you, pick two formulas you keep missing. Make a sce
 
 ### Books to buy
 
-- [A Mind for Numbers](https://www.penguinrandomhouse.com/books/314056/a-mind-for-numbers-by-barbara-oakley-phd/), Barbara Oakley. How to study math and science, by an engineering professor. We haven't read it yet.
-- [Your Memory: How It Works and How to Improve It](https://www.hachettebookgroup.com/titles/kenneth-l-higbee-phd/your-memory/9780738212975/), Kenneth Higbee. By a psychologist who studied math stories like these. We haven't read it yet.
+- [A Mind for Numbers](https://www.penguinrandomhouse.com/books/314056/a-mind-for-numbers-by-barbara-oakley-phd/), Barbara Oakley. How to study math and science, by an engineering professor. Chapter 14 shows how to find the hidden meaning in an equation.
+- [Your Memory: How It Works and How to Improve It](https://www.hachettebookgroup.com/titles/kenneth-l-higbee-phd/your-memory/9780738212975/), Kenneth Higbee. By a psychologist who studied math stories like these. It mentions them only briefly.
 
 ### Learn more about the examples
 
