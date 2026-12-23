@@ -75,7 +75,7 @@ Look away and run the chain from the bottle. At each picture, say the stage's na
 ## Steps
 
 1. **Understand the list first.** Say what each item means in your own words. A chain can't fix a list you don't understand.
-2. **Write the items in order.** Start with 5 to 10. That's our suggestion; we found no tested limit.
+2. **Write the items in order,** and check the list against your textbook or notes, so nothing is missing. Start with 5 to 10. That's our suggestion; we found no tested limit.
 3. **Give each item a picture.** The best one shows what the item does or means. Next best is an example of it. If neither works, use something that [sounds like the word](/techniques/substitute-words/).
 4. **Put yourself in the first scene,** so you know where the chain starts.
 5. **Join item 1 to item 2 with one action.** One thing hits, opens, spills on, chases or turns into the other. Use the first link that comes to mind.
@@ -97,7 +97,7 @@ Set aside about 15 minutes the first time. You'll get faster.
 5. Turn the page over. Write the list from memory, with the meanings.
 6. Change only the link that failed.
 
-**Tomorrow,** write the list again *before* you look at it. **Next week,** do it once more, starting from the middle. The [spaced review](/techniques/spaced-review/) page explains why the gaps help.
+**Tomorrow,** write the list again *before* you look at it. **Next week,** do it once more, starting from the middle. If your exam is further off, come back every few weeks until then. The [spaced review](/techniques/spaced-review/) page explains why the gaps help.
 
 **Test the meaning too.** For each item, ask "What would be an example?" or "What happens if this step fails?" If you can recite the list but can't answer, you have the names and not the material yet.
 
@@ -119,9 +119,9 @@ Build a chain of words. Write one short sentence per link, with a strong verb: "
 - **You need to jump to item 6.** You have to run a chain to get there. Use the [peg system](/techniques/peg-system/), which gives each number its own object.
 - **The list is long.** One broken link can cost you everything after it. Use the [method of loci](/techniques/method-of-loci/), which puts each item in a place you know.
 - **The same item comes up again and again.** The chain can jump to the wrong place. Mark each one differently, as in the [heart example](#example-2-anatomy), or use the method of loci.
-- **There's no order to keep,** as with terms and their definitions. Make one picture for each pair, or test yourself with [retrieval practice](/techniques/retrieval-practice/).
+- **There's no order to keep,** as with terms and their definitions, or a set of formulas. Make one picture for each pair, or test yourself with [retrieval practice](/techniques/retrieval-practice/).
 - **The order comes from a reason you can explain.** If each step causes the next, learn the reason first. You may not need a chain.
-- **You have to explain or solve something.** A chain stores the order. It won't do the thinking, so work practice problems too.
+- **You have to explain or solve something.** A chain can remind you of the steps for a type of math problem, but you still have to practice solving them.
 
 ## Example 2: anatomy
 
