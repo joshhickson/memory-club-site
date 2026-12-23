@@ -251,10 +251,10 @@ If you forget step 1 and use 25, you get about 1.03 L, which is far too small.
 
 It's thin. We found no study that tests scenes like these on college formulas.
 
-- **Children:** stories that act out math rules helped in small studies. In one, 8-year-olds learned fraction rules through a story about joggers and a swimming pool. We read about it in a later review, not in the original.
-- **College students:** in one small calculus study, an arrow *diagram* helped students use the chain rule. That's a picture, but not a scene.
+- **Children and teenagers:** stories that act out math rules helped in small studies. In one, 8-year-olds learned fraction rules through a story about joggers and a swimming pool. We read about it in a later review, not in the original. In another, 13- and 14-year-olds with learning disabilities in math kept their gains longer with stories than with copying the steps.
+- **College students:** in one small calculus study, an arrow *diagram* helped students use the chain rule. That's a picture, but not a scene. In a [survey of 1,323 statistics students](/evidence/#formula-images), the memory aids they could remember weren't always the ones they could use on a problem. That's why step 9 has you solve one.
 
-Practice has better support, and spreading it over days helps. The [Evidence page](/evidence/#formula-images) has the sources.
+Spreading practice over several days has better support. For testing yourself, the evidence in math is thinner: a [2025 review](/evidence/#retrieval-practice) combined seven studies and found a small gain that could be chance. The [Evidence page](/evidence/#formula-images) has the sources.
 
 To see whether a scene helps you, pick two formulas you keep missing. Make a scene for one and only practice the other, for the same amount of time. Test both a week later.
 

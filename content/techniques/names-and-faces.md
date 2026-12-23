@@ -47,7 +47,7 @@ If you only do part of this, do steps 1, 4, 5 and 6.
 
 In an introductory biology course, your group splits up the parts of a cell. Each person will explain one part next week. You need to know who has what, and you need to know the biology. The people here are made up.
 
-A *cell* is the smallest unit of a living thing. An *organelle* is a part inside a cell with its own job. *Proteins* are large molecules that do much of the cell's work. *DNA* carries the instructions for making them.
+*Cells* are what every living thing is built from. An *organelle* is a part inside a cell with its own job. *Proteins* are large molecules that do much of the cell's work. *DNA* carries the instructions for making them.
 
 | Person | Cell part | What it does | The link |
 |---|---|---|---|
@@ -146,7 +146,7 @@ Look at each painting before you read about it.
 
 - **What gives it away:** hard, bright light against near-black shadow. One figure fills the whole picture, with her head thrown back. Gentileschi learned from the work of Caravaggio, an Italian painter known for this kind of light.
 - **The subject:** Mary Magdalene is a follower of Jesus in the Bible. *Ecstasy* here means being swept up in religious feeling.
-- **Name picture:** "**art mystery**", for *Artemisia* (ar-teh-MEE-zee-uh).
+- **Name picture:** "**art mystery**", for *Artemisia* (in Italian, ar-teh-MEE-zyah).
 - **Scene:** a spotlight snaps on in a pitch-dark room and catches a woman with her head thrown back. Who is holding the light? It's an art mystery.
 
 ### Tell the two dark ones apart
@@ -168,7 +168,7 @@ The page titles give the answers away, so ask a friend to show you only the pict
 
 ### What you're learning
 
-This one is optional. In the chapter on learning, an exam might give you a name and ask for the idea, or the other way around. In psychology, *learning* means a lasting change in behavior or knowledge that comes from experience.
+This one is optional. In the chapter on learning, an exam might give you a name and ask for the idea, or the other way around. In psychology, you've *learned* something when an experience changes what you do or know, and the change lasts.
 
 Find each person's photo in your textbook or online. Then put **what they showed** into the scene.
 

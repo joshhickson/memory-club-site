@@ -14,7 +14,7 @@ A new term can sound like noise. Find something familiar in its sound, then pict
 
 Many first-year courses are partly a language course. Psychology, anatomy, biology and law all hand you dozens of new words, and it's hard to follow a lecture until you know them.
 
-You can reread "amygdala" twenty times and still have nothing to hold on to. A sound-alike gives you a way in. Researchers call this the *keyword method*, so search for that name if you want to read more.
+Repeating "amygdala" to yourself may be enough to learn it. When it isn't, a sound-alike gives you something to hold on to. Researchers call this the *keyword method*, so search for that name if you want to read more.
 
 ## How it works
 

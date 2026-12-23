@@ -124,7 +124,7 @@ This takes about ten minutes.
 
 **If you don't want to track anything,** review each class the day after it meets, then spend a few minutes on something older.
 
-**If you use cards,** try the box method. New cards start in section 1. A right answer moves a card up a section, and a miss sends it back to 1. Look at section 1 every day, section 2 every two days, section 3 every four days, and so on. Free flashcard apps such as Anki do the scheduling for you.
+**If you use cards,** try the box method. New cards start in section 1. A right answer moves a card up a section, and a miss sends it back to 1. Look at section 1 every day, section 2 every two days, section 3 every four days, and so on. A flashcard app such as Anki can do the scheduling for you. It's free on computers and Android phones, but not on iPhones.
 
 ## Common mistakes
 
@@ -223,4 +223,4 @@ We haven't read the first two yet.
 We checked the course facts in these free textbooks. The cases, answers and plans are our own.
 
 - Type I and Type II errors: [Introductory Statistics 2e, section 9.2](https://openstax.org/books/introductory-statistics-2e/pages/9-2-outcomes-and-the-type-i-and-type-ii-errors), OpenStax
-- The plans for Congress: [American Government 3e, section 2.3](https://openstax.org/books/american-government-3e/pages/2-3-the-development-of-the-constitution), OpenStax
+- The plans for Congress: [American Government 4e, section 2.3](https://openstax.org/books/american-government-4e/pages/2-3-the-development-of-the-constitution), OpenStax

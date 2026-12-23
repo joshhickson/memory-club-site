@@ -142,7 +142,9 @@ Don't skip the later tests. In a [small study of the Krebs cycle](/evidence/#peg
 
 ## Using the same pegs again
 
-Pegs don't get used up, but a new list can push out an old one. What to do depends on how long you need the first list.
+Pegs don't get used up. In [two experiments](/evidence/#peg-system), students used the same ten pegs for several lists, with a sound-alike for each item. Two and five days later, they still remembered more than students who used their own best method.
+
+A new list can still push out an old one, though. What to do depends on how long you need the first list.
 
 - **You don't need the old list anymore,** as with errands. Just reuse the pegs.
 - **You need both lists.** Use shape pegs for one and sound pegs for the other.
@@ -210,9 +212,9 @@ The usual mix-up is V and VII, because both serve the face. V *feels* the face a
 
 ## How good is the evidence?
 
-It fits the job, but there isn't much of it. In a study of 150 college students, those taught pegs or the method of loci did best at putting 20-word lists in exact order. In another, junior high students who learned a peg rhyme remembered more than twice as much right afterward as students who learned the lists their own way.
+It fits the job, but there isn't much of it. In a study of 150 college students, those taught pegs or the method of loci did best at putting 20-word lists in exact order. In another, junior high students who learned a peg rhyme remembered more than twice as much right afterward as students who learned the lists their own way. Half of those 60 students had learning disabilities, and the rhyme helped both halves about equally.
 
-Results after a delay are mixed. One study found that people taught pegs did about as well later as people who came up with their own ways to organize or picture the list. Nearly all of this research uses lists of simple words, and we found nothing that shows better grades. The [Evidence page](/evidence/#peg-system) has the sources.
+Results after a delay are mixed. One study found that people taught pegs did about as well later as people who came up with their own ways to organize or picture the list. In the two experiments above, where students reused their pegs, the benefit was still there five days later. Nearly all of this research uses lists of simple words, and we found nothing that shows better grades. The [Evidence page](/evidence/#peg-system) has the sources.
 
 ## Reading list
 

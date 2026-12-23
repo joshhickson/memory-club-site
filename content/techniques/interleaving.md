@@ -305,5 +305,5 @@ We checked the course facts in these free textbooks. The problems are our own.
 - Exponents: [College Algebra 2e, section 1.2](https://openstax.org/books/college-algebra-2e/pages/1-2-exponents-and-scientific-notation), OpenStax
 - One mean: [Introductory Statistics 2e, section 8.2](https://openstax.org/books/introductory-statistics-2e/pages/8-2-a-single-population-mean-using-the-student-t-distribution), OpenStax
 - One proportion: [Introductory Statistics 2e, section 8.3](https://openstax.org/books/introductory-statistics-2e/pages/8-3-a-population-proportion), OpenStax
-- Two means: [Introductory Statistics 2e, section 10.1](https://openstax.org/books/introductory-statistics-2e/pages/10-1-two-population-means-with-unknown-standard-deviations), OpenStax
+- Two means: [Confidence Interval on the Difference Between Means](https://onlinestatbook.com/2/estimation/difference_means.html), Online Statistics Education
 - Reinforcement and punishment: [Psychology 2e, section 6.3](https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning), OpenStax

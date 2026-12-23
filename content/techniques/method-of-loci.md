@@ -35,7 +35,7 @@ Each item has to get tangled up with its stop:
 
 ### What you're learning
 
-For an infection to spread, six things have to line up. Together they're called the *chain of infection*. Nursing, biology and public health courses use it because breaking any one link can stop the spread.
+For an infection to spread, six things have to line up. Together they're called the *chain of infection*. Nursing and public health courses teach it, because breaking any one link can stop the spread.
 
 | Link | What it means |
 |---|---|
@@ -140,7 +140,7 @@ You don't have to see the place. You only have to know what comes next.
 - **You have only four or five easy items.** A chain of small scenes (the [link method](/techniques/link-method/)) or a sentence is quicker.
 - **You need to solve problems.** A palace can hold the steps, but it can't give you the practice.
 - **The topic is about how ideas connect.** Draw or explain the connections first. Then store only the parts you keep forgetting.
-- **Your exam is in an hour.** Building a palace takes time. [Test yourself](/techniques/retrieval-practice/) instead.
+- **Your exam is in an hour.** Building a palace takes time. Reread your notes and try a few questions instead. In [one study](/evidence/#retrieval-practice), rereading won on a test five minutes later, and self-testing won a week later.
 
 ## Example 2: a history essay
 
@@ -158,9 +158,9 @@ The place is a classroom. Start at the door and go around the room.
 |---|---|---|---|
 | 1. Door | Congress couldn't tax. It could only ask the states for money | The states often didn't pay, so the government couldn't pay its debts | Congress sits by the door with an empty hat while thirteen people walk past |
 | 2. Whiteboard | Congress couldn't regulate trade | Cheap British goods poured in, and states taxed each other's goods | Cheap teapots pour out of the board. Two students charge each other a toll to get by |
-| 3. Teacher's desk | Congress couldn't raise an army. It had to ask the states for soldiers | It had no troops to send during Shays' Rebellion, an uprising of Massachusetts farmers in debt, in 1786 and 1787 | Farmers with pitchforks climb onto the desk. The teacher phones for soldiers, and the phone rings and rings |
+| 3. Teacher's desk | Congress couldn't raise an army. It could only ask the states for soldiers | It had no troops to send when farmers in debt rebelled in Massachusetts in 1786 and 1787 (Shays' Rebellion) | Farmers with pitchforks climb onto the desk. The teacher phones for soldiers, and the phone rings and rings |
 | 4. Student desks | Each state had one vote, whatever its size | People in large states had less say per person | A giant and a mouse sit side by side. Each holds one ballot |
-| 5. Window | All thirteen states had to agree to any change | Problems were very hard to fix | Thirteen padlocks hold the window shut. Twelve are open |
+| 5. Window | Changing the Articles took a yes from every one of the thirteen states | Problems were very hard to fix | Thirteen padlocks hold the window shut. Twelve are open |
 | 6. Clock | There was no national court system | The national government had no courts to help enforce its power | A judge's robe hangs empty under the clock |
 
 ### From the walk to an essay
@@ -202,11 +202,11 @@ To see whether it helps you, learn two similar lists, one with a palace and one 
 
 - [You Can Have an Amazing Memory](https://www.abebooks.com/9781907486975/Amazing-Memory-Learn-Life-Changing-Techniques-1907486976/plp), Dominic O'Brien. Chapters 9, 10 and 12 are the ones to read. He explains how he learned the method by trial and error, including a route of shops that failed because they looked too much alike.
 - [Remember It!](https://www.abramsbooks.com/product/remember-it_9781419732560/), Nelson Dellis. An illustrated how-to by a four-time USA Memory Champion. We haven't read it yet.
-- [Moonwalking with Einstein](https://www.penguinrandomhouse.com/books/301277/moonwalking-with-einstein-by-joshua-foer/9781594202292/), Joshua Foer. A journalist trains for a memory contest. It's a story, not a manual. We haven't read it yet.
+- [Moonwalking with Einstein](https://www.penguinrandomhouse.com/books/301277/moonwalking-with-einstein-by-joshua-foer/9781594202292/), Joshua Foer. A journalist trains for a memory contest. It's a story, not a manual, but chapter 5 shows how a first memory palace gets built.
 
 ### Learn more about the examples
 
 We checked the course facts in these free sources. The routes and scenes are our own.
 
-- The chain of infection: [Principles of Epidemiology, lesson 1, section 10](https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section10.html), Centers for Disease Control and Prevention
+- The chain of infection: [Principles of Epidemiology, lesson 1, section 10](https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section10.html), Centers for Disease Control and Prevention, and [Fundamentals of Nursing, chapter 10](https://openstax.org/books/fundamentals-nursing/pages/10-summary), OpenStax
 - The Articles of Confederation: [American Government 4e, section 2.2](https://openstax.org/books/american-government-4e/pages/2-2-the-articles-of-confederation), OpenStax
