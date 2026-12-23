@@ -1,70 +1,239 @@
 ---
 title: Substitute Words
 order: 6
-description: Swap a strange term for something that sounds like it, then link that to what the term means.
+description: Turn a term that sounds like noise into something you can picture, then tie that picture to what the term means. With full examples from psychology, medical terminology and Spanish.
 ---
 
 # Substitute Words
 
-A new term can sound like noise. Find something familiar inside the sound. Then link it to the meaning.
+A new term can sound like noise. Find something familiar in its sound, then picture that thing acting out what the term means.
 
-## What it's for
+**On this page:** [psychology example](#example-1-psychology) · [steps](#steps) · [practice on your notes](#practice-on-your-own-notes) · [when not to use it](#when-not-to-use-it) · [medical terms example](#example-2-medical-terminology) · [Spanish example](#example-3-first-year-spanish) · [reading list](#reading-list)
 
-New vocabulary, technical terms and word parts, where you have to connect a sound to a meaning. It helps most when the meaning is something you can picture or act out.
+## Why use it
 
-It has limits. Researchers have found that word images like these help with only some kinds of material, and the memory may not last long on its own. They also take time to make. So use one to get a stubborn term started, then use [spaced review](/techniques/spaced-review/) to keep it.
+Many first-year courses are partly a language course. Psychology, anatomy, biology and law all hand you dozens of new words, and it's hard to follow a lecture until you know them.
 
-## Worked example: a medical terminology course
+You can reread "amygdala" twenty times and still have nothing to hold on to. A sound-alike gives you a way in. Researchers call this the *keyword method*, so search for that name if you want to read more.
 
-You need four word parts and their meanings.
+## How it works
 
-| Word part | Meaning | Sounds like | Link |
-|---|---|---|---|
-| hepat- | Liver | "heap of hats" | A heap of hats lands on your plate of liver and onions |
-| nephr- | Kidney | "nephew" | Your nephew kicks a kidney bean the size of a soccer ball |
-| arthr- | Joint | "Arthur" | Old King Arthur stands up, and every joint creaks |
-| cost- | Rib | "cost" | You check the cost on a rack of ribs, and gasp |
+You build two short links:
 
-Now meet a real word: *arthritis*. You hear "Arthur," think of creaking joints, and add the ending *-itis*, which means inflammation. Arthritis is inflammation of a joint.
+- **Sound:** the term reminds you of something you already know.
+- **Meaning:** that thing does something that shows what the term means.
 
-After a few reviews, you may stop needing King Arthur. That's a good sign. The link was only there to get you started.
+Take the Spanish word *mesa*, which means "table". It sounds a little like "mess".
+
+- **Not a link:** a mess, and a table somewhere near it.
+- **A link:** the mess is piled so high that the table's legs snap.
+
+Now *mesa* brings back the mess, and the mess brings back the table. After some practice you'll go straight from the word to its meaning, and you can let the mess go.
+
+## Example 1: psychology
+
+### What you're learning
+
+Deep in the brain, under the folded outer layer, is a group of small structures. Four of them come up again and again in an intro course. Read what they do first.
+
+| Structure | What it does |
+|---|---|
+| **Thalamus** | The relay station. Information from every sense *except smell* passes through it on the way to the rest of the brain. |
+| **Amygdala** | Takes part in feeling emotion, and ties emotions to memories. |
+| **Hypothalamus** | Keeps the body steady: temperature, appetite, blood pressure. It also links the nervous system to hormones, the body's chemical messengers. |
+| **Hippocampus** | Needed to form new memories of facts and events. |
+
+### The hooks
+
+| Term | Hook | Scene |
+|---|---|---|
+| **Thalamus** (THAL-uh-muss) | "the llamas" | **Llamas** run a mail room. They sort letters marked SIGHT, SOUND, TOUCH and TASTE. They wear clothespins on their noses, because smell doesn't come through here. |
+| **Amygdala** (uh-MIG-duh-luh) | "Amy's gala" | At **Amy's gala**, a fancy party, every guest is laughing, sobbing or screaming. Nobody will ever forget it. |
+| **Hypothalamus** (HY-poh-THAL-uh-muss) | *hypo-* really does mean "under" | In the basement **under the llamas** is the control room, with a thermostat, a fridge and a blood pressure gauge. |
+| **Hippocampus** (HIP-oh-KAM-pus) | "hippo on campus" | A **hippo** sits in the front row and writes down everything new. No hippo, no notes. |
+
+Each scene shows the job as well as the sound. A hippo standing on a lawn would give you the name and nothing else.
+
+**Watch the trap.** *Hypothalamus* and *hippocampus* both make you think of a hippo. If both get one, you'll mix them up. So the first uses its real meaning, "under the thalamus", and only the second gets the hippo.
+
+### Put it to work
+
+A dog barks behind you. The sound passes through your **thalamus**. Your **amygdala** takes part in the fear you feel. Your **hypothalamus** helps your body react. Tomorrow you'll remember that it happened, thanks to your **hippocampus**. (The real story has more steps. This is the short version.)
+
+### Check yourself
+
+Cover the tables.
+
+1. Which structure would you connect with feeling hungry?
+2. Which sense skips the thalamus?
+3. In 1953, a patient known as H.M. had surgery on both sides of his brain that took out his amygdala and much of his hippocampus. Afterward he could still learn new skills, but he couldn't remember learning them, and he couldn't take in new facts. Which missing structure best explains the memory problem?
+4. Now go backward. Write the name of the structure that ties emotions to memories, and check your spelling.
+
+**Answers:** (1) The hypothalamus. (2) Smell. (3) The hippocampus. He could still pick up skills, so it isn't needed for every kind of memory. (4) Amygdala.
 
 ## Steps
 
-1. Say the term aloud, slowly. Check how it's pronounced.
-2. Ask what it sounds like. Part of the word is enough. It can be a name, a phrase or a word in any language you speak.
-3. Turn the meaning into something you can picture, hear or do.
-4. Join the two in one short scene. Stop after 20 seconds.
-5. Test forward: see the term, say the meaning.
-6. Test backward: see the meaning, say the term.
-7. Use the term in a sentence from your course.
+1. **Get the real word right.** Hear it, say it and write it. The hook has to match how the word really sounds.
+2. **Look for real meaning first.** You may already know part of the word. *Hypo-* means "under", and *inter-* means "between", as in *interstate*. Real parts help you with the next word too, so use them before you invent anything.
+3. **Say the meaning in a few plain words.** If you can't, stop and learn the idea first. The hook needs something to attach to.
+4. **Find a sound-alike for the rest.** Pick something you can picture: an object, an animal or a person. The first or strongest part of the word is usually enough. If nothing comes in about half a minute, move on or borrow one. The half minute is our own tip.
+5. **Make the sound-alike act out the meaning.** Then ask: "If I saw only this picture, could I say the definition?"
+6. **Test forward.** See the term and say the meaning.
+7. **Test backward.** See the meaning and *write* the real term. This is harder. If it won't come, break the word into two or three pieces and give each its own hook. In [studies with artists' names](/evidence/#substitute-words), hooks that covered more of the name helped students recall it. So did writing the name out first.
+8. **Use the term** in a sentence or a problem from your course.
 
-## 5-minute practice
+Try your own hook first, but don't be too proud to borrow. Studies disagree about whether your own hooks work better than ones from classmates.
 
-- **Minute 1:** choose three terms that you keep forgetting.
-- **Minutes 2 and 3:** find a sound-alike and a link for each.
-- **Minute 4:** cover the meanings and test yourself. Then cover the terms and test the other way.
-- **Minute 5:** use each term in a sentence.
+## Practice on your own notes
 
-Our printable flashcard, the [retrieval card](/templates/retrieval-card/), has a "Hook" line for your sound-alike.
+Set aside about 15 minutes the first time.
+
+1. Pull ten terms from this week's notes. Cover the meanings and test yourself.
+2. Set aside the ones you got right. They don't need a hook.
+3. From the rest, take the three that matter most.
+4. For each one, write four lines: the **term**, its **meaning in your own words**, what it **sounds like** (or its real part), and the **scene** in one sentence. Our printable [retrieval card](/templates/retrieval-card/) has a "Hook" line for this.
+5. Do something else for five minutes. Then test all three, forward and backward.
+6. Answer one homework question that uses each term.
+
+**Tomorrow,** test the same three *before* you look at them. **A few days later,** do it again, and change any hook that failed. This part isn't optional: a hook gets a word started, but it can fade. The [spaced review](/techniques/spaced-review/) page shows how to plan the gaps.
+
+**With a partner:** each of you makes hooks for three terms. Then trade.
 
 ## Common mistakes
 
-- **Hunting for a perfect match.** "Heap of hats" isn't quite *hepat-*. It only has to remind you.
-- **Leaving out the meaning.** A funny heap of hats is useless if there's no liver on the plate.
-- **Testing in one direction.** You may know what *nephr-* means when you see it and still not come up with it when you start from "kidney."
-- **Learning the sound-alike's spelling.** Write the real term each time you practice.
-- **Making one for every word.** Many terms stick by themselves. Save this for the ones that don't.
+- **The picture leaves out the meaning.** A funny hippo is useless if it isn't taking notes.
+- **Two terms share a hook.** Give each its own, above all when the words look alike.
+- **You hunt for a perfect match.** "The llamas" isn't quite *thalamus*. It only has to remind you.
+- **You test in one direction.** You may know what *amygdala* means when you see it, and still not come up with it when you start from "emotion".
+- **You learn the hook's spelling or sound.** Say and write the real term every time.
+- **You stop at the definition.** Finish with a question that makes you use the term.
 
 ## Without pictures
 
-- **Make a sentence that carries both parts:** "My **nephew** has two **kidneys**." Say it aloud a few times.
+- **Make a sentence that holds both parts:** "The **hippo** on **campus** takes notes on everything new." Say it aloud a few times.
 - **Use word families.** Put *arthritis* and *arthroscopy* side by side, and notice the part they share.
-- **Use rhythm.** Clap or tap the syllables while you say the term and its meaning.
+- **Use rhythm.** Tap the syllables while you say the term and its meaning.
 - **Use your strongest language.** If English isn't your first language, a sound-alike from your own language may come faster than an English pun.
 
 ## When not to use it
 
-- **You know where the word comes from.** If you already know that *derm-* means skin, build on that.
-- **The meaning is hard to picture and has many parts.** For a term like "opportunity cost," work through examples first.
-- **You need to speak quickly.** In a language course, move on to hearing and using the word as soon as you can.
+- **For every word on the list.** Hooks take time. Many terms stick after you've [tested yourself](/techniques/retrieval-practice/) a few times. Save hooks for the ones that matter and won't stick.
+- **The word already tells you what it means.** *Neurotransmitter* is something that transmits between neurons. You don't need a pun.
+- **You don't understand the idea yet.** A hook ties a name to a meaning. It can't teach you the meaning.
+- **The meaning is abstract and has many parts.** For a term like "opportunity cost", work through examples first.
+- **You need to speak a language quickly.** A hook gets a word started. Hearing and using the word does the rest.
+
+For people's names, see [names and faces](/techniques/names-and-faces/), which uses sound-alikes in a different way.
+
+## Example 2: medical terminology
+
+This one is optional. It shows how a few word parts can unlock many words.
+
+### What you're learning
+
+Most medical words are built from parts. One part often names a body part. The ending often says what is wrong or what is being done. Learn the parts, and you can make a good guess at words you've never seen.
+
+**Body parts.** These don't look like everyday English, so they get hooks.
+
+| Part | Means | Hook | Scene |
+|---|---|---|---|
+| **hepat-** | Liver | "heap o' hats" | A heap of hats lands on your plate of liver and onions |
+| **nephr-** | Kidney | "nephew" | Your nephew kicks a kidney bean the size of a soccer ball |
+| **arthr-** | Joint | "Arthur" | Old King Arthur stands up, and every joint creaks |
+| **cost-** | Rib | "cost" | You check the cost of a rack of ribs, and gasp |
+
+**Beginnings and endings.** You may already know a word that uses each of these. If so, that word is your hook.
+
+| Part | Means | A word you may know |
+|---|---|---|
+| **-itis** | Inflammation: the body's reaction to injury or infection, often with swelling, heat and pain | *Tonsillitis*: sore, swollen tonsils |
+| **-ectomy** | Taking something out by surgery | *Appendectomy*: taking out the appendix |
+| **-scopy** | Looking with an instrument | *Microscope*, *telescope* |
+| **inter-** | Between | *Interstate*: a road between states |
+
+### Read words you haven't studied
+
+| Word | Take it apart | Meaning |
+|---|---|---|
+| *hepatitis* | liver + inflammation | Inflammation of the liver |
+| *nephrectomy* | kidney + taking out | An operation that takes out some or all of a kidney |
+| *arthroscopy* | joint + looking | Looking inside a joint with a tiny camera |
+| *intercostal* | between + rib | Between the ribs, like the muscles there that help you breathe |
+
+You learned eight parts and read four new words. Mix the parts and you can read more.
+
+### Check yourself
+
+1. What do *arthritis* and *nephritis* mean?
+2. *Costectomy* is a real word. What would you guess it means?
+3. A doctor uses a tiny camera to look inside a patient's knee. What is that called?
+
+**Answers:** (1) Inflammation of a joint, and inflammation of the kidney. (2) Surgery to take out a rib, or part of one. (3) Arthroscopy.
+
+**Know the limit.** The parts give you a strong first guess, not the full definition. Some also look alike: *arthr-* is a joint, but *arteri-* is an artery. Check new words in your course's glossary.
+
+## Example 3: first-year Spanish
+
+### What you're learning
+
+Many Spanish words look like English words and mean the same thing. A few look alike and mean something else. These are called *false friends*. Your brain offers the wrong meaning first, so the scene has to show the right one.
+
+| Spanish | Really means | Looks like | Scene |
+|---|---|---|---|
+| **la sopa** | Soup | soap | You lift a spoonful of **soup**, and soap bubbles float out |
+| **la ropa** | Clothes | rope | All your **clothes** hang on one long rope |
+| **el éxito** | Success | exit | You walk out the exit, and a crowd cheers your **success** |
+
+If the first picture showed only soap, you'd say "soap" on the quiz. The real meaning has to be the main thing in the scene.
+
+### Use them
+
+- *La sopa está caliente.* The soup is hot.
+- *Necesito ropa nueva.* I need new clothes.
+- *La fiesta fue un éxito.* The party was a success.
+
+**Learn the *la* or *el* too.** Spanish nouns have a gender, and it changes the words around them. Practice *la ropa*, never just *ropa*.
+
+### Check yourself
+
+Cover the Spanish. Say "clothes", "success" and "soup" with *la* or *el*. Then make up one new sentence for each.
+
+## How good is the evidence?
+
+It's mixed. The method can work well, but not always.
+
+- **For it:** in three papers, college students learned psychology terms, such as parts of the brain or names of phobias. Those who used sound-alikes did better than those who studied another way, and that held when they had to *apply* the terms. In one of the three, they were still ahead five days later. The same two researchers worked on all three papers, so they aren't fully independent.
+- **Against it:** in four classroom experiments with Latin words, plain repetition won every time.
+- **In between:** in a study of 363 high school students, it helped with words that are easy to picture and made no difference for words that aren't.
+- **Over time:** a review of ten study techniques rated this one low, partly because the gains may not last. In another study, sound-alikes *plus* testing yourself beat sound-alikes alone a week later.
+
+None of these measured course grades. The [Evidence page](/evidence/#substitute-words) has the sources.
+
+To see whether it helps you, take six stubborn terms. Use hooks for three and your usual way for the other three, with the same time for each. Test all six a week later.
+
+## Reading list
+
+### Free to read
+
+- [How to Memorize Vocabulary Words Fast](https://artofmemory.com/blog/memorize-vocabulary-words/), Art of Memory. The best all-round guide we found, with long words split into parts.
+- [The Keyword Method](https://www.memory-improvement-tips.com/keyword-method.html), Memory Improvement Tips. Short and clear. The site has ads.
+- [Mnemonics](https://iris.peabody.vanderbilt.edu/module/ef2/cresource/q1/p04/), IRIS Center, Vanderbilt University. The method in three steps, with pictures. Written for teachers.
+- [The Keyword Mnemonic Method for Learning Japanese](https://www.tofugu.com/japanese/keyword-mnemonic-method/), Tofugu. Ten practice words and a quiz. Some of the jokes are crude.
+- [Learning and recall of scientific and medical terms](https://www.scu.edu.au/media/scu-dep/current-students/learning-zone/as-science/Learning-and-recall-of-scientific-medical-terms.pdf) (PDF), Southern Cross University. How to break science words into their real parts, which is the other half of this skill.
+- [A Mnemonic Method for the Acquisition of a Second-Language Vocabulary](https://suppescorpus.stanford.edu/sites/g/files/sbiybj32751/files/media/file/imsss_224.pdf) (PDF), Michael Raugh and Richard Atkinson, 1974. An early Stanford report on the method. It's long, but the first ten pages explain it plainly.
+
+### Books to buy
+
+We haven't read these yet.
+
+- [The Memory Book](https://www.penguinrandomhouse.com/books/103600/the-memory-book-by-harry-lorayne-and-jerry-lucas/), Harry Lorayne and Jerry Lucas. A well-known popular book on memory techniques, including sound-alikes.
+- [Fluent Forever](https://www.penguinrandomhouse.ca/books/224541/fluent-forever-revised-edition-by-gabriel-wyner/9780593797495), Gabriel Wyner. For language students. It covers a wider system of images, sounds and spaced flashcards.
+
+### Learn more about the examples
+
+We checked the course facts in these free sources. The hooks and scenes are our own.
+
+- Brain structures and H.M.: [Psychology 2e, section 3.4](https://openstax.org/books/psychology-2e/pages/3-4-the-brain-and-spinal-cord), OpenStax
+- Medical word parts: [Understanding medical words](https://medlineplus.gov/appendixa.html), MedlinePlus. A long list for making your own cards.
+- Muscles between the ribs: [Anatomy and Physiology 2e, section 22.3](https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing), OpenStax
+- Spanish words: [SpanishDictionary.com](https://www.spanishdict.com/translate/ropa)
