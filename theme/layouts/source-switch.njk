@@ -1,0 +1,25 @@
+{% if view == "sources" -%}
+<div class="source-mode">
+<a class="switch on" href="../"><span class="track"></span><span><strong>Source Mode is on</strong> <small>Turn it off to just read</small></span></a>
+<p>A name shows where the words before it come from. Press it for the exact place and whether it’s free.</p>
+<details><summary>What the labels mean</summary>
+<ul>
+<li><b class="teacher">Teacher</b> Someone who teaches memory techniques.</li>
+<li><b class="guide">Guide</b> <b class="guide">Book</b> A study guide, a teaching website or a popular book.</li>
+<li><b class="study">Study</b> <b class="study">Review</b> Research. A review looks at many studies.</li>
+<li><b class="textbook">Textbook</b> <b class="textbook">Reference</b> Course facts, from a textbook, a dictionary or a museum.</li>
+<li><b>+2</b> Two more sources back it up.</li>
+<li><b>Partly</b> The source backs only some of the words.</li>
+<li><b>Background</b> Good to know, but it doesn’t prove the words.</li>
+<li><b class="against">2 disagree</b> Two sources say something different.</li>
+<li><span class="own">{{ club.name }}’s own</span> This is ours, not from a source: an example, a picture, a drill or our own view.</li>
+<li><span class="none">No source found yet</span> We looked, and haven’t found one.</li>
+</ul>
+<p>A label can cover several sentences, or a whole row of a table. Its note starts with the words it covers. If no label covers some words, we didn’t think they need a source.</p>
+</details>
+</div>
+{% elif view -%}
+<div class="source-mode">
+<a class="switch" href="sources/"><span class="track"></span><span><strong>Source Mode</strong> <small>See where each line comes from</small></span></a>
+</div>
+{% endif -%}

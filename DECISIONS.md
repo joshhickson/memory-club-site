@@ -1,6 +1,6 @@
 # Decisions: club website
 
-**Created:** 2026-12-22 · **Updated:** 2026-12-22
+**Created:** 2026-12-22 · **Updated:** 2026-12-23
 
 Choices made while building, by S6a Bricks. None was confirmed by the user unless it says so.
 
@@ -33,6 +33,12 @@ Choices made while building, by S6a Bricks. None was confirmed by the user unles
 | 24 | Dark green and rust now come from the logo. Main buttons are dark green, and wall colors are slightly softer. The club's name is in bold capitals, as in the logo; headings keep Caprasimo | Session's choice, to match the logo |
 | 25 | Lines and words that were dark green are now black, in light and dark mode, including the house and its labels. The other colors went back to the ones from the user's screenshot. Links stay green so they stand out, and page dividers stay green in dark mode so they can be seen (2026-12-23) | The user's choice; replaces the colors in 24. Keeping links and dividers green was the session's choice |
 | 26 | The brain on the big house has its own drawing (`brain-house.njk`): pink, wider, with folds that grow in from the outline. The logo has the same pink brain (`brain.njk`); the small header and tab version keeps simpler folds so it stays clear | The user said the larger brain looked weird, approved this one, then asked for it in the logo, with the logo and the big house the same in light and dark mode |
+| 27 | Source Mode: each sentence can end with the name of its source, and pressing the name opens a note with the exact place, the cost and who disagrees | The user's request. On 2026-12-23 the user chose this look from pictures and a preview, over notes written out under each line or beside the text |
+| 28 | Each page with sources is built a second time at `<page>/sources/`, and the switch is a link between the two. Links there lead to other pages with sources showing. The Techniques and Templates lists have the switch too | The user wanted the switch to stay on from page to page. This way it needs no script and saves nothing, and a page can be shared with its sources showing. Search engines are pointed to the plain address |
+| 29 | Notes are HTML popovers. A browser too old for them shows the notes under each line | They open and close by keyboard and touch without any script |
+| 30 | The build stops when a page's words don't match `sources.json`. Numbers, signs, capitals, headings and tables count. Commas, full stops, quotes, dashes, bold and links don't | So a changed line can't keep a source that no longer fits it. The file holds the pages' words, so the error can show what they were. The build itself lists the lines for it, so the two always read a page the same way |
+| 31 | Worksheets print without labels. Other pages print each note under its line | Worksheets have to fit one page, and a label can't be pressed on paper |
+| 32 | Source Mode's labels share four of the rooms' colors. The outlines of its switch, buttons and notes are black in light mode and green in dark mode | The labels follow when a room's color changes. On the dark page, a black outline or even the green of the page dividers is too faint for something you can press |
 
 ## Changes to S5's text
 

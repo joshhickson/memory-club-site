@@ -1,6 +1,7 @@
 // Shared by the check and screenshot scripts: serves _site the way GitHub Pages will, and opens a browser.
 import fs from "node:fs";
 import http from "node:http";
+import os from "node:os";
 import path from "node:path";
 import { chromium } from "playwright";
 import { loadSettings } from "./settings.mjs";
@@ -28,7 +29,7 @@ export async function serve() {
 export const openBrowser = () => chromium.launch().catch(() => chromium.launch({ channel: "chrome" }));
 
 // Runs jobs a few at a time.
-export async function pool(jobs, size = 6) {
+export async function pool(jobs, size = Math.max(4, os.availableParallelism() - 2)) {
   const queue = [...jobs];
   await Promise.all(Array.from({ length: size }, async () => { while (queue.length) await queue.shift()(); }));
 }

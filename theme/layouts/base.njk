@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {%- set home = page.url == "/" %}
-{%- set pageTitle %}{% if home %}{{ club.fullName }}{% else %}{{ title }} | {{ club.fullName }}{% endif %}{% endset %}
+{%- set plainUrl = (page.url | withoutSources) if view == "sources" else page.url %}
+{%- set pageTitle %}{% if home %}{{ club.fullName }}{% else %}{{ title }}{% if view == "sources" %}, with sources{% endif %} | {{ club.fullName }}{% endif %}{% endset %}
 {%- set about = description or club.description %}
 <title>{{ pageTitle }}</title>
 <meta name="description" content="{{ about }}">
@@ -15,7 +16,7 @@
 <meta property="og:title" content="{{ pageTitle }}">
 <meta property="og:description" content="{{ about }}">
 <meta name="twitter:card" content="summary_large_image">
-{% if club.address %}<link rel="canonical" href="{{ page.url | absolute }}">
+{% if club.address %}<link rel="canonical" href="{{ plainUrl | absolute }}">
 <meta property="og:url" content="{{ page.url | absolute }}">
 <meta property="og:image" content="{{ '/assets/social.png' | absolute }}">
 <meta property="og:image:alt" content="A drawing of a house with a brain rising from its roof, cut open to show ten colorful rooms.">
@@ -40,9 +41,9 @@
 <header class="top">
 <div class="wrap">
 <a class="brand" href="/"{% if home %} aria-current="page"{% endif %}>{% include "mark-small.njk" %}<span><span class="name">{{ club.name }}</span>{% if club.status_label %} <span class="status">{{ club.status_label }}</span>{% endif %}</span></a>
-<nav class="nav" aria-label="Main"><ul>{{ navLinks(page.url) }}</ul></nav>
+<nav class="nav" aria-label="Main"><ul>{{ navLinks(plainUrl) }}</ul></nav>
 <button class="theme" type="button" aria-label="Dark colors" title="Light or dark colors" aria-pressed="false" hidden><svg class="moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z" fill="currentColor"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
-<details class="menu"><summary>Menu</summary><nav aria-label="Menu"><ul>{{ navLinks(page.url) }}</ul></nav></details>
+<details class="menu"><summary>Menu</summary><nav aria-label="Menu"><ul>{{ navLinks(plainUrl) }}</ul></nav></details>
 </div>
 </header>
 <main id="main" tabindex="-1">
@@ -52,7 +53,7 @@
 <div class="wrap">
 <div class="foot-logo">{% include "logo.njk" %}<span class="name">{{ club.name }}</span></div>
 <div>
-<nav aria-label="All pages"><ul><li><a href="/"{% if home %} aria-current="page"{% endif %}>Home</a></li>{{ navLinks(page.url) }}</ul></nav>
+<nav aria-label="All pages"><ul><li><a href="/"{% if home %} aria-current="page"{% endif %}>Home</a></li>{{ navLinks(plainUrl) }}</ul></nav>
 <p>{{ club.disclaimer }}</p>
 <p>This site has no cookies and no trackers. If you switch to dark colors, only your own browser remembers it.</p>
 </div>

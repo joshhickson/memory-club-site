@@ -10,7 +10,7 @@
   "scripts": {
     "start": "eleventy --serve --quiet",
     "build": "node scripts/clean.mjs && eleventy --quiet",
-    "test": "node --test scripts/settings.test.mjs",
+    "test": "node --test \"scripts/*.test.mjs\"",
     "check": "npm run build && node scripts/check.mjs",
     "check:launch": "node scripts/ready-to-launch.mjs",
     "screenshots": "npm run build && node scripts/screenshots.mjs",

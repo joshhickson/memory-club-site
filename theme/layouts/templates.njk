@@ -4,9 +4,10 @@ layout: base.njk
 <div class="wrap page">
 <h1>{{ title }}</h1>
 <div class="prose">{{ content | safe }}</div>
+{% include "source-switch.njk" %}
 <ul class="sheet-list">
 {%- for t in collections.templates %}
-<li><h2><a href="{{ t.url }}">{{ t.data.title }}</a></h2><p>{{ t.data.description }}</p></li>
+<li><h2><a href="{{ t.url }}">{{ t.data.title }}</a></h2>{% if view == "sources" %}{{ t | summaryWithSources | safe }}{% else %}<p>{{ t.data.description }}</p>{% endif %}</li>
 {%- endfor %}
 </ul>
 </div>

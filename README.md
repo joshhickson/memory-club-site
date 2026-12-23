@@ -1,12 +1,13 @@
 # Memory Club website
 
-**Created:** 2026-12-22 · **Updated:** 2026-12-22
+**Created:** 2026-12-22 · **Updated:** 2026-12-23
 
-A small website for a student memory club. You can run it entirely from GitHub in a web browser. You don't need to install anything or write code.
+A small website for a student memory club. You can run it from GitHub in a web browser, with nothing to install and no code to write. There's one exception: changing the words on the technique pages, the templates, Start Here or Evidence takes a computer that's set up for it. See [Source Mode](#source-mode).
 
 - **`settings.yml`** holds every fact that may change: the club's name, its label, meetings, the join link, the contact address and the site's address.
 - **`content/`** holds the words, one file per page.
 - **`theme/`** holds the design. You can leave it alone.
+- **`sources.json`** says where each line comes from. A script makes it, so don't edit it by hand. See [Source Mode](#source-mode).
 
 Saving a change here doesn't change the public site. The public site changes only when someone publishes it.
 
@@ -15,7 +16,7 @@ Saving a change here doesn't change the public site. The public site changes onl
 1. Sign in to GitHub and open this repository.
 2. Open the `content` folder, then the file for your page. Technique pages are in `content/techniques`.
 3. Click the pencil button ("Edit this file").
-4. Change the words. Leave the lines between the two `---` marks at the top as they are, unless you're changing the title or description.
+4. Change the words. Leave the lines between the two `---` marks at the top as they are, unless you're changing the title or description. On a technique, a template, Start Here or Evidence, new words also need [a checked source](#source-mode).
 5. Click **Commit changes**, say what you changed, and confirm.
 6. [Publish the change](#publish-a-change).
 
@@ -40,6 +41,24 @@ Saving a change here doesn't change the public site. The public site changes onl
 5. Open the site and look at your change.
 
 A red X means nothing was published, and the old site is still up. Click the run, then the step with the red X. The last lines say what to fix.
+
+## Source Mode
+
+Source Mode is the switch that shows where each line comes from. It's on the ten techniques, the six templates, the lists of both, Start Here and Evidence. The list behind it is `sources.json`.
+
+**If the words on those pages change, the site won't publish until the list matches them again.** The error shows the old words and the new ones.
+
+- **These count:** words, numbers, signs, capitals, question marks, titles, headings, tables and crossed-out words.
+- **These don't:** commas, full stops, colons, quotes, dashes, bold and links.
+
+In a hurry? Put the old words back, and the site will publish.
+
+To keep the new words, you need a computer with the club's private `memory-club-hq` repository beside this one, plus Python and Node:
+
+1. Run `npm install` in this folder, if you haven't yet.
+2. Follow "When a page changes" in `memory-club-hq/sources/README.md`. That makes a new `sources.json`.
+3. Commit `sources.json` here, together with the page.
+4. [Publish the change](#publish-a-change).
 
 ## Launch the site for the first time
 
@@ -67,7 +86,8 @@ When the club is chartered, change `status_label` to `""`. Also update `intro`, 
 6. If there's a custom domain, move its registrar account to the club as well, and note when it renews.
 7. Move the sign-up form and the contact address to club accounts, and update `settings.yml` if they change.
 8. Have the new keeper edit a page and publish it while you watch.
-9. Remove the access of anyone who has left.
+9. Give the new keeper access to the private `memory-club-hq` repository. They can't change the technique pages without it.
+10. Remove the access of anyone who has left.
 
 ## For someone who codes
 
@@ -77,9 +97,11 @@ You need Node 22 or newer. Run these in this folder:
 |---|---|
 | `npm install` | Gets the tools. The first time, also run `npx playwright install chromium` |
 | `npm start` | Shows the site at the address it prints. Restart it after changing `settings.yml` |
-| `npm test` | Tests the settings file's error messages |
-| `npm run check` | Builds the site, then checks links, accessibility, widths, outside requests, banned phrases and printing |
+| `npm test` | Tests the settings file's error messages, and how Source Mode places its labels |
+| `npm run check` | Builds the site, then checks links, accessibility, widths, outside requests, banned phrases, printing and Source Mode. It takes a minute or two |
 | `npm run screenshots` | Saves pictures of every page in `screenshots/` |
 | `npm run social-image` | Redraws the picture used when someone shares a link |
+
+The code for Source Mode is in `scripts/parts.mjs` (splits a page into lines), `scripts/compare-lines.mjs` (finds what changed), `scripts/source-notes.mjs` (what a label and its note say) and `scripts/source-mode.mjs` (puts them on the page).
 
 The site is built with [Eleventy](https://www.11ty.dev/). `DECISIONS.md` explains the choices, and `CONTRIBUTING.md` has the rules for words and pictures.

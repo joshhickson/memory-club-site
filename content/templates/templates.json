@@ -1,1 +1,1 @@
-{ "layout": "sheet.njk" }
+{ "layout": "sheet.njk", "pagination": { "data": "views", "size": 1, "alias": "view" } }

@@ -3,6 +3,7 @@ layout: base.njk
 ---
 <div class="wrap page">
 <h1>{{ title }}</h1>
+{% include "source-switch.njk" %}
 {% include "notice.njk" %}
 <div class="prose">{{ content | safe }}</div>
 {% if show == "contact" %}

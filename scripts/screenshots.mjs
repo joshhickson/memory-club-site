@@ -23,7 +23,7 @@ for (const [size, width, height] of [["phone", 320, 720], ["tablet", 768, 1024],
     });
   }
 }
-for (const p of pages.filter((p) => /^\/templates\/.+/.test(p))) add(`print-${name(p)}`, async () => {
+for (const p of pages.filter((p) => /^\/templates\/(?!sources\/)./.test(p))) add(`print-${name(p)}`, async () => {
   const viewport = p.includes("spacing-tracker") ? { width: 960, height: 720 } : { width: 720, height: 960 };
   const page = await browser.newPage({ viewport });
   await page.goto(server.at(p));

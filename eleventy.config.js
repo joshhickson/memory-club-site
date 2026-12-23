@@ -1,11 +1,30 @@
 import fs from "node:fs";
 import { EleventyHtmlBasePlugin, IdAttributePlugin } from "@11ty/eleventy";
 import { loadSettings, unfinishedFiles, TBA } from "./scripts/settings.mjs";
+import { sourceMode } from "./scripts/source-mode.mjs";
+import { explain } from "./scripts/compare-lines.mjs";
 
 const club = loadSettings();
+// The source list is made from the lines of these pages. Its script sets LIST_LINES to a file name, and the build writes
+// the lines there, exactly as it sees them. {club} stays as it is, so a new club name in settings.yml doesn't change a line.
+const listTo = process.env.LIST_LINES;
 // Used in Markdown pages: {club} is the club's name, {club and label} adds "Interest Group" while it applies,
 // and {intro} is the sentence about who the club is for.
-const fillNames = (text) => text.replaceAll("{club}", club.name).replaceAll("{club and label}", club.fullName).replaceAll("{intro}", club.intro);
+const fillNames = (text) => (listTo ? text : text.replaceAll("{club}", club.name).replaceAll("{club and label}", club.fullName).replaceAll("{intro}", club.intro));
+
+// Where each line comes from. The list is made in the private memory-club-hq repo; don't edit it by hand.
+function readSources() {
+  if (listTo) return sourceMode({ sources: {}, parts: {} });
+  try {
+    const list = JSON.parse(fs.readFileSync("sources.json", "utf8"), (key, value) => (typeof value === "string" ? fillNames(value) : value));
+    const lines = Object.values(list.parts);
+    if (lines.length && lines.every((line) => line.page && line.section && line.text && line.links.every((link) => list.sources[link.Source]))) return sourceMode({ ...list, club: club.name });
+  } catch {}
+  console.error(`
+Stopped. sources.json, the list of where each line comes from, is missing, damaged or too old.
+To fix it, go back to the last version that worked: on GitHub, open the file's History. Don't edit the file by hand.`);
+  process.exit(1);
+}
 
 function prepare(content, data) {
   let text = fillNames(content)
@@ -26,6 +45,7 @@ function prepare(content, data) {
 const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles" }).format(new Date());
 
 export default function (config) {
+  const sources = readSources();
   config.addWatchTarget("./theme/");
 
   config.addGlobalData("club", club);
@@ -36,6 +56,18 @@ export default function (config) {
   config.addPlugin(EleventyHtmlBasePlugin);
   // Gives every heading an address, for links like /evidence/#spacing
   config.addPlugin(IdAttributePlugin);
+
+  // Source Mode. A page that has "pagination" in its data file is built twice: as usual, and at <page>/sources/ with
+  // source labels showing. The switch is a link between the two, so it needs no script and saves nothing.
+  config.addWatchTarget("./sources.json", { resetConfig: true });
+  config.addGlobalData("views", ["plain", "sources"]);
+  config.addGlobalData("permalink", () => ({ view, page }) => (view === "sources" ? `${page.filePathStem.replace(/\/index$/, "")}/sources/` : undefined));
+  config.addFilter("withoutSources", (url) => url.replace(/\/sources\/$/, "/"));
+  config.addFilter("summaryWithSources", (p) => sources.summaryHtml(p.page.filePathStem.slice(1), p.data.description));
+  // With sources showing, links lead to other pages with sources showing.
+  config.htmlTransformer.addUrlTransform("html", function (url) {
+    return this.url?.endsWith("/sources/") ? sources.withSources(url) : url;
+  });
 
   config.addPassthroughCopy({ "theme/assets": "assets", "content/slides": "slides" });
 
@@ -49,6 +81,7 @@ export default function (config) {
     };
     md.renderer.rules.table_close = () => "</table>\n</div>\n";
     md.renderer.rules.th_open = () => '<th scope="col">';
+    md.use(sources.plugin);
   });
 
   config.addFilter("tba", (v) => v || TBA);
@@ -72,8 +105,10 @@ export default function (config) {
   config.addFilter("withoutIds", (html) => html.replace(/ id="[^"]*"/g, ""));
   config.addFilter("card", (html) => html.match(/<div class="card">[\s\S]*?<!-- end card -->/)?.[0] ?? "");
 
+  if (listTo) config.on("eleventy.after", () => fs.writeFileSync(listTo, JSON.stringify(sources.lines())));
+
   // Each template also gets a plain text version, for filling in on a device.
-  config.on("eleventy.after", ({ dir }) => {
+  if (!listTo) config.on("eleventy.after", ({ dir }) => {
     for (const f of fs.readdirSync("content/templates").filter((f) => f.endsWith(".md") && f !== "index.md")) {
       const text = fillNames(fs.readFileSync(`content/templates/${f}`, "utf8"))
         .replace(/^---[\s\S]*?\n---\s*/, "")
@@ -84,6 +119,20 @@ export default function (config) {
     }
     const left = unfinishedFiles();
     if (left.length) console.log(`Built. Not ready to publish yet: ${left.length} pages have placeholders or [CHECK] marks.`);
+  });
+
+  // When a line on these pages changes, somebody has to look at its source again.
+  if (!listTo) config.on("eleventy.after", () => {
+    const changes = sources.changes();
+    if (!changes.length) return;
+    process.exitCode = 1;
+    console.error(`
+Stopped. These words don't match sources.json, the list of where each line comes from.
+
+${explain(changes)}
+
+To fix it, either put the old words back, or have the list updated: follow "When a page changes" in
+sources/README.md in the private memory-club-hq repo. That makes a new sources.json.`);
   });
 
   return {
