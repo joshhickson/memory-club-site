@@ -13,7 +13,19 @@ We don't promise grades. Most of these studies measured how much people remember
 
 **[Retrieval practice](/techniques/retrieval-practice/).** Across many studies, including real classrooms, students who tested themselves usually remembered more later than students who reread. The benefit is less certain for math. [Review of classroom studies](https://doi.org/10.1037/bul0000309) · [Review of math studies](https://doi.org/10.1007/s10648-025-10035-1)
 
+- College students who kept recalling a passage remembered more of it a week later than those who kept rereading it. After five minutes, rereading won. [Passage study](https://doi.org/10.1111/j.1467-9280.2006.01693.x)
+- In a survey of 177 college students, 84% said they reread and 11% said they practiced recall. [Student survey](https://doi.org/10.1080/09658210802647009)
+- In four experiments on learning to solve problems, testing worked no better than studying more solved examples. [Solved examples study](https://doi.org/10.1007/s10648-015-9297-3)
+- Recalling helps most when you can get a good part of it right. [Research review](https://learninglab.psych.purdue.edu/downloads/2025/2025_Karpicke_Retrieval_Based_Learning_Review.pdf) (PDF)
+- Learning the same material again gets much faster each time. [Guide for teachers, with study times](https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-successive-relearning-dunlosky-greve-badali-wissman-rawson.pdf) (PDF)
+
 **[Spaced review](/techniques/spaced-review/).** Studies in real classrooms find that spaced review usually leads to better memory than cramming the same material. No single schedule is best. The 1, 3 and 7 days we suggest on this site are a handy starting point. [Review of classroom studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC12189222/)
+
+- Results vary a lot between classroom studies, and the benefit is smaller in math. [Review of math studies](https://doi.org/10.1007/s10648-025-10035-1)
+- Splitting ten math problems across two weeks made no real difference on a test a week later, but doubled scores on a test after four weeks. [Math practice study](https://doi.org/10.1002/acp.1266)
+- In three flashcard experiments, spacing worked better for most people, yet most believed the opposite after the first session. [Flashcard study](https://doi.org/10.1002/acp.1537)
+- In a study of more than 1,350 people, the best gap grew as the test got further away. [Timing study](https://doi.org/10.1111/j.1467-9280.2008.02209.x)
+- Studies that compared growing gaps with equal ones mostly found little difference. [Research review](https://learninglab.psych.purdue.edu/downloads/2025/2025_Karpicke_Retrieval_Based_Learning_Review.pdf) (PDF)
 
 ## Good evidence for some uses
 

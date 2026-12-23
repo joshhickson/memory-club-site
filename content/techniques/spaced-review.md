@@ -1,84 +1,226 @@
 ---
 title: Spaced Review
 order: 5
-description: Split your study into short reviews over several days, and recall before you look each time.
+description: Come back to the same material on several days, and let your test date decide which days. With full examples from statistics and U.S. government.
 ---
 
 # Spaced Review
 
-Review a little on several days instead of a lot on one day. Each time, recall first and check second.
+Study the same material in short sessions on different days, instead of one long session. Your test date tells you how far apart to put them.
 
-## What it's for
+You may also hear this called spaced practice, distributed practice or spaced repetition. The opposite is cramming.
 
-Anything you'll still need next week, at the midterm or in the next course. You can combine it with any of the other [techniques on this site](/techniques/).
+**On this page:** [pick your days](#pick-your-days) · [statistics example](#example-1-statistics) · [steps](#steps) · [practice on your notes](#practice-on-your-own-notes) · [when not to use it](#when-not-to-use-it) · [government example](#example-2-government) · [reading list](#reading-list)
 
-Spreading study out over time has strong research behind it, including studies in real classrooms.
+## Why use it
 
-## Worked example: a Spanish course
+You can get more out of the same study time. In a [2006 study](/evidence/#spaced-review), college students learned to solve one type of math problem, then did ten practice problems. Some did all ten in one sitting. The others did five, then five more a week later.
 
-On Monday you learn eight irregular preterite stems:
-
-| Verb | Stem |
-|---|---|
-| tener | tuv- |
-| estar | estuv- |
-| poder | pud- |
-| poner | pus- |
-| saber | sup- |
-| venir | vin- |
-| hacer | hic- |
-| querer | quis- |
-
-You plan three reviews: 1, 3 and 7 days after Monday. Each time, you cover the stems and write them from memory. Here is how a week might go:
-
-| Day | Right | What you do |
+| Test score | All in one sitting | Split across two weeks |
 |---|---|---|
-| Tuesday (day 1) | 7 of 8 | You miss *quis-*. Correct it, retry it, and start it over with its own dates. |
-| Thursday (day 3) | 7 of 7 | The other seven are fine. |
-| Next Monday (day 7) | 7 of 7 | Use four of the verbs in sentences about your weekend. |
+| 1 week after the last practice | 75% | 70% (too close to call) |
+| 4 weeks after the last practice | 32% | 64% |
 
-Because you missed *quis-* on Tuesday, its new reviews are Wednesday, Friday and the next Tuesday. The other seven stay on schedule.
+Both groups did the same number of problems. One sitting looked fine at first, but the students tested after four weeks scored less than half as high. So spacing matters most for what you need later, such as a cumulative final or the next course.
 
-The last step matters. Knowing the stem is useful only if you can say *tuve* or *quise* in a sentence.
+**It may not feel like it's working.** In [three flashcard experiments](/evidence/#spaced-review), people studied either one big stack, which leaves more time before each card comes back, or several small ones. The big stack worked better for 90% of them. After the first session, 72% believed the small stacks had.
+
+## How it works
+
+Say you have one hour to give to a chapter.
+
+- **Not spaced:** one hour on Sunday night.
+- **Spaced:** 30 minutes on Monday, 15 on Tuesday, 10 the next week and 5 the day before the test.
+
+In between, you forget some of it. That's expected. Bringing it back takes some effort, and that seems to be part of why it works, though researchers still debate the reasons.
+
+This page is about *when* to come back. For *what to do* when you get there, see [retrieval practice](/techniques/retrieval-practice/). The short version: close your notes, recall it, then check.
+
+## Pick your days
+
+**The longer you need to remember something, the wider the gaps should be.** Count from the day you learn it, and find your test in this table.
+
+| Your test is | Review on |
+|---|---|
+| In 1 week | Day 1, day 3 and the day before the test |
+| In 4 or 5 weeks | Day 1, about day 8, about day 20 and the day before the test |
+| At the end of the term | Day 1, about day 7, then about every 3 weeks |
+
+Day 1 is the day after you learn it.
+
+These plans are ours, and no study has tested them exactly. We based them partly on a [study of more than 1,350 people](/evidence/#spaced-review), who learned a set of facts, reviewed them once and took a test later. When the test was a week after the review, a gap of 1 day worked best of those tried. When it was five weeks after, the best gap was 7 to 11 days. For almost a year, it was 21 days.
+
+So don't worry about hitting the exact day. If you don't know your test date, use 1, 3 and 7 days, then come back every few weeks.
+
+## Example 1: statistics
+
+The midterm is in five weeks.
+
+### What you're learning
+
+A *hypothesis test* uses data to decide about a claim. You start with the *null hypothesis*, which is often "nothing unusual is going on." Then the data either give you enough reason to reject it, or they don't. You can be wrong in two ways:
+
+| Error | What you did | What was true | In short |
+|---|---|---|---|
+| **Type I error** | Rejected the null | The null was true | A false alarm |
+| **Type II error** | Didn't reject the null | The null was false | A miss |
+
+Take a smoke alarm. The null is "there's no fire." A Type I error is the alarm going off when there's no fire. A Type II error is silence during a real fire.
+
+### The plan
+
+The midterm is on day 35, so the student uses the middle row of the table. Each review uses a **new case**, so they can't get by on remembering last time's answer.
+
+| Review | The new case | The student's answer, notes closed |
+|---|---|---|
+| Day 1 | A spam filter. Null: "This email is real mail." | "Type I is spam getting into my inbox." **Wrong** |
+| Day 8 | A medical test. Null: "This patient is healthy." | "Type I: a healthy person is told they're sick. Type II: a sick person is told they're fine." **Right** |
+| Day 20 | A factory check. Null: "This batch is fine." Which error is worse for customers? | "Type II, because a bad batch gets shipped." **Right** |
+| Day 34 | Write both definitions, then make up a case | **Right** |
+
+### The miss on day 1
+
+A Type I error means rejecting a null that was *true*. Here, the null says the email is real mail. So a Type I error is **real mail sent to the spam folder**. Spam in the inbox is a Type II error.
+
+The student fixes the answer, then closes the notes and explains it again before stopping. The miss doesn't change the plan. It only means this idea goes first on day 8.
+
+### Check yourself
+
+A fire station gets a call. The null is "this is a false call." The crew decides not to go, and there really is a fire. Which type of error is it?
+
+**Answer:** Type II. The null was false, and they didn't reject it.
 
 ## Steps
 
-1. First, learn the material. Keep the set small enough to review in five minutes.
-2. Write three dates: 1, 3 and 7 days from today. Put them in your calendar now.
-3. On each date, recall before you look.
-4. Check, correct, and try the misses again.
-5. If you get an item wrong, start that item over at day 1.
-6. After day 7, review again every couple of weeks for as long as you need it.
-7. If you skip a date, do the review the next day you can. Don't start the whole set again.
+1. **Learn it first,** and keep the set small. For long definitions, 8 to 10 is plenty.
+2. **Find the test date** on your syllabus.
+3. **Pick your days** from the table above.
+4. **Put them in your calendar now.** Write the class, the topic and "notes closed."
+5. **On each day, recall before you look.** Then check, fix the misses and try those again until each has been right once.
+6. **Ask a little more each time.** First say it, then use it on a new problem, then explain why.
+7. **Mix in something old.** Give about a quarter of each session to earlier topics.
+8. **If you skip a day, do it the next day you can.** Late is fine. Don't start the whole plan again.
 
-## 5-minute practice
+Later reviews go faster, because relearning is quicker than learning.
 
-- **Minutes 1 and 2:** choose one small set from this week, about eight items. Recall it once with your notes closed.
-- **Minute 3:** check it, and circle the misses.
-- **Minute 4:** put the three review dates in your calendar, with the name of the set.
-- **Minute 5:** decide where each review fits, such as on the bus or before lunch.
+### Check that it fits
 
-The [spacing tracker](/templates/spacing-tracker/) keeps several sets on one page. A free flashcard app that schedules reviews can do the same job.
+Do the math before you add a lot of new material.
+
+- **New items a day** = items to learn ÷ days you have. For 60 terms in 12 days, that's 5 a day.
+- **Then count the reviews.** With three reviews each, 5 new terms a day soon means about 15 old ones a day as well.
+
+If that's more than you have time for, start earlier or choose what matters most.
+
+## Practice on your own notes
+
+This takes about ten minutes.
+
+1. Pick one class and find the next test date.
+2. List the topics it covers so far.
+3. Find the matching row in [pick your days](#pick-your-days).
+4. Put the reviews in your calendar. The [spacing tracker](/templates/spacing-tracker/) can hold several sets on one page. It's set up for 1, 3 and 7 days, so write in your own dates if your test is further off.
+5. Do one five-minute recall now, on the oldest topic.
+
+**If you don't want to track anything,** review each class the day after it meets, then spend a few minutes on something older.
+
+**If you use cards,** try the box method. New cards start in section 1. A right answer moves a card up a section, and a miss sends it back to 1. Look at section 1 every day, section 2 every two days, section 3 every four days, and so on. Free flashcard apps such as Anki do the scheduling for you.
 
 ## Common mistakes
 
-- **Rereading at each review.** Recall first. A review where you only look is a much weaker test of what you know.
-- **Adding too much at once.** With ten new cards a day, you have about 30 reviews a day after a week. Start small.
-- **Giving up after one missed day.** Late is fine. Carry on.
-- **Reviewing everything the same amount.** Give more time to the items you miss.
-- **Starting the night before the test.** There's no room left to space anything. Start the week you learn it.
+- **Rereading at each review.** Recall first, then look.
+- **Using the same dates for every class.** Start from the test date.
+- **Repeating the same problem each time.** You may only be remembering the answer. Use a new one, and make sure it really needs the idea you're reviewing.
+- **Quitting because you forgot some.** You're supposed to. Relearn it and carry on.
+- **Doing lots of extra problems in one sitting.** Save some for next week. In the [2006 math study](/evidence/#spaced-review), tripling the practice in one session didn't raise scores one or four weeks later.
+- **Dropping old topics when new ones arrive.** Keep part of each session for them.
 
-## Without pictures
+## Without pictures or a calendar
 
-Some techniques on this site ask you to picture things. This one doesn't. To avoid charts and calendars as well:
-
-- Set three spoken or vibrating reminders on your phone.
-- Keep three folders or envelopes called "day 1," "day 3" and "day 7," and move cards along as you get them right.
-- Tie reviews to habits: "after breakfast, yesterday's set."
-- Do short sessions. Two reviews of five minutes count.
+- Set phone reminders that speak or vibrate.
+- Label three envelopes with your review days, and move cards along as you get them right.
+- Tie reviews to a habit: "after breakfast, last week's topic."
+- Do each review out loud.
 
 ## When not to use it
 
-- **The test is tomorrow.** Use the time you have to test yourself and fix the biggest gaps. Then plan ahead for the next unit.
-- **You'll never need it again.** Look it up instead.
+- **The test is tomorrow.** There's no room left to space anything. Test yourself, fix the biggest gaps, and start earlier for the next one.
 - **You don't understand it yet.** Seeing a confusing idea three times won't clear it up. Get help first, then space the reviews.
+- **You won't need it again.** Look it up instead.
+
+It still helps in problem-solving classes, but less on average than for facts. Use new problems each time.
+
+## Example 2: government
+
+This one is optional. It plans a whole unit instead of one idea. The exam is in four weeks.
+
+### What you're learning
+
+In 1787, delegates from the states argued about how to share power in a new Congress.
+
+| Plan | Houses of Congress | Seats | Who liked it |
+|---|---|---|---|
+| **Virginia Plan** | Two | By population in both | Large states |
+| **New Jersey Plan** | One | The same for every state | Small states |
+| **Great Compromise** | Two | By population in the House, two per state in the Senate | Both could accept it |
+
+That raised a new question: who counts as "population"? Under the *Three-Fifths Compromise*, a state could count three-fifths of the people enslaved there. That gave slaveholding states more seats in the House, while enslaved people had no say at all.
+
+### The plan
+
+The unit has three topics, one a week. The student sets aside about 30 minutes each Friday.
+
+| Friday | New topic | Old topics, from memory first |
+|---|---|---|
+| Week 1 | The three plans | None yet |
+| Week 2 | The Three-Fifths Compromise | Redraw the table of plans |
+| Week 3 | The three branches of government | Explain both compromises |
+| Week 4, just before the exam | Nothing new | All three topics, mixed, and one practice essay |
+
+The first topic comes back three times, and there's nothing new in the last week. The student didn't need to track a single fact.
+
+### One review up close
+
+It's week 2, and the notes are closed. The student writes, "The New Jersey Plan had two houses, one of them equal."
+
+**Check:** that's the Great Compromise. The New Jersey Plan had *one* house, with equal votes. The student fixes the table and adds a reason: small states wanted equal votes, because seats based on population would leave them with little power.
+
+### Check yourself
+
+1. Which plan would a state with a very large population prefer, and why?
+2. Which part of today's Congress comes from the small states' side of the argument?
+
+**Answers:** (1) The Virginia Plan. Seats by population in both houses would give it the most power. (2) The Senate, where every state has two seats.
+
+## How good is the evidence?
+
+It's among the strongest of any study method. Hundreds of experiments support it. A review of studies in real classrooms, with more than 3,000 learners, found that spacing usually led to better memory than cramming the same material.
+
+It has limits. Results varied a lot from study to study, and the benefit was smaller in math. Nobody has found one best schedule. Some apps and books say the gaps must grow each time, but [studies comparing growing and equal gaps](/evidence/#spaced-review) mostly found little difference. Most of this research measured memory, not course grades. The [Evidence page](/evidence/#spaced-review) has the sources.
+
+To see whether it helps you, take two similar topics. Study one in a single sitting, and split the same amount of time across two weeks for the other. Test yourself on both a month after you finish. If you test yourself the next day, you may not see a difference.
+
+## Reading list
+
+### Free to read
+
+- [Learn How to Study Using... Spaced Practice](https://www.learningscientists.org/blog/2016/7/21-1), The Learning Scientists. Start here. It's short, and it answers "but cramming works for me."
+- [Spaced Practice](https://psychology.ucsd.edu/undergraduate-program/undergraduate-resources/academic-writing-resources/effective-studying/spaced-practice.html), UC San Diego Psychology. How to build a plan from your syllabus.
+- [How to Remember Anything Forever-ish](https://ncase.me/remember/), Nicky Case. An interactive comic that teaches the box method and quizzes you as you go. It takes about 20 minutes. It's more certain about growing gaps than the research is.
+- [Studying 101: Study Smarter Not Harder](https://learningcenter.unc.edu/tips-and-tools/studying-101-study-smarter-not-harder/), The Learning Center at UNC-Chapel Hill. See "Spacing out is good."
+- [Allocating Student Study Time](https://www.aft.org/ae/summer2002/willingham), Daniel Willingham. Explains the research in plain language. Written for teachers.
+
+### Books to buy
+
+We haven't read the first two yet.
+
+- [Study Like a Champ](https://www.apa.org/pubs/books/study-like-a-champ), Regan Gurung and John Dunlosky. Written for students by two psychology professors. Chapter 4 is about spacing.
+- [How We Learn](https://www.penguinrandomhouse.com/books/221559/how-we-learn-by-benedict-carey/9780812984293/), Benedict Carey. An easy read by a science reporter. Chapter 4 is about spacing.
+- [You Can Have an Amazing Memory](https://www.abebooks.com/9781907486975/Amazing-Memory-Learn-Life-Changing-Techniques-1907486976/plp), Dominic O'Brien. Chapters 13 and 26 give a memory champion's own review schedule. It comes from his experience, not from research, and we couldn't confirm the percentages in chapter 26.
+
+### Learn more about the examples
+
+We checked the course facts in these free textbooks. The cases, answers and plans are our own.
+
+- Type I and Type II errors: [Introductory Statistics 2e, section 9.2](https://openstax.org/books/introductory-statistics-2e/pages/9-2-outcomes-and-the-type-i-and-type-ii-errors), OpenStax
+- The plans for Congress: [American Government 3e, section 2.3](https://openstax.org/books/american-government-3e/pages/2-3-the-development-of-the-constitution), OpenStax
