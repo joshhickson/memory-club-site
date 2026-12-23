@@ -36,7 +36,7 @@ Now cover the list and the story. Start with the kettle and write down all ten i
 
 This is the [link method](/techniques/link-method/).
 
-## Quick win 2: Close your notes (4 minutes)
+## Quick win 2: Quiz yourself with your notes closed (4 minutes)
 
 1. Pick one page of notes from any class.
 2. Read it for one minute.
@@ -51,9 +51,9 @@ Testing yourself is one of the study habits with the strongest research behind i
 
 This is [retrieval practice](/techniques/retrieval-practice/).
 
-## Quick win 3: Book three reviews (2 minutes)
+## Quick win 3: Put three reviews in your calendar (2 minutes)
 
-Take the page you just used. Put three short reviews in your calendar or phone:
+Take the page you just used. Add three short reviews to your calendar or phone:
 
 - **1 day** from today
 - **3 days** from today

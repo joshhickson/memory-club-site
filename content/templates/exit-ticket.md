@@ -10,6 +10,12 @@ description: Three short questions for the last five minutes of a club meeting, 
 
 **Today's technique:** ____________________ **Date:** ____________________
 
+<div class="web-only">
+
+**Not at a meeting?** Try any [technique](/techniques/) on your own notes first, then fill this in.
+
+</div>
+
 ## Part 1: Recall (notes closed)
 
 1. **What are the main steps of today's technique?** Use your own words.

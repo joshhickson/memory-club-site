@@ -16,7 +16,7 @@ You don’t need any experience or a good memory.
 - Whether you’re a currently enrolled, fully matriculated student
 - Which courses you most want memory help for
 - Which meeting times suit you
-- Whether you’d like an officer role, and which one
+- Whether you’d like an [officer role](/about/#officer-roles), and which one
 - Any accessibility preferences (optional)
 - Your OK to be contacted about meetings (required)
 - Your OK to use the feedback you give at meetings, without your name and combined with everyone else’s (optional)

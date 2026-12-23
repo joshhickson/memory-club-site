@@ -25,13 +25,13 @@ None of these is a lesser version. Use whichever helps you recall.
 ## Choose what fits you
 
 **If you're blind or have low vision**\
-Use routes you know by walking, touch or sound. For names, use voices. The templates are written as headings and lists or tables, so you can fill them in as text files.
+Use routes you know by walking, touch or sound. For names, use voices. Our [printable worksheets](/templates/) are written as headings and lists or tables, so you can fill them in as text files.
 
 **If you're Deaf or hard of hearing**\
-You can skip anything based on rhyme or sound. Use places, signs, movement, drawing or written word chains. A sign can be a hook in the same way that a sound-alike word can.
+You can skip anything based on rhyme or sound. Use places, signs, movement, drawing or written word chains. A sign can remind you of a term in the same way that a sound-alike word can.
 
 **If you have ADHD or find it hard to sit still**\
-Keep sessions to five minutes and use a timer if it helps. Walk a real route while you practice. Stop after one technique.
+When you practice on your own, keep it to five minutes at a time and use a timer if it helps. Walk a real route while you practice. Stop after one technique.
 
 **If reading or writing is tiring**\
 Say your answers aloud, record them or dictate them. Spelling doesn't matter in club activities unless spelling is what you want to practice.
@@ -71,7 +71,7 @@ Our goal is to meet the Web Content Accessibility Guidelines (WCAG) 2.2, Level A
 
 ## Tell us about a problem
 
-We may have missed something. If you find a problem, use the contact address under “How to reach the club” below. It helps to include:
+We may have missed something. If you find a problem, please tell us. “How to reach the club” below has our contact address, or says so if we don’t have one yet. It helps to include:
 
 - the page or activity
 - what you were trying to do

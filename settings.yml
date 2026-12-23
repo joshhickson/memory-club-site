@@ -21,6 +21,9 @@ description: "Learn memory techniques used by memory athletes, plus the study ha
 # pages, and at the end of each technique and template.
 intro: "We’re a new, student-run club for Sierra College students. It’s free, and you don’t need any experience or a good memory."
 
+# A shorter version, shown at the top of each technique and template.
+intro_short: "A free, student-run club for Sierra College students."
+
 # Shown at the bottom of every page.
 disclaimer: "Student-run club; not an official Sierra College website."
 

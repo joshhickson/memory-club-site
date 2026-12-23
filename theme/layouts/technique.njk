@@ -3,6 +3,7 @@ layout: base.njk
 ---
 <div class="banner room-{{ page.fileSlug }}"><div class="wrap"><h1>{{ title }}</h1>{% include "rooms/" + page.fileSlug + ".svg" %}</div></div>
 <div class="wrap page">
+<p class="from">From <a href="/about/">{{ club.name }}</a>. {{ club.intro_short }}</p>
 {% include "notice.njk" %}
 <div class="prose">{{ content | safe }}
 <p><a href="/evidence/#{{ page.fileSlug }}">What the research says about this technique</a></p></div>

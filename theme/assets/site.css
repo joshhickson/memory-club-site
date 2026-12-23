@@ -164,6 +164,8 @@ svg { display: block; }
 .club p { margin-bottom: .5em; }
 .club a { display: inline-block; padding-block: .3rem; margin-right: 1.25rem; }
 
+.from { max-width: 38rem; margin-bottom: 1.5rem; padding-bottom: .75rem; border-bottom: 1px solid var(--rule); }
+
 /* Text pages */
 table { border-collapse: collapse; margin: 0; }
 .table-scroll { overflow-x: auto; margin: 0 0 1.25em; }
@@ -220,7 +222,7 @@ blockquote > :last-child { margin-bottom: 0; }
 @media print {
   :root { --paper: #fff; --text: #000; --link: #000; --rule: #999; --wall: #000; --note: #fff; --quote: #fff; color-scheme: light; }
   html { font-size: 11pt; }
-  .nav, .menu, .club, .foot nav, .skip, .doors, .button, .sheet-tools, .web-only { display: none; }
+  .nav, .menu, .club, .from, .foot nav, .skip, .doors, .button, .sheet-tools, .web-only { display: none; }
   .foot { margin-top: 1.5rem; padding-block: .5rem; border-top-width: 1px; }
   .wrap { max-width: none; padding-inline: 0; }
   h2, h3 { break-after: avoid; }

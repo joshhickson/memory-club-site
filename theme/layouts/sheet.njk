@@ -3,6 +3,7 @@ layout: base.njk
 ---
 <div class="wrap page sheet-page">
 <div class="sheet-tools">
+<p class="from">From <a href="/about/">{{ club.name }}</a>. {{ club.intro_short }}</p>
 <p>This sheet prints on one US Letter page in black and white{% if page.fileSlug == "spacing-tracker" %}, sideways{% endif %}. Use your browser’s Print command.</p>
 <p class="actions"><button class="button" type="button" data-print hidden>Print this page</button> <a href="/templates/{{ page.fileSlug }}.txt">Text version to fill in on a device</a> <a href="/templates/">All templates</a></p>
 </div>

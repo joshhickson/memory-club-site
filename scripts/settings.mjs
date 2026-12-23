@@ -4,7 +4,7 @@ import path from "node:path";
 import * as yaml from "js-yaml";
 
 export const TBA = "To be announced";
-const TEXT = ["name", "status_label", "tagline", "description", "intro", "disclaimer", "contact_email", "join_link", "address"];
+const TEXT = ["name", "status_label", "tagline", "description", "intro", "intro_short", "disclaimer", "contact_email", "join_link", "address"];
 const MEETING = ["date", "time", "room", "topic", "technique", "slides"];
 
 export function markdownFiles(dir = "content") {
