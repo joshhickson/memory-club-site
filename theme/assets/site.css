@@ -4,20 +4,22 @@
 
 :root {
   color-scheme: light;
-  --ink: #1d452f;
+  --ink: #000;
   --paper: #fcf8ed;
-  --text: #10291f;
-  --heading: #1d452f;
+  --text: #000;
+  --heading: #000;
   --link: #11603f;
   --rule: #cbd6c3;
-  --wall: #1d452f;
-  --mark: #1d452f;
-  --rust: #cb5a34;
+  --wall: #000;
+  --mark: #000;
+  --rust: #dd4426;
+  --brain: #f4a48e;
+  --divider: #000;
   --note: #fce5b3;
   --quote: #e7f0d8;
   --label: #fcf7e9;
-  --button: #1d452f;
-  --button-text: #fcf8ed;
+  --button: #c2da61;
+  --button-text: #000;
   --display: Caprasimo, "Cooper Black", Georgia, serif;
 }
 /* Used only when a visitor turns on the switch in the header. */
@@ -28,25 +30,24 @@
   --heading: #f3f0df;
   --link: #c2da61;
   --rule: #38513f;
-  --wall: #6fa585;
+  --wall: #000;
+  --divider: #4b6b45;
   --mark: #f3f0df;
-  --button: #c2da61;
-  --button-text: #10291f;
   --note: #4d3a10;
   --quote: #1a3326;
 }
 
 /* Every technique has a wall color. Rooms stay lit in dark mode. */
-.room-link-method { --room: #fad797; }
-.room-peg-system { --room: #b3dfda; }
+.room-link-method { --room: #fcdb9f; }
+.room-peg-system { --room: #aae4e2; }
 .room-method-of-loci { --room: #fcf1d6; }
-.room-retrieval-practice { --room: #c7dca6; }
-.room-spaced-review { --room: #dbe59c; }
+.room-retrieval-practice { --room: #c4daa5; }
+.room-spaced-review { --room: #dbe691; }
 .room-substitute-words { --room: #fce5b3; }
-.room-formula-images { --room: #b3dfda; }
-.room-names-and-faces { --room: #b4dbb4; }
+.room-formula-images { --room: #a1e0e0; }
+.room-names-and-faces { --room: #adddb0; }
 .room-chunking { --room: #fcedca; }
-.room-interleaving { --room: #fad797; }
+.room-interleaving { --room: #fbd088; }
 
 *, ::before, ::after { box-sizing: border-box; }
 html { font: 112.5%/1.6 Atkinson, system-ui, sans-serif; -webkit-text-size-adjust: 100%; scroll-padding-top: 1rem; }
@@ -75,7 +76,7 @@ svg { display: block; }
 .brand:hover span { text-decoration: underline; }
 .brand svg { width: 2.9rem; flex: none; }
 .name { font: 800 1.2rem/1.1 Atkinson, system-ui, sans-serif; letter-spacing: .01em; text-transform: uppercase; }
-/* The logo. Its colors swap in dark mode. */
+/* The logo. */
 .mark-line { stroke: var(--mark); }
 .mark-solid { fill: var(--mark); }
 .mark-paper { fill: var(--paper); }
@@ -102,7 +103,7 @@ svg { display: block; }
 .menu ul { list-style: none; margin: .75rem 0 0; padding: 0; columns: 2; }
 .menu a { padding: .5rem 0; }
 .menu [aria-current], .menu .within { font-weight: 650; }
-.foot { margin-top: 4rem; padding-block: 2rem; border-top: 3px solid var(--wall); }
+.foot { margin-top: 4rem; padding-block: 2rem; border-top: 3px solid var(--divider); }
 .foot ul { gap: .25rem 1.5rem; margin-bottom: 1.25rem; }
 .foot [aria-current] { font-weight: 650; }
 .foot p { margin: 0 0 .25rem; }
@@ -122,7 +123,7 @@ svg { display: block; }
 .prose + .prose { margin-top: 2.5rem; }
 .prose + h2 { margin-top: 2.5rem; }
 .prose li { margin-bottom: .35em; }
-.notice { max-width: 38rem; padding: .8rem 1rem; background: var(--note); border-left: 6px solid var(--wall); }
+.notice { max-width: 38rem; padding: .8rem 1rem; background: var(--note); border-left: 6px solid var(--divider); }
 .button { display: inline-block; padding: .65rem 1.2rem; border: 0; border-radius: .4rem; background: var(--button); color: var(--button-text); font: 650 1rem/1.3 Atkinson, system-ui, sans-serif; text-decoration: none; cursor: pointer; }
 .button:hover { text-decoration: underline; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.25rem; }
@@ -140,7 +141,11 @@ svg { display: block; }
 .next { margin-top: 2.25rem; max-width: 30rem; }
 .next h2 { margin-bottom: .3em; }
 .hero-house h2 { margin: 1rem 0 0; font: 500 1rem/1.4 Atkinson, system-ui, sans-serif; text-align: center; }
-.house { --mark: var(--wall); margin-inline: 3.2%; }
+.house { margin-inline: 3.2%; }
+.brain-house, .mark-brain { stroke: var(--ink); }
+.brain-fill { fill: var(--brain); }
+/* The house and the logo look the same in light and dark mode. */
+@media screen { :root[data-theme="dark"] :is(.house, .mark) { --mark: #000; --paper: #fcf8ed; } }
 .roof { width: 106.667%; margin: 0 0 -1px -3.333%; }
 .house::after { content: ""; display: block; height: 7px; margin: -7px -3% 0; border-radius: 4px; background: var(--wall); }
 .rooms { list-style: none; margin: 0; padding: 0 7px 7px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 7px; background: var(--wall); }
@@ -186,7 +191,7 @@ svg { display: block; }
 .doors small { display: block; font: 500 .95rem/1.3 Atkinson, system-ui, sans-serif; }
 .doors .on { margin-left: auto; text-align: right; }
 
-.club { max-width: 38rem; margin-top: 3rem; padding-top: 1rem; border-top: 6px solid var(--wall); }
+.club { max-width: 38rem; margin-top: 3rem; padding-top: 1rem; border-top: 6px solid var(--divider); }
 .club p { margin-bottom: .5em; }
 .club a { display: inline-block; padding-block: .3rem; margin-right: 1.25rem; }
 
@@ -196,7 +201,7 @@ svg { display: block; }
 table { border-collapse: collapse; margin: 0; }
 .table-scroll { overflow-x: auto; margin: 0 0 1.25em; }
 .prose th, .prose td { padding: .45rem .8rem .45rem 0; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; }
-.prose th { border-bottom: 3px solid var(--wall); }
+.prose th { border-bottom: 3px solid var(--divider); }
 .prose .columns-4 { min-width: 34rem; }
 blockquote { margin: 0 0 1.25em; padding: .9rem 1.1rem; background: var(--quote); }
 blockquote > :last-child { margin-bottom: 0; }
@@ -213,7 +218,7 @@ blockquote > :last-child { margin-bottom: 0; }
 .links { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
 .links a { padding-block: .2rem; }
 .empty { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center; max-width: 46rem; margin-bottom: 2.5rem; }
-.empty svg { width: 11rem; flex: none; padding-top: .6rem; background: #fad797; border: 3px solid var(--ink); }
+.empty svg { width: 11rem; flex: none; padding-top: .6rem; background: #fcdb9f; border: 3px solid var(--ink); }
 .empty div { flex: 1 1 16rem; }
 .empty p { margin-bottom: .4em; }
 
@@ -251,7 +256,7 @@ blockquote > :last-child { margin-bottom: 0; }
 @page { size: letter; margin: .5in; }
 @page sideways { size: letter landscape; margin: .5in; }
 @media print {
-  :root, :root[data-theme] { --paper: #fff; --text: #000; --heading: #000; --link: #000; --rule: #999; --wall: #000; --note: #fff; --quote: #fff; color-scheme: light; }
+  :root, :root[data-theme] { --paper: #fff; --text: #000; --heading: #000; --link: #000; --rule: #999; --wall: #000; --divider: #000; --mark: #000; --note: #fff; --quote: #fff; color-scheme: light; }
   html { font-size: 11pt; }
   .nav, .menu, .theme, .club, .from, .foot nav, .skip, .doors, .button, .sheet-tools, .web-only { display: none; }
   .foot { margin-top: 1.5rem; padding-block: .5rem; border-top-width: 1px; }

@@ -31,6 +31,8 @@ Choices made while building, by S6a Bricks. None was confirmed by the user unles
 | 22 | The site uses the brain-and-house logo the user supplied on 2026-12-22, redrawn as vector art. `theme/assets/logo.svg` is the full logo; the header and browser tab use a simpler version (`mark-small.njk`, `icon.svg`) that stays clear when small | The user asked for the icons, the house and the branding to be reworked, and gave the logo |
 | 23 | The home page house is the logo opened up: brain, gable, keyhole door, chimney. The ten room drawings were redrawn with one line weight and four main object colors, and one main idea each | So the house, the drawings and the logo look like one set |
 | 24 | Dark green and rust now come from the logo. Main buttons are dark green, and wall colors are slightly softer. The club's name is in bold capitals, as in the logo; headings keep Caprasimo | Session's choice, to match the logo |
+| 25 | Lines and words that were dark green are now black, in light and dark mode, including the house and its labels. The other colors went back to the ones from the user's screenshot. Links stay green so they stand out, and page dividers stay green in dark mode so they can be seen (2026-12-23) | The user's choice; replaces the colors in 24. Keeping links and dividers green was the session's choice |
+| 26 | The brain on the big house has its own drawing (`brain-house.njk`): pink, wider, with folds that grow in from the outline. The logo has the same pink brain (`brain.njk`); the small header and tab version keeps simpler folds so it stays clear | The user said the larger brain looked weird, approved this one, then asked for it in the logo, with the logo and the big house the same in light and dark mode |
 
 ## Changes to S5's text
 

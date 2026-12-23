@@ -1,7 +1,7 @@
-<svg viewBox="0 0 260 100" aria-hidden="true" focusable="false"><g fill="none" stroke="#1d452f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-<path d="M-3000 92h6200"/><path fill="#cb5a34" d="M16 92V40a22 22 0 0 1 44 0v52z"/><path stroke="none" fill="#1d452f" d="M35 54a7 7 0 1 1 6 0l3 15H32z"/>
+<svg viewBox="0 0 260 100" aria-hidden="true" focusable="false"><g fill="none" stroke="#000" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-3000 92h6200"/><path fill="#dd4426" d="M16 92V40a22 22 0 0 1 44 0v52z"/><path stroke="none" fill="#000" d="M35 54a7 7 0 1 1 6 0l3 15H32z"/>
 <path stroke-dasharray="1 9" d="M70 82c8-7 16-8 24-3M136 80c14-14 32-14 46-2"/>
-<path fill="#e3a83f" d="M101 70h26l-4 22h-18z"/><path d="M114 70V38"/><path fill="#4c9a72" d="M114 58c-14 0-18-9-18-15 12 0 18 6 18 15zM114 48c0-12 6-18 18-18 0 12-6 18-18 18zM114 38c-9-5-10-14-5-22 8 6 10 14 5 22z"/>
-<path fill="#fffdf6" d="M144 14h40v32h-40z"/><path fill="#4c9a72" d="M146 44l12-16 8 9 5-5 11 12z"/>
-<path fill="#cb5a34" d="M200 70V52a8 8 0 0 1 8-8h28a8 8 0 0 1 8 8v18z"/><path fill="#e3a83f" d="M192 68a7 7 0 0 1 14 0v6h32v-6a7 7 0 0 1 14 0v18h-60z"/><path d="M200 86v6M244 86v6"/>
+<path fill="#dfa02f" d="M101 70h26l-4 22h-18z"/><path d="M114 70V38"/><path fill="#1e8a8a" d="M114 58c-14 0-18-9-18-15 12 0 18 6 18 15zM114 48c0-12 6-18 18-18 0 12-6 18-18 18zM114 38c-9-5-10-14-5-22 8 6 10 14 5 22z"/>
+<path fill="#fff" d="M144 14h40v32h-40z"/><path fill="#1e8a8a" d="M146 44l12-16 8 9 5-5 11 12z"/>
+<path fill="#dd4426" d="M200 70V52a8 8 0 0 1 8-8h28a8 8 0 0 1 8 8v18z"/><path fill="#dfa02f" d="M192 68a7 7 0 0 1 14 0v6h32v-6a7 7 0 0 1 14 0v18h-60z"/><path d="M200 86v6M244 86v6"/>
 </g></svg>
