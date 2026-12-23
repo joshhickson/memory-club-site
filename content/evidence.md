@@ -19,6 +19,8 @@ We don't promise grades. Most of these studies measured how much people remember
 
 **[Interleaving](/techniques/interleaving/).** In studies of math and physics classes, students who mixed their practice did better on later tests. It takes longer and feels harder. For learning lists of words, mixing can hurt. [College physics study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8589969/) · [Seventh-grade math study](https://files.eric.ed.gov/fulltext/ED595322.pdf) · [Review](https://doi.org/10.1037/bul0000209)
 
+More on interleaving: the physics study found the benefit on surprise tests, but no clear difference on the regular midterms. High school students remembered more from science quizzes that mixed concepts. Mixing two Spanish past tenses helped when practice was spread over two weekly sessions, but not in one session. Two large classroom experiments on angle rules found no difference. [Science quiz study](https://doi.org/10.1177/09567976211057507) · [Spanish verb study](https://doi.org/10.1037/edu0000336) · [Angle rules study](https://eric.ed.gov/?id=EJ1472022)
+
 **[Method of loci](/techniques/method-of-loci/).** Studies generally find that it helps people recall lists in order. Many of the studies are small or have weaknesses, so the true size of the benefit is unclear. [Review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12514325/)
 
 **[Names and faces](/techniques/names-and-faces/).** In an experiment at a real party, people who practiced recalling names remembered more of them one to three days later. Making a picture for each name did not help there, though it has helped in some lab studies. [Party study](https://doi.org/10.1002/acp.1115)
