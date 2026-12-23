@@ -119,7 +119,7 @@ This takes about ten minutes.
 1. Pick one class and find the next test date.
 2. List the topics it covers so far.
 3. Find the matching row in [pick your days](#pick-your-days).
-4. Put the reviews in your calendar. The [spacing tracker](/templates/spacing-tracker/) can hold several sets on one page. It's set up for 1, 3 and 7 days, so write in your own dates if your test is further off.
+4. Put the reviews in your calendar. The [spacing tracker](/templates/spacing-tracker/) can hold several sets on one page. It has room for three review dates per set, so write in the days you picked. Use a second line if you need more.
 5. Do one five-minute recall now, on the oldest topic.
 
 **If you don't want to track anything,** review each class the day after it meets, then spend a few minutes on something older.

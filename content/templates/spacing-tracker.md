@@ -1,7 +1,7 @@
 ---
 title: Spacing Tracker
 order: 5
-description: Plan short reviews 1, 3 and 7 days after you learn something.
+description: Plan three short reviews for each thing you learn, on days that fit your test date.
 ---
 
 # Spacing Tracker
@@ -11,14 +11,14 @@ description: Plan short reviews 1, 3 and 7 days after you learn something.
 **How to use it**
 
 1. When you learn a set (a few facts, such as eight vocabulary words), write its name and today's date.
-2. Fill in all three review dates straight away.
+2. Fill in all three review dates straight away. [Pick days that fit your test](/techniques/spaced-review/#pick-your-days). Not sure? Use 1, 3 and 7 days.
 3. On each date, recall first, then check. Write your score, such as 6 of 8.
-4. If you get an item wrong, start it again on a new line. In the example, *quis-* moved, so the set went from 8 to 7.
+4. If you miss an item, fix it and try again until you get it right once. Write it in the last column, and do it first next time.
 5. If you skip a date, do the review the next day you can.
 
-| Set | Date learned | 1 day: date | Score | 3 days: date | Score | 7 days: date | Score | Items to restart |
+| Set | Date learned | Review 1: date | Score | Review 2: date | Score | Review 3: date | Score | Items to do first |
 |---|---|---|---|---|---|---|---|---|
-| Example: Spanish stems | Mon, Feb 1 | Tue, Feb 2 | 7 of 8 | Thu, Feb 4 | 7 of 7 | Mon, Feb 8 | 7 of 7 | quis- |
+| Example: Spanish stems | Mon, Feb 1 | Tue, Feb 2 | 7 of 8 | Thu, Feb 4 | 8 of 8 | Mon, Feb 8 | 8 of 8 | quis- |
 | | | | | | | | | |
 | | | | | | | | | |
 | | | | | | | | | |
@@ -34,7 +34,7 @@ description: Plan short reviews 1, 3 and 7 days after you learn something.
 
 <div class="left">
 
-**Which day is it?**
+**If you use 1, 3 and 7 days**
 
 | Learned on | 1 day | 3 days | 7 days |
 |---|---|---|---|
@@ -55,9 +55,9 @@ description: Plan short reviews 1, 3 and 7 days after you learn something.
 - My review time each day: ______ (5 to 10 minutes is a good start)
 - The most new sets I'll add this week: ______
 
-**After day 7**
+**After the third review**
 
-Sets to look at again in two weeks: ______________________________
+Sets to look at again in about 3 weeks: ______________________________
 
 **Without a chart:** set three phone reminders for each set, with the set's name in the reminder.
 

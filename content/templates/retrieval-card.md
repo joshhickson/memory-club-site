@@ -13,7 +13,8 @@ description: Flashcards with space for the question, the answer, why it's right 
 1. Put one question on each card.
 2. Answer aloud or on scrap paper before you turn it over.
 3. Mark the card honestly. A peek counts as a miss.
-4. If you miss it, start its three reviews over: 1, 3 and 7 days from now.
+4. If you miss it, fix it and try again until you get it right once. Do it first at your next review.
+5. [Pick review dates that fit your test](/techniques/spaced-review/#pick-your-days). Not sure? Use 1, 3 and 7 days.
 
 **Print note:** two cards to a page. Cut along the solid lines, then fold each card along the dashed line so the answer is on the back.
 
@@ -43,6 +44,8 @@ ______________________________________________
 
 **Why, or when it applies:** ______________________________
 
+**The usual mistake:** ______________________________
+
 **An example or problem that uses it:** ______________________________
 
 **Hook, if I need one (sound-alike, image or phrase):** ______________________________
@@ -51,9 +54,9 @@ ______________________________________________
 
 | Review | Date | Right or missed |
 |---|---|---|
-| 1 day | | |
-| 3 days | | |
-| 7 days | | |
+| 1 | | |
+| 2 | | |
+| 3 | | |
 
 </div>
 
@@ -74,6 +77,7 @@ ______________________________________________
 
 - Answer: The derivative of the first times the second, plus the first times the derivative of the second. (f · g)′ = f′ · g + f · g′
 - When it applies: Two functions multiplied together, when both have derivatives
+- The usual mistake: Multiplying the two derivatives, f′ · g′
 - Problem: The derivative of x² · sin x is 2x · sin x + x² · cos x
 - Hook: Fran (f) and Gus (g) take turns changing. "Changing" means taking the derivative
 

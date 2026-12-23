@@ -61,7 +61,7 @@ Chunking also fits what we know about short-term memory: young adults can hold o
 
 ## No direct evidence yet
 
-**[Formula images](/techniques/formula-images/).** We found no studies that test pictures for formulas in college math. Spreading out practice has better support: in a college precalculus course, it helped students remember the math into the next course. [Precalculus study](https://doi.org/10.1007/s10648-019-09489-x)
+**[Formula images](/techniques/formula-images/).** We found no studies that test picture scenes for formulas in college math. Spreading out practice has better support: in a college precalculus course, it helped students remember the math into the next course. [Precalculus study](https://doi.org/10.1007/s10648-019-09489-x)
 
 A few nearby studies of math memory aids are worth knowing. Stories that act out math rules helped children in small studies. In a small study of college calculus students, an arrow diagram helped them use the chain rule. In a study of 322 middle school students, letters that matched an object's name, such as *c* for the price of a cake, led to more misreadings than other letters did. [Review with the children's studies](https://www.jstage.jst.go.jp/article/psysoc/45/2/45_2_69/_pdf/-char/en) · [Arrow diagram study](https://eric.ed.gov/?id=EJ828498) · [Letters study](https://eric.ed.gov/?id=EJ892637)
 

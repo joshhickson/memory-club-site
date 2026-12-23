@@ -30,7 +30,7 @@ Don't repeat the list. Read this story once, slowly, and picture each step for a
 
 Now cover the list and the story. Start with the kettle and write down all ten items in order.
 
-**If you got stuck,** look at the place where the chain broke. That one step needs a stranger or louder event. Change it and try again.
+**If you got stuck,** look at the place where the chain broke. That one step needs a clearer action. Change it and try again.
 
 **Without pictures:** say the story aloud as a string of actions: "kettle climbs ladder, ladder holds goose, goose opens umbrella." Listen for the action words.
 
@@ -59,7 +59,7 @@ Take the page you just used. Add three short reviews to your calendar or phone:
 - **3 days** from today
 - **7 days** from today
 
-At each one, close your notes and recall first. Then check. Five minutes is enough.
+At each one, close your notes and recall first. Then check. Five minutes is enough. If you have a test date, you can [pick days that fit it](/techniques/spaced-review/#pick-your-days).
 
 Spreading reviews over several days also has strong research behind it.
 
@@ -76,4 +76,4 @@ Pick one. Use it on your own class material for a week before you add another.
 
 ## What these techniques can and can't do
 
-They can help you hold on to facts, terms and lists. They don't replace understanding the ideas, doing the assigned problems or going to class, and we don't promise grades. Pictures for formulas haven't been tested in studies we know of.
+They can help you hold on to facts, terms and lists. They don't replace understanding the ideas, doing the assigned problems or going to class, and we don't promise grades. We found no studies that test picture scenes for college math formulas.

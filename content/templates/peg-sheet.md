@@ -17,7 +17,7 @@ description: Ten number pegs, with space for one numbered list.
 
 **My list:** ______________________________
 
-| Number | Shape peg | Sound peg | My own peg | Item | How they meet |
+| Number | Shape peg | Sound peg | My own peg | Item, and what it means | How they meet |
 |---|---|---|---|---|---|
 | Example: 8 | Snowman | Gate | | Eighth Amendment: no cruel and unusual punishments | The snowman is sentenced to a sauna |
 | 1 | Pencil | Sun | | | |

@@ -24,7 +24,7 @@ description: Ten stops along a route you know, with one thing to remember at eac
 
 | Stop | Place on the route | Item to remember | What happens there |
 |---|---|---|---|
-| Example | Kitchen sink | Mode of transmission (how a disease spreads) | A car transmission leaks oil into the sink |
+| Example | Kitchen sink | Mode of transmission (how a disease spreads) | An unwashed hand turns the tap, and germs hop off onto the handle |
 | 1 | | | |
 | 2 | | | |
 | 3 | | | |

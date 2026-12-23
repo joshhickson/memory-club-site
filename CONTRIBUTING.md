@@ -12,7 +12,7 @@
 
 ## Pictures
 
-- Only original drawings or pictures the club has the right to use. No photos of people.
+- Only original drawings or pictures the club has the right to use. No photos of people. Open access paintings from a museum are fine if you credit them.
 - No college logo or mascot, and nothing that looks like the college's own site.
 - Give every picture that carries meaning a text description.
 
