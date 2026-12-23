@@ -10,22 +10,23 @@
 name: "Memory Club"
 
 # Shown after the name in the page title, header and social cards.
-# Once the club is chartered, change this to "" to remove the label.
+# Once the club is chartered, change this to "" to remove the label. Also update
+# intro, intro_short and disclaimer below, and "What 'Interest Group' means" in content/about.md.
 status_label: "Interest Group"
 
 # The big line on the home page, and the sentence under it.
-tagline: "One technique per meeting. Bring your notes."
-description: "Learn memory techniques used by memory athletes, plus the study habits with the strongest research behind them, and apply them to your own classes."
+tagline: "Memory techniques for college students"
+description: "Free guides that help you memorize course material, so you can do better in your classes."
 
-# Who the club is for, in a sentence or two. Shown on the home, About and Join
+# Who the club is for, in a sentence or two. Shown on the home and About
 # pages, and at the end of each technique and template.
-intro: "We’re a new, student-run club for Sierra College students. It’s free, and you don’t need any experience or a good memory."
+intro: "We’re a new, student-run club, and any college student can use this site. We’re not an official college club yet. You don’t need any experience or a good memory."
 
 # A shorter version, shown at the top of each technique and template.
-intro_short: "A free, student-run club for Sierra College students."
+intro_short: "Free memory and study techniques for college students, from a new student-run club."
 
 # Shown at the bottom of every page.
-disclaimer: "Student-run club; not an official Sierra College website."
+disclaimer: "Student-run interest group. Not an official college club or website."
 
 # Where people can reach the club. Use a club address, not a personal one.
 contact_email: ""

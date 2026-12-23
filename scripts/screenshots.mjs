@@ -14,7 +14,8 @@ const add = (file, job) => { if (!only.length || only.some((w) => file.includes(
 for (const [size, width, height] of [["phone", 320, 720], ["tablet", 768, 1024], ["laptop", 1280, 800]]) {
   for (const colorScheme of ["light", "dark"]) {
     for (const p of pages) add(`${name(p)}-${size}-${colorScheme}`, async () => {
-      const page = await browser.newPage({ viewport: { width, height }, colorScheme });
+      const page = await browser.newPage({ viewport: { width, height } });
+      await page.addInitScript((theme) => localStorage.setItem("theme", theme), colorScheme);
       await page.goto(server.at(p));
       await page.evaluate(() => document.fonts.ready);
       await page.screenshot({ path: `screenshots/${name(p)}-${size}-${colorScheme}.png`, fullPage: true });

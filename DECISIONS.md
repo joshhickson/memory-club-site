@@ -24,6 +24,10 @@ Choices made while building, by S6a Bricks. None was confirmed by the user unles
 | 15 | Launched on 2026-12-22, before S6b Fix's check | The user asked for it. The repository became public with its history, which shows the committer's name and GitHub's no-reply address |
 | 16 | `intro` in `settings.yml` says who the club is for. It shows on the home and About pages and under every technique and template. `intro_short` goes at the top of those pages | Blind reviewers who landed on those pages couldn't tell what the site was |
 | 17 | With no meeting set, the home and Meetings pages say so in one sentence instead of three "To be announced" rows | Reviewers read the empty rows as an abandoned site |
+| 18 | New colors, taken from the user's screenshot: cream, greens, lime, amber and teal, with no purple (2026-12-22) | The user's choice |
+| 19 | Everyone starts with light colors. A button in the header switches to dark, and the visitor's own browser remembers it. It uses one saved value, `theme`; `npm run check` still blocks any other storage | The user's choice (hub D-37). Without saving, the switch would reset on every page |
+| 20 | New Home, About and Join wording: a headline that says what the site is, the user's mission and vision, and a shorter "Who can join". The three quick wins left the home page | The user's review, in the hub's `website-review-log.md`. This replaces the old approved wording |
+| 21 | Sierra College is named only on the Join page | Hub D-36 |
 
 ## Changes to S5's text
 

@@ -23,17 +23,12 @@ function prepare(content, data) {
   return text;
 }
 
-// The three quick wins on the home page come from the "## Quick win" headings in start-here.md.
-const quickWins = [...fs.readFileSync("content/start-here.md", "utf8").matchAll(/^## (Quick win \d+: (.+?) \((.+?)\))\s*$/gm)]
-  .map(([, heading, title, time]) => ({ heading, title, time }));
-
 const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles" }).format(new Date());
 
 export default function (config) {
   config.addWatchTarget("./theme/");
 
   config.addGlobalData("club", club);
-  config.addGlobalData("quickWins", quickWins.map((w) => ({ ...w, id: config.getFilter("slugify")(w.heading) })));
   config.addGlobalData("upcoming", club.meetings.filter((m) => m.date >= today));
   config.addGlobalData("past", club.meetings.filter((m) => m.date < today).reverse());
 

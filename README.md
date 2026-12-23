@@ -55,7 +55,7 @@ A red X means nothing was published, and the old site is still up. Click the run
 8. Follow [Publish a change](#publish-a-change).
 9. Open the site on a phone and a computer, and try the join link.
 
-When the club is chartered, change `status_label` to `""` and publish again.
+When the club is chartered, change `status_label` to `""`. Also update `intro`, `intro_short`, `disclaimer` and the "Interest Group" section of `content/about.md`. Then publish again.
 
 ## Hand over the site
 

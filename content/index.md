@@ -2,8 +2,12 @@
 title: Home
 layout: home.njk
 ---
-## What the club is
+## Why we’re here
 
-At each meeting, we’ll learn one memory or study technique and try it right away on our own class notes. Bring notes from any class you’re taking.
+Our mission is to provide resources that help college students memorize course material better, so they can improve their performance in their classes.
+
+We want a better community across college campuses, where students learn how to use their memory and master memory techniques, so that learning is easier.
+
+You don’t have to come to a meeting to use anything on this site.
 
 [More about the club](/about/)

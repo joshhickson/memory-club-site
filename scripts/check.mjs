@@ -44,7 +44,8 @@ for (const p of pages) {
 for (const f of files.filter((f) => /\.(html|css|js|svg|txt)$/.test(f))) {
   const text = read(f);
   for (const b of BANNED) if (b.test(text)) fail(f, `banned phrase: ${b.source}`);
-  if (TRACKERS.test(text)) fail(f, `looks like a tracker or stored data: ${text.match(TRACKERS)[0]}`);
+  // The light and dark switch may remember a visitor's choice in their own browser. Nothing else may store anything.
+  if (TRACKERS.test(f === "assets/theme.js" ? text.replaceAll(/localStorage\.(get|set)Item\("theme"/g, "") : text)) fail(f, `looks like a tracker or stored data: ${text.match(TRACKERS)[0]}`);
   if (f.endsWith(".css") && /url\(["']?(https?:)?\/\//.test(text)) fail(f, "loads something from another site");
 }
 
@@ -59,7 +60,8 @@ const views = [
 ];
 let runs = 0;
 await pool(views.flatMap(({ name, width, height, colorScheme }) => pages.map((p) => async () => {
-  const ctx = await browser.newContext({ viewport: { width, height }, colorScheme, reducedMotion: "reduce" });
+  const ctx = await browser.newContext({ viewport: { width, height }, reducedMotion: "reduce" });
+  await ctx.addInitScript((theme) => localStorage.setItem("theme", theme), colorScheme);
   const page = await ctx.newPage();
   const where = `${p} (${name})`;
   page.on("request", (r) => { if (!r.url().startsWith(server.origin)) fail(where, `outside request: ${r.url()}`); });
@@ -76,6 +78,21 @@ await pool(views.flatMap(({ name, width, height, colorScheme }) => pages.map((p)
   runs++;
   await ctx.close();
 })));
+
+// The switch: light at first even on a dark device, then dark, remembered on the next page.
+{
+  const ctx = await browser.newContext({ colorScheme: "dark" });
+  const page = await ctx.newPage();
+  const theme = () => page.evaluate(() => document.documentElement.dataset.theme);
+  await page.goto(server.at("/"));
+  if (await theme() !== "light") fail("light and dark switch", "a new visitor doesn't start with light colors");
+  await page.click(".theme");
+  await page.goto(server.at("/about/"));
+  if (await theme() !== "dark") fail("light and dark switch", "the choice isn't remembered on the next page");
+  await page.emulateMedia({ media: "print" });
+  if (await page.evaluate(() => getComputedStyle(document.body).backgroundColor) !== "rgb(255, 255, 255)") fail("light and dark switch", "dark pages don't print on white");
+  await ctx.close();
+}
 
 // ---- 3. Printables fit one Letter page ----
 const sheets = pages.filter((p) => /^\/templates\/.+/.test(p));
