@@ -303,6 +303,9 @@ blockquote > :last-child { margin-bottom: 0; }
 .empty div { flex: 1 1 16rem; }
 .empty p { margin-bottom: .4em; }
 
+.drawing { margin: 0 0 1.25em; }
+.drawing svg { display: block; width: 100%; max-width: 27rem; height: auto; }
+
 /* Course pages: formulas, answers that open, and a drawing that stays on white in dark mode */
 math { font-family: "Cambria Math", "STIX Two Math", "Latin Modern Math", "Noto Sans Math", math; font-size: 1.08em; }
 .keep { white-space: nowrap; }

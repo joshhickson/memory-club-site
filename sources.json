@@ -2397,6 +2397,15 @@
    "Cost": "free",
    "Link": "https://www.buzzsprout.com/2343170/episodes/15092713-ep-13-who-is-amy-g-and-why-does-she-have-so-much-control-over-you",
    "Free copy": "https://www.buzzsprout.com/2343170/episodes/15092713-ep-13-who-is-amy-g-and-why-does-she-have-so-much-control-over-you"
+  },
+  "clp1": {
+   "Short name": "CLP-1 Differential Calculus",
+   "Title": "CLP-1 Differential Calculus",
+   "Author": "Joel Feldman, Andrew Rechnitzer and Elyse Yeager",
+   "Kind": "textbook",
+   "Cost": "free",
+   "Link": "https://clp.math.uky.edu/clp1/sec_proof_arith_deriv.html",
+   "Free copy": "https://clp.math.uky.edu/clp1/sec_proof_arith_deriv.html"
   }
  },
  "methods": {
@@ -7394,7 +7403,19 @@
    "page": "techniques/formula-images",
    "section": "Example 1: calculus › The scene",
    "kind": "p",
-   "text": "You're at a pizza party. f is the number of slices, and g is the number of guests. Everyone shares equally, so f divided by g is one person's share. How fast is that share changing?",
+   "text": "You're laying a rectangular lawn, and you always use all the grass you have. f is how much grass you have. g is how wide the lawn is. So f divided by g is how long the lawn is. How fast is that length changing?",
+   "links": [
+    {
+     "Claim": "our own work",
+     "Source": "memory-club"
+    }
+   ]
+  },
+  "formula-images.example-1-calculus.the-scene.html1": {
+   "page": "techniques/formula-images",
+   "section": "Example 1: calculus › The scene",
+   "kind": "html",
+   "text": "width g length f / g grass f wider: uses grass longer: gets what's left",
    "links": [
     {
      "Claim": "our own work",
@@ -7406,7 +7427,7 @@
    "page": "techniques/formula-images",
    "section": "Example 1: calculus › The scene",
    "kind": "step",
-   "text": "More pizza arrives. That's f′. Shares go up. The new slices are split among g guests, so each share gains f′ / g.",
+   "text": "More grass arrives. That's f′. If nothing else changes, the lawn gets longer.",
    "links": [
     {
      "Claim": "our own work",
@@ -7418,7 +7439,7 @@
    "page": "techniques/formula-images",
    "section": "Example 1: calculus › The scene",
    "kind": "step",
-   "text": "More guests arrive. That's g′. Shares go down. Each new guest needs a share, which is f / g. The g guests who are already there give that up between them, so you divide by g again. Each share loses f · g′ / g².",
+   "text": "The lawn gets wider. That's g′. The new strip down the side is as long as the lawn, f / g. So it uses up (f / g) · g′ of the grass.",
    "links": [
     {
      "Claim": "our own work",
@@ -7430,7 +7451,19 @@
    "page": "techniques/formula-images",
    "section": "Example 1: calculus › The scene",
    "kind": "step",
-   "text": "Put them together. The change is f′ / g minus f · g′ / g². Write both parts over g², and you have the rule.",
+   "text": "The rest goes on the end. What's left is f′ − (f / g) · g′. The end is g wide, so divide by g to get the extra length.",
+   "links": [
+    {
+     "Claim": "our own work",
+     "Source": "memory-club"
+    }
+   ]
+  },
+  "formula-images.example-1-calculus.the-scene.step4": {
+   "page": "techniques/formula-images",
+   "section": "Example 1: calculus › The scene",
+   "kind": "step",
+   "text": "Tidy it up. Multiply the top and bottom by g, and you have the rule.",
    "links": [
     {
      "Claim": "our own work",
@@ -7439,6 +7472,18 @@
    ]
   },
   "formula-images.example-1-calculus.the-scene.p2": {
+   "page": "techniques/formula-images",
+   "section": "Example 1: calculus › The scene",
+   "kind": "p",
+   "text": "If the side strip needs more grass than arrives, you take some off the end, and the lawn gets shorter.",
+   "links": [
+    {
+     "Claim": "our own work",
+     "Source": "memory-club"
+    }
+   ]
+  },
+  "formula-images.example-1-calculus.the-scene.p3": {
    "page": "techniques/formula-images",
    "section": "Example 1: calculus › The scene",
    "kind": "p",
@@ -7454,7 +7499,7 @@
    "page": "techniques/formula-images",
    "section": "Example 1: calculus › The scene",
    "kind": "item",
-   "text": "The part with f′ is plus, because more pizza is good news.",
+   "text": "The part with f′ is plus, because more grass makes a longer lawn.",
    "links": [
     {
      "Claim": "our own work",
@@ -7466,7 +7511,7 @@
    "page": "techniques/formula-images",
    "section": "Example 1: calculus › The scene",
    "kind": "item",
-   "text": "The part with g′ is minus, because more guests means less for you.",
+   "text": "The part with g′ is minus, because the side strip uses up grass.",
    "links": [
     {
      "Claim": "our own work",
@@ -7478,7 +7523,7 @@
    "page": "techniques/formula-images",
    "section": "Example 1: calculus › The scene",
    "kind": "item",
-   "text": "The bottom is squared, because you split among the guests twice: once to make a share, and once to spread the loss.",
+   "text": "The bottom is squared, because you divide by the width twice: once to find the length, and once to spread what's left along the end.",
    "links": [
     {
      "Claim": "our own work",
@@ -7490,7 +7535,7 @@
    "page": "techniques/formula-images",
    "section": "Example 1: calculus › The scene",
    "kind": "item",
-   "text": "g can't be zero, because with no guests there are no shares.",
+   "text": "g can't be zero, because a lawn with no width can't hold any grass.",
    "links": [
     {
      "Claim": "our own work",
@@ -7498,11 +7543,31 @@
     }
    ]
   },
+  "formula-images.example-1-calculus.the-scene.p4": {
+   "page": "techniques/formula-images",
+   "section": "Example 1: calculus › The scene",
+   "kind": "p",
+   "text": "This is the picture for the product rule, used backward. CLP-1 Calculus, a free textbook, gets the rule the same way, without the lawn.",
+   "links": [
+    {
+     "Covers": "This is the picture for the product rule, used backward.",
+     "Claim": "our own work",
+     "Source": "memory-club"
+    },
+    {
+     "Covers": "CLP-1 Calculus, a free textbook, gets the rule the same way, without the lawn.",
+     "Claim": "course fact",
+     "Source": "clp1",
+     "Says": "backs it",
+     "Where in it": "section 2.5.3, step 1"
+    }
+   ]
+  },
   "formula-images.example-1-calculus.try-it-with-numbers.p1": {
    "page": "techniques/formula-images",
    "section": "Example 1: calculus › Try it with numbers",
    "kind": "p",
-   "text": "There are 12 slices and 4 guests, so a share is 3 slices. Right now, pizza is arriving at 2 slices a minute and guests at 1 a minute.",
+   "text": "You have 12 square feet of grass, and the lawn is 4 feet wide, so it's 3 feet long. Right now, grass is arriving at 2 square feet a minute, and the lawn is getting 1 foot wider a minute.",
    "links": [
     {
      "Claim": "our own work",
@@ -7550,7 +7615,7 @@
    "page": "techniques/formula-images",
    "section": "Example 1: calculus › Try it with numbers",
    "kind": "p",
-   "text": "Shares are shrinking by a quarter of a slice per minute. That makes sense: a new guest needs 3 slices, and only 2 arrive with them. With the top swapped, you'd get +0.25, and shares would be growing. The scene tells you that's wrong.",
+   "text": "The lawn is getting shorter by a quarter of a foot per minute. That makes sense: the side strip needs 3 square feet a minute, and only 2 arrive. The missing 1 comes off the end, which is 4 feet wide. With the top swapped, you'd get +0.25, and the lawn would be getting longer. The scene tells you that's wrong.",
    "links": [
     {
      "Claim": "our own work",
@@ -7562,7 +7627,7 @@
    "page": "techniques/formula-images",
    "section": "Example 1: calculus › Try it with numbers",
    "kind": "p",
-   "text": "The answer is the speed at this moment. One minute later the share is 14 / 5 = 2.8 slices, a drop of 0.2 and not 0.25, because the speed keeps changing as guests arrive.",
+   "text": "The answer is the speed at this moment. One minute later the lawn is 14 / 5 = 2.8 feet long, a drop of 0.2 and not 0.25, because the speed keeps changing as the lawn gets wider.",
    "links": [
     {
      "Claim": "our own work",
@@ -7738,7 +7803,7 @@
    "page": "techniques/formula-images",
    "section": "Example 1: calculus › Check yourself",
    "kind": "step",
-   "text": "There are 20 slices and 5 guests. Pizza arrives at 3 slices a minute and guests at 1 a minute. How fast is each share changing?",
+   "text": "You have 20 square feet of grass, and the lawn is 5 feet wide. Grass arrives at 3 square feet a minute, and the lawn gets 1 foot wider a minute. How fast is its length changing?",
    "links": [
     {
      "Claim": "our own work",
@@ -7750,7 +7815,7 @@
    "page": "techniques/formula-images",
    "section": "Example 1: calculus › Check yourself",
    "kind": "step",
-   "text": "No guests are arriving, so g′ = 0. What does the rule turn into, and does the scene agree?",
+   "text": "The width stays the same, so g′ = 0. What does the rule turn into, and does the scene agree?",
    "links": [
     {
      "Claim": "our own work",
@@ -7762,7 +7827,7 @@
    "page": "techniques/formula-images",
    "section": "Example 1: calculus › Check yourself",
    "kind": "p",
-   "text": "Answers: (1) (3 · 5 − 20 · 1) / 5² = −5 / 25 = −0.2. Each share is shrinking by 0.2 of a slice per minute. (2) It becomes f′ · g / g², which is f′ / g. The scene agrees: only pizza is arriving, and g people split it.",
+   "text": "Answers: (1) (3 · 5 − 20 · 1) / 5² = −5 / 25 = −0.2. The lawn is getting shorter by 0.2 of a foot per minute. (2) It becomes f′ · g / g², which is f′ / g. The scene agrees: all the new grass goes on the end, which is g wide.",
    "links": [
     {
      "Claim": "our own work",
@@ -8258,10 +8323,10 @@
    "page": "techniques/formula-images",
    "section": "Steps",
    "kind": "step",
-   "text": "Find a small situation that behaves the same way, such as sharing food, filling a room or pushing on a wall. Give the part you circled its own action.",
+   "text": "Find a small situation that behaves the same way, such as laying a lawn, filling a room or pushing on a wall. Give the part you circled its own action.",
    "links": [
     {
-     "Covers": "Find a small situation that behaves the same way, such as sharing food, filling a room or pushing on a wall.",
+     "Covers": "Find a small situation that behaves the same way, such as laying a lawn, filling a room or pushing on a wall.",
      "Claim": "how to do it",
      "Method": "formula-pictures",
      "Source": "manalo-2002",
@@ -8701,7 +8766,7 @@
    "page": "techniques/formula-images",
    "section": "Common mistakes",
    "kind": "item",
-   "text": "You leave out the conditions. \"g isn't zero\" is part of the rule. Put it in the scene, like the party with no guests.",
+   "text": "You leave out the conditions. \"g isn't zero\" is part of the rule. Put it in the scene, like the lawn with no width.",
    "links": [
     {
      "Covers": "You leave out the conditions. \"g isn't zero\" is part of the rule.",
@@ -8712,7 +8777,7 @@
      "Direct link": "https://math.hmc.edu/calculus/hmc-mathematics-calculus-online-tutorials/single-variable-calculus/quotient-rule/"
     },
     {
-     "Covers": "Put it in the scene, like the party with no guests.",
+     "Covers": "Put it in the scene, like the lawn with no width.",
      "Claim": "our own work",
      "Source": "memory-club"
     }
@@ -8861,7 +8926,7 @@
    "page": "techniques/formula-images",
    "section": "Without pictures",
    "kind": "item",
-   "text": "Rebuild it. Learn where the formula comes from, and practice working it out.",
+   "text": "Rebuild it. Learn where the formula comes from, and practice working it out. Here are four steps for the quotient rule.",
    "links": [
     {
      "Claim": "how to do it",
@@ -8886,6 +8951,11 @@
      "Says": "backs it",
      "Where in it": "the page",
      "Direct link": "https://arxiv.org/pdf/2011.12761"
+    },
+    {
+     "Covers": "Here are four steps for the quotient rule.",
+     "Claim": "our own work",
+     "Source": "memory-club"
     }
    ]
   },

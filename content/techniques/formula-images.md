@@ -58,30 +58,39 @@ A *derivative* tells you how fast something is changing right now. The derivativ
 
 ### The scene
 
-You're at a pizza party. *f* is the number of slices, and *g* is the number of guests. Everyone shares equally, so *f* divided by *g* is **one person's share**. How fast is that share changing?
+You're laying a rectangular lawn, and you always use all the grass you have. *f* is how much grass you have. *g* is how wide the lawn is. So *f* divided by *g* is **how long the lawn is**. How fast is that length changing?
 
-1. **More pizza arrives.** That's *f*′. Shares go **up**. The new slices are split among *g* guests, so each share gains *f*′ / *g*.
-2. **More guests arrive.** That's *g*′. Shares go **down**. Each new guest needs a share, which is *f* / *g*. The *g* guests who are already there give that up between them, so you divide by *g* again. Each share loses *f* · *g*′ / *g*².
-3. **Put them together.** The change is *f*′ / *g* minus *f* · *g*′ / *g*². Write both parts over *g*², and you have the rule.
+<figure class="drawing">
+<svg viewBox="0 0 400 250" role="img" aria-label="A rectangular lawn, seen from above. Its width is g and its length is f divided by g. A new strip runs down the whole right side, where the lawn got wider. Another new strip runs along the bottom end, where the lawn got longer."><rect x="90" y="30" width="180" height="140" fill="none" stroke="currentColor" stroke-width="3"/><g fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="6 4"><rect x="270" y="30" width="28" height="140"/><rect x="90" y="170" width="180" height="26"/></g><g fill="currentColor" font-size="16"><text x="180" y="20" text-anchor="middle">width g</text><text x="80" y="105" text-anchor="end">length f / g</text><text x="180" y="105" text-anchor="middle">grass f</text><text x="308" y="96">wider:</text><text x="308" y="116">uses grass</text><text x="180" y="218" text-anchor="middle">longer: gets what's left</text></g></svg>
+</figure>
+
+1. **More grass arrives.** That's *f*′. If nothing else changes, the lawn gets **longer**.
+2. **The lawn gets wider.** That's *g*′. The new strip down the side is as long as the lawn, *f* / *g*. So it uses up (*f* / *g*) · *g*′ of the grass.
+3. **The rest goes on the end.** What's left is *f*′ − (*f* / *g*) · *g*′. The end is *g* wide, so divide by *g* to get the extra length.
+4. **Tidy it up.** Multiply the top and bottom by *g*, and you have the rule.
+
+If the side strip needs more grass than arrives, you take some off the end, and the lawn gets **shorter**.
 
 Now each part has a reason:
 
-- **The part with *f*′ is plus,** because more pizza is good news.
-- **The part with *g*′ is minus,** because more guests means less for you.
-- **The bottom is squared,** because you split among the guests twice: once to make a share, and once to spread the loss.
-- ***g* can't be zero,** because with no guests there are no shares.
+- **The part with *f*′ is plus,** because more grass makes a longer lawn.
+- **The part with *g*′ is minus,** because the side strip uses up grass.
+- **The bottom is squared,** because you divide by the width twice: once to find the length, and once to spread what's left along the end.
+- ***g* can't be zero,** because a lawn with no width can't hold any grass.
+
+This is the picture for [the product rule](#the-product-rule), used backward. [CLP-1 Calculus](https://clp.math.uky.edu/clp1/sec_proof_arith_deriv.html), a free textbook, gets the rule the same way, without the lawn.
 
 ### Try it with numbers
 
-There are 12 slices and 4 guests, so a share is 3 slices. Right now, pizza is arriving at 2 slices a minute and guests at 1 a minute.
+You have 12 square feet of grass, and the lawn is 4 feet wide, so it's 3 feet long. Right now, grass is arriving at 2 square feet a minute, and the lawn is getting 1 foot wider a minute.
 
-- **Top:** 2 · 4 − 12 · 1 = 8 − 12 = −4
+- **Top:** 2 · 4 − 12 · 1 = 8 − 12 = −4
 - **Bottom:** 4² = 16
-- **Answer:** −4 / 16 = −0.25
+- **Answer:** −4 / 16 = −0.25
 
-Shares are shrinking by a quarter of a slice per minute. That makes sense: a new guest needs 3 slices, and only 2 arrive with them. With the top swapped, you'd get +0.25, and shares would be growing. The scene tells you that's wrong.
+The lawn is getting shorter by a quarter of a foot per minute. That makes sense: the side strip needs 3 square feet a minute, and only 2 arrive. The missing 1 comes off the end, which is 4 feet wide. With the top swapped, you'd get +0.25, and the lawn would be getting longer. The scene tells you that's wrong.
 
-The answer is the speed at this moment. One minute later the share is 14 / 5 = 2.8 slices, a drop of 0.2 and not 0.25, because the speed keeps changing as guests arrive.
+The answer is the speed at this moment. One minute later the lawn is 14 / 5 = 2.8 feet long, a drop of 0.2 and not 0.25, because the speed keeps changing as the lawn gets wider.
 
 ### Use it on a problem
 
@@ -102,10 +111,10 @@ This is true wherever 3x + 1 isn't zero, so x can't be −1/3.
 
 ### Check yourself
 
-1. There are 20 slices and 5 guests. Pizza arrives at 3 slices a minute and guests at 1 a minute. How fast is each share changing?
-2. No guests are arriving, so *g*′ = 0. What does the rule turn into, and does the scene agree?
+1. You have 20 square feet of grass, and the lawn is 5 feet wide. Grass arrives at 3 square feet a minute, and the lawn gets 1 foot wider a minute. How fast is its length changing?
+2. The width stays the same, so *g*′ = 0. What does the rule turn into, and does the scene agree?
 
-**Answers:** (1) (3 · 5 − 20 · 1) / 5² = −5 / 25 = −0.2. Each share is shrinking by 0.2 of a slice per minute. (2) It becomes *f*′ · *g* / *g*², which is *f*′ / *g*. The scene agrees: only pizza is arriving, and *g* people split it.
+**Answers:** (1) (3 · 5 − 20 · 1) / 5² = −5 / 25 = −0.2. The lawn is getting shorter by 0.2 of a foot per minute. (2) It becomes *f*′ · *g* / *g*², which is *f*′ / *g*. The scene agrees: all the new grass goes on the end, which is *g* wide.
 
 ## Find the part you miss
 
@@ -145,7 +154,7 @@ The block only helps you remember the root. The reason for it is in your statist
 2. **Say it in words.** Say what each symbol means, its units, and when the formula is true.
 3. **Circle the part you get wrong.** Look at old homework if you aren't sure.
 4. **Push each part.** Finish this sentence: "If this goes up, the answer goes ___, because ___."
-5. **Find a small situation that behaves the same way,** such as sharing food, filling a room or pushing on a wall. Give the part you circled its own action.
+5. **Find a small situation that behaves the same way,** such as laying a lawn, filling a room or pushing on a wall. Give the part you circled its own action.
 6. **Try to break it.** Change one thing in the scene and see if the formula agrees. Then swap two parts of the formula. If the scene still seems fine, it isn't protecting you yet.
 7. **Close your notes.** Run the scene, write the formula, and check it symbol by symbol.
 8. **Test an easy case** where you already know the answer.
@@ -171,7 +180,7 @@ Then make three [retrieval cards](/templates/retrieval-card/): one asks for the 
 ## Common mistakes
 
 - **You learn it wrong.** A missed minus sign, well remembered, costs you every time. Check the formula before you make the scene.
-- **You leave out the conditions.** "*g* isn't zero" is part of the rule. Put it in the scene, like the party with no guests.
+- **You leave out the conditions.** "*g* isn't zero" is part of the rule. Put it in the scene, like the lawn with no width.
 - **You picture the letters.** Ask what each part does.
 - **You make a scene for everything.** Pick the two or three formulas you keep missing.
 - **You treat the scene as a proof.** It's a memory aid. The proof is in your textbook.
@@ -183,7 +192,7 @@ The "if this goes up" sentences work with no picture at all. You can also:
 
 - **Say it as a phrase.** Many students learn the quotient rule as "low d-high minus high d-low, over low squared." *Low* is the bottom, *high* is the top, and *d* means "the derivative of."
 - **Use your hands.** For the product rule, hold up two fists. Open one and close it, then open the other. Say the matching part each time.
-- **Rebuild it.** Learn where the formula comes from, and practice working it out.
+- **Rebuild it.** Learn where the formula comes from, and practice working it out. Here are [four steps for the quotient rule](/student-resources/sierra-college/calculus-1/#rebuild-the-quotient-rule).
 
 ## When not to use it
 
