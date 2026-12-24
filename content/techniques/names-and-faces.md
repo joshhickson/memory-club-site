@@ -20,26 +20,28 @@ If you forget names, that's normal. It doesn't mean you have a bad memory. A nam
 
 Most memory books teach names as a picture trick. Research points to something simpler: **recall the name yourself, wait a bit, and recall it again.**
 
-- **Not practice:** saying "Mateo, Mateo, Mateo" the moment you hear it. It feels learned, and then it fades.
+- **Not practice:** saying "Mateo, Mateo, Mateo" the moment you hear it. It feels learned, and then it fades. Some guides say to repeat a name several times, but spreading out your tries works better.
 - **Practice:** thinking "What was his name?" a minute later, and again as you leave.
 
 Giving the name some meaning helps too, and the two work well together. Pictures are an extra. They're worth making when you're studying, but they're hard to build while someone is talking to you.
 
 ## Steps for people you meet
 
+If you have the class list, read it first, so that the names are familiar when you hear them.
+
 1. **Catch it.** Listen for the name and nothing else. If you miss it, ask right away.
-2. **Say it back, and check how it's said.** "Priya, did I say that right?" Learn the real pronunciation before you link it to anything.
+2. **Say it back, and check how it's said.** "Priya, did I say that right?" Learn the real pronunciation before you link it to anything. Memory teacher [Bob Kittell](https://www.youtube.com/watch?v=cPdqhDxuitM&t=4651s) teaches these first two steps too.
 3. **Give it some meaning.** Use whichever comes first:
    - someone you already know with that name
    - what the name means or [sounds like](/techniques/substitute-words/)
    - something the person told you: "Mateo, who bikes to campus"
 4. **Recall it within a minute.** Look at the person and think the name.
-5. **Recall it a few minutes later,** and again as you leave. Say goodbye by name.
-6. **Run through everyone** that evening, the next day, a few days later and a week later. Picture each person, then say the name. Check any you aren't sure of.
+5. **Recall it a few minutes later,** and again as you leave. Say goodbye by name. If it's gone, ask before you leave.
+6. **Run through everyone** that evening, the next day, a few days later and a week later. Picture each person, then say the name. The first time, write the names down. Check yourself against that list later.
 
 If you only do part of this, do steps 1, 4, 5 and 6.
 
-**If the name won't come,** try for a few seconds before you look or ask. Then say something like, "I remember you're the one who builds furniture, but I've lost your name. Tell me again?" It shows that you remember the person.
+**If the name won't come,** try for a few seconds before you look or ask. Think of where you met and what they told you. Then say something like, "I remember you're the one who builds furniture, but I've lost your name. Tell me again?" It shows that you remember the person.
 
 ## Example 1: a biology study group
 
@@ -170,7 +172,7 @@ The page titles give the answers away, so ask a friend to show you only the pict
 
 This one is optional. In the chapter on learning, an exam might give you a name and ask for the idea, or the other way around. In psychology, you've *learned* something when an experience changes what you do or know, and the change lasts.
 
-Find each person's photo in your textbook or online. Then put **what they showed** into the scene.
+Each scene below joins the name to **what the person showed**.
 
 | Person | What they showed | Scene |
 |---|---|---|
@@ -250,7 +252,6 @@ For people you meet, you don't need pictures at all. The steps above work withou
 - **A mistake could hurt someone.** With patients, records or medicines, check identity the way you were trained to, every time. Don't rely on memory.
 - **You only need the idea.** If the exam asks what classical conditioning is and never mentions Pavlov, study the idea.
 - **You'd have to stare or ask personal questions.** Use what people offer.
-- **You have the class list.** Read it first, so that the names are familiar when you hear them.
 
 ## How good is the evidence?
 
@@ -278,6 +279,7 @@ To see whether it helps you, use the steps with half of a new group and your usu
 - [Learning Student Names](https://drexel.edu/teaching-and-learning/resources/teaching-tips/2026/February/Learning-Student-Names), Drexel University. A good summary of why names are hard.
 - [Memorizing Names and Faces](https://artofmemory.com/wiki/Memorizing_Names_and_Faces/), Art of Memory. Compares how several memory champions make pictures. Some of its sample pictures use stereotypes, so make your own.
 - [Strategies to Improve Name Learning: A Review](https://orbi.uliege.be/handle/2268/238248), Serge Brédart. For curious readers. A free research paper that compares the methods.
+- [Ultra Memory](https://www.youtube.com/watch?v=cPdqhDxuitM&t=4651s), Bob Kittell, 1990. A free video. Names start at 1:17:31.
 
 ### Books to buy
 

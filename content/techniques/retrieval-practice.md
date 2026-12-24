@@ -89,8 +89,8 @@ Then they close the notes and answer again: "Water moves, salt stays. If it's sa
 4. **Stay with it when you go blank.** That's normal. If nothing comes, look at your notes, close them and try again.
 5. **Check against your notes or textbook.** Use another color to fix mistakes and add what you left out.
 6. **Try again, only on what you missed,** with your notes closed.
-7. **Stop when you've gotten each thing right once.** That's enough for one day.
-8. **Come back on another day** and recall it all again. The [spaced review](/techniques/spaced-review/) page helps you choose the day.
+7. **Stop when you've gotten each thing right once.** That's enough for one day, but it doesn't show that you'll keep it.
+8. **Come back on at least two other days** and recall it all again. The [spaced review](/techniques/spaced-review/) page helps you choose them.
 
 The first round is the slow one. One [guide for teachers](/evidence/#retrieval-practice) estimates 30 to 40 minutes to learn eight to ten long definitions this way, about 15 minutes the next time and under 5 the time after that.
 
@@ -105,9 +105,11 @@ The first round is the slow one. One [guide for teachers](/evidence/#retrieval-p
 | What would happen if...? | What if the membrane let salt through too? |
 | What's a new example? | Where have I seen osmosis in a kitchen? |
 
+Practice the kinds of questions your exam uses. For multiple choice, say your answer before you look at the choices.
+
 ## Practice on your own notes
 
-Set aside ten minutes after your next class.
+Set aside ten minutes after your next class. Some guides say to wait until you've forgotten a little, so later that day is fine too.
 
 - **Minutes 1 to 4:** with your notes closed, fill a blank page with what the class covered.
 - **Minutes 5 to 7:** open your notes. Fix the mistakes and add what's missing.
@@ -127,7 +129,7 @@ What you do with the blank page depends on the class:
 ### If you use flashcards
 
 - Say or write the whole answer before you flip.
-- **Right:** set the card aside for today. **Wrong:** put it at the back of the stack.
+- **Right:** set the card aside for today. **Wrong:** put it at the back of the stack. Both steps come from [John Dunlosky and colleagues](https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-successive-relearning-dunlosky-greve-badali-wissman-rawson.pdf).
 - Finish when every card has been right once. Next time, bring back the *whole* stack.
 - **Shuffle the stack each time,** so the order doesn't give you hints. Psychologist [Daniel Willingham](https://www.simonandschuster.com/books/Outsmart-Your-Brain/Daniel-T-Willingham/9781982167172) advises this.
 
@@ -151,7 +153,7 @@ Check each card against your textbook when you write it, so you don't memorize a
 - **Skipping the check.** You can practice a wrong answer until it sticks.
 - **Quitting because it feels bad.** It feels harder than rereading. That doesn't mean it isn't working.
 - **Learning the card, not the idea.** Answer in your own words, and change the question now and then.
-- **Spending the whole session making cards.** Use a blank page, or cover part of your notes.
+- **Spending the whole session making cards.** Making your own [can help](/evidence/#retrieval-practice), but you still need to test yourself. To skip the cards, use a blank page, or cover part of your notes.
 
 ## Without pictures or writing
 

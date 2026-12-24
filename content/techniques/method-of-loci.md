@@ -74,8 +74,8 @@ Now pick an illness from your own course and say what each link would be. That s
 
 ### Set up the place
 
-1. **Choose a place you know well.** Your home is a good first one.
-2. **Pick 5 to 10 stops,** in the order you'd reach them. That number is our suggestion. Make the stops different from each other: a door, a sink, a bed.
+1. **Choose a place you know well,** as [Bob Kittell](https://www.youtube.com/watch?v=cPdqhDxuitM&t=2504s) and other memory teachers advise. Your home is a good first one.
+2. **Pick 5 to 10 stops,** in the order you'd reach them. Many teachers start with ten or more. Starting smaller is our suggestion. Make the stops different from each other: a door, a sink, a bed. Don't pass the same stop twice.
 3. **Walk the empty route** until the next stop comes without thinking. Try it backward too. If you can, walk it for real.
 
 ### Fill it
@@ -102,7 +102,7 @@ Set aside about 20 minutes the first time. That's our guess, and you'll get fast
 5. Walk the route, saying each item and its meaning. Mark any stop that was empty or wrong.
 6. Fix those stops, and walk it once more.
 
-**Tomorrow, in a few days and next week,** walk it again before you look at your notes. If your exam is further off, come back every few weeks until then. The [spaced review](/techniques/spaced-review/) page explains why the gaps help.
+**Tomorrow, in a few days and next week,** walk it again before you look at your notes. If your exam is further off, come back every few weeks until then. The [spaced review](/techniques/spaced-review/) page explains why the gaps help. Don't walk a palace in your mind while you're driving. It can take your attention off the road.
 
 **Then use it.** Answer real questions from your class with it. If you can name every item but can't answer the questions, go back to the material.
 
@@ -111,7 +111,7 @@ Set aside about 20 minutes the first time. That's our guess, and you'll get fast
 The main risk is to the *old* list. New scenes in the same stops can push out what was there.
 
 - **Lists you need all term:** give each one its own place, and don't put anything else in it.
-- **Lists you're done with:** use the place again.
+- **Lists you're done with:** use the place again. If old scenes still show up, use another place for now, and come back when they've faded.
 
 If you run out of rooms, try a friend's home, your walk to class, a store, a campus building or a map from a game you know well.
 
@@ -128,7 +128,7 @@ If you run out of rooms, try a friend's home, your walk to class, a store, a cam
 
 You don't have to see the place. You only have to know what comes next.
 
-- **Walk it for real.** Move through the room and touch each stop while you say its item. This can also help if you find it hard to sit still.
+- **Walk it for real.** Move through the room and touch each stop while you say its item.
 - **Use your body as the route.** Head, shoulders, elbows, hands, knees and feet make six stops. In [one study](/evidence/#peg-system), body parts worked as well as a familiar route.
 - **Tell it as directions.** "At the door, the germ that starts it. On the shoe rack, the place it lives." Say it aloud or record it.
 - **Use sound and touch.** Give each stop a noise, a texture or a temperature.
@@ -199,6 +199,7 @@ To see whether it helps you, learn two similar lists, one with a palace and one 
 - [How to Reuse Memory Palaces](https://artofmemory.com/blog/reuse-memory-palaces/), Art of Memory. What to do when you run out of places.
 - [The Chow Hall as Mind Palace](https://ung.edu/center-teaching-learning-leadership/blog/teaching-and-learning/2018/chow-hall-mind-palace.php), Trey Wilson, University of North Georgia. A political science teacher uses the campus dining hall for the Bill of Rights. Compare it with our [peg version](/techniques/peg-system/#example-1-american-government).
 - [Aphantasia and Memory Training](https://artofmemory.com/blog/aphantasia/), Art of Memory. For people who don't see pictures in their mind.
+- [Ultra Memory](https://www.youtube.com/watch?v=cPdqhDxuitM&t=2277s), Bob Kittell, 1990. A free video. Places start at 37:57.
 
 ### Books to buy
 

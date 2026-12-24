@@ -76,7 +76,7 @@ Cover the tables.
 1. **Get the real word right.** Hear it, say it and write it. The hook has to match how the word really sounds.
 2. **Look for real meaning first.** You may already know part of the word. *Hypo-* means "under", and *inter-* means "between", as in *interstate*. Real parts help you with the next word too, so use them before you invent anything.
 3. **Say the meaning in a few plain words.** If you can't, stop and learn the idea first. The hook needs something to attach to.
-4. **Find a sound-alike for the rest.** Pick something you can picture: an object, an animal or a person. The first or strongest part of the word is usually enough. If nothing comes in about half a minute, move on or borrow one. The half minute is our own tip.
+4. **Find a sound-alike for the rest.** [Bob Kittell](https://www.youtube.com/watch?v=cPdqhDxuitM&t=3951s)'s question helps: what does it sound like? Pick something you can picture: an object, an animal or a person. The first or strongest part of the word is usually enough. No luck? Ask what the word reminds you of, or cut it into pieces. If nothing comes in about half a minute, move on or borrow one. The half minute is our own tip.
 5. **Make the sound-alike act out the meaning.** Then ask: "If I saw only this picture, could I say the definition?"
 6. **Test forward.** See the term and say the meaning.
 7. **Test backward.** See the meaning and *write* the real term. This is harder. If it won't come, break the word into two or three pieces and give each its own hook. In [studies with artists' names](/evidence/#substitute-words), hooks that covered more of the name helped students recall it. So did writing the name out first.
@@ -91,7 +91,7 @@ Set aside about 15 minutes the first time.
 1. Pull ten terms from this week's notes. Cover the meanings and test yourself.
 2. Set aside the ones you got right. They don't need a hook.
 3. From the rest, take the three that matter most.
-4. For each one, write four lines: the **term**, its **meaning in your own words**, what it **sounds like** (or its real part), and the **scene** in one sentence. Our printable [retrieval card](/templates/retrieval-card/) has a "Hook" line for this.
+4. For each one, write four lines: the **term**, its **meaning in your own words**, what it **sounds like** (or its real part), and the **scene** in one sentence. Our printable [retrieval card](/templates/retrieval-card/) has a "Hook" line for this. These lines are close to a card from the [Iowa Reading Research Center](https://irrc.education.uiowa.edu/blog/2019/03/keyword-mnemonics-strategy-build-content-specific-vocabulary-and-unlock-informational).
 5. Do something else for five minutes. Then test all three, forward and backward.
 6. Answer one homework question that uses each term.
 
@@ -160,7 +160,7 @@ Most medical words are built from parts. One part often names a body part. The e
 | *arthroscopy* | joint + looking | Looking inside a joint with a tiny camera |
 | *intercostal* | between + rib | Between the ribs, like the muscles there that help you breathe |
 
-You learned eight parts and read four new words. Mix the parts and you can read more.
+You learned eight parts and read four new words. Two small bits are left over: [*-al*](https://open.maricopa.edu/medicalterminology2/chapter/suffix/) means "having to do with," and the *o* in *arthroscopy* only joins the parts. Mix the parts and you can read more.
 
 ### Check yourself
 
@@ -222,6 +222,7 @@ To see whether it helps you, take six stubborn terms. Use hooks for three and yo
 - [The Keyword Mnemonic Method for Learning Japanese](https://www.tofugu.com/japanese/keyword-mnemonic-method/), Tofugu. Ten practice words and a quiz. Some of the jokes are crude.
 - [Learning and recall of scientific and medical terms](https://www.scu.edu.au/media/scu-dep/current-students/learning-zone/as-science/Learning-and-recall-of-scientific-medical-terms.pdf) (PDF), Southern Cross University. How to break science words into their real parts, which is the other half of this skill.
 - [A Mnemonic Method for the Acquisition of a Second-Language Vocabulary](https://suppescorpus.stanford.edu/sites/g/files/sbiybj32751/files/media/file/imsss_224.pdf) (PDF), Michael Raugh and Richard Atkinson, 1974. An early Stanford report on the method. It's long, but the first ten pages explain it plainly.
+- [Ultra Memory](https://www.youtube.com/watch?v=cPdqhDxuitM&t=3874s), Bob Kittell, 1990. A free video. Sound-alikes start at 1:04:34.
 
 ### Books to buy
 

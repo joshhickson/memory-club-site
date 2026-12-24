@@ -37,7 +37,7 @@ So for each problem, do two things before you solve it:
 
 The clue is the part of the problem that tells you which method to use. Learning to spot it is the point of the exercise.
 
-**What it's for:** kinds of problems or ideas that you could confuse, once you've had a short introduction to each. It isn't for memorizing plain facts, such as vocabulary or dates.
+**What it's for:** kinds of problems or ideas that you could confuse, once you've had a short introduction to each. Start with those. In [two experiments](https://doi.org/10.3758/s13421-019-00918-4), mixing in unrelated math worked about as well, probably because it also spread out the practice. Mixing isn't for memorizing plain facts, such as vocabulary or dates.
 
 ## Practice set 1: exponents
 
@@ -109,6 +109,8 @@ Finish all of them before you read on.
 6. **Solve it** without looking at an example.
 7. **Check two things right away.** Did you choose the right method? Did you do the steps correctly? A wrong choice and a small arithmetic slip need different fixes.
 8. **Keep a list of the clues you missed.** Mix those kinds again in a few days, and add one or two older kinds.
+
+**No time to build a set?** After every two or three homework problems, add one from an older section that has an answer you can check.
 
 Step 7 matters. If you never check, you can practice the wrong choice over and over.
 
@@ -276,11 +278,12 @@ Finish before you read on.
 
 ## How good is the evidence?
 
-It's good for some uses, with real limits. The [Evidence page](/evidence/#interleaving) has the sources.
+It's good for some uses, with real limits. The [Evidence page](/evidence/#interleaving) has most of the sources.
 
 - **All together.** A [review of 59 studies](https://doi.org/10.1037/bul0000209) found that mixing helped a moderate amount overall, but only a small amount in math.
 - **Math.** In 54 seventh-grade classes, students did mixed or one-kind assignments for four months. On a surprise test a month later, the mixed group averaged 61% and the other group 38%.
 - **College physics.** In a course with 350 students, mixed homework led to higher averages on two surprise tests: 54% against 43%, and 47% against 27%. But on the regular midterms, there was no clear difference. The researchers point out that most students crammed for those.
+- **Statistics.** In a [lab study](https://doi.org/10.1037/edu0000119), mixing problems on three statistics ideas helped people sort new problems by type.
 - **Science ideas.** High school students remembered more from quizzes that mixed several concepts than from quizzes that covered one at a time: 63% against 54%, a month later.
 - **Spanish verbs.** Mixing two past tenses helped when practice was spread over two weekly sessions. It didn't help in a single session.
 - **It doesn't always work.** Two large classroom experiments on angle rules found no difference between mixing and doing one kind at a time.

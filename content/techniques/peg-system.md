@@ -33,7 +33,7 @@ A quick test: would anyone ever ask you for this item by its number? A calculus 
 
 ## The pegs
 
-Here are two sets. *Shape pegs* look like the number. *Rhyme pegs* rhyme with it, or nearly do. Pick the set that comes to mind faster.
+Here are two sets. *Shape pegs* look like the number. *Rhyme pegs* rhyme with it, or nearly do. Pick the set that comes to mind faster. Most of these are standard pegs. [Bob Kittell](https://www.youtube.com/watch?v=cPdqhDxuitM&t=1560s), [Dominic O'Brien](https://www.abebooks.com/9781907486975/Amazing-Memory-Learn-Life-Changing-Techniques-1907486976/plp) and [Kenneth Higbee](https://www.hachettebookgroup.com/titles/kenneth-l-higbee-phd/your-memory/9780738212975/) each teach some of them.
 
 | Number | Shape peg | Rhyme peg | Why the shape fits |
 |---|---|---|---|
@@ -110,14 +110,14 @@ These are summaries. Courts have added many details and exceptions, and the Seve
 ### Hang your list
 
 3. **Understand each item first.** Say what it means in your own words.
-4. **Picture what the item means or does.** Use something that [sounds like the word](/techniques/substitute-words/) only if nothing else works.
+4. **Picture what the item means or does.** Use something that [sounds like the word](/techniques/substitute-words/) if nothing else works, or as an extra hint when you also need a name you don't know well.
 5. **Make the peg and the item act on each other.** One hits, opens, blocks, carries or melts the other.
 
 ### Test it
 
 6. **Go from number to item,** in random order.
 7. **Go from item to number.** "Which one is about searches?"
-8. **When you miss, find the half that broke.** If the number didn't give you the peg, practice the pegs. If the peg didn't give you the item, change that one scene.
+8. **When you miss, find the half that broke.** If the number didn't give you the peg, practice the pegs. If the peg didn't give you the item, change that one scene. This fix, and some of our common mistakes, follow [Quartenson's guide](https://quartenson.com/blog/peg-system-memory).
 
 ## Practice on your own notes
 
@@ -222,15 +222,16 @@ Results after a delay are mixed. One study found that people taught pegs did abo
 
 - [Memory (Encoding, Storage, Retrieval)](https://nobaproject.com/modules/memory-encoding-storage-retrieval), Kathleen McDermott and Henry Roediger, Noba. Start here. It's a free college textbook chapter, with a 20-peg rhyme list. One author ran the study of 150 students above.
 - [Peg System for Memory](https://quartenson.com/blog/peg-system-memory), Quartenson. A full how-to that compares weak and strong scenes. It also promotes the site's own trainer.
-- [The Pegword Method](https://examstudyexpert.com/pegword-method/), William Wadsworth, Exam Study Expert. Short, and written for people studying for exams.
+- [Mnemonics: The Pegword Method](https://examstudyexpert.com/pegword-method/), William Wadsworth, Exam Study Expert. Short, and written for people studying for exams.
 - [A Guide to Mnemonic Peg Lists](https://artofmemory.com/blog/peg-lists/), Art of Memory. Shows alphabet pegs, for lists longer than ten.
+- [Ultra Memory](https://www.youtube.com/watch?v=cPdqhDxuitM&t=1560s), Bob Kittell, 1990. A free video. Number pictures start at 26:00.
 
 Some of these say the weirder the picture, the better. A clear action matters more, as the [link method](/techniques/link-method/#how-it-works) page explains.
 
 ### Books to buy
 
 - [You Can Have an Amazing Memory](https://www.abebooks.com/9781907486975/Amazing-Memory-Learn-Life-Changing-Techniques-1907486976/plp), Dominic O'Brien. He never says "peg," but he teaches shapes and rhymes for numbers. Near the end of chapter 27, he uses them to remember the points of a phone call.
-- [Your Memory: How It Works and How to Improve It](https://www.hachettebookgroup.com/titles/kenneth-l-higbee-phd/your-memory/9780738212975/), Kenneth Higbee. By a psychology professor. Chapter 11 teaches the peg system, with rhymes and shapes for the numbers.
+- [Your Memory: How It Works and How to Improve It](https://www.hachettebookgroup.com/titles/kenneth-l-higbee-phd/your-memory/9780738212975/), Kenneth Higbee. By a [psychology professor](https://news.byu.edu/news/new-research-supports-unforgettable-education-week-course). Chapter 11 teaches the peg system, with rhymes and shapes for the numbers.
 
 ### Learn more about the examples
 

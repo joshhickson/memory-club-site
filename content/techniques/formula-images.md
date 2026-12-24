@@ -22,16 +22,18 @@ Pictures are for the few formulas you keep missing. Most formulas don't need one
 2. **Look for a pattern.** If the formula belongs to a family, one rule may give you several formulas at once. See [chunking](/techniques/chunking/).
 3. **Practice.** Write the formula from memory, then use it on a problem. Do it again on another day.
 
-If you still miss the same spot, make a picture for that spot. In [two experiments with chemistry concepts](/evidence/#formula-images), testing yourself worked about as well as making memory aids and took about half the time. That's why practice comes first.
+If you still miss the same spot, make a picture for that spot. In [two experiments with chemistry concepts](/evidence/#formula-images), testing yourself worked about as well as making memory aids and took about half the time.
 
 ## How it works
 
 Say you need the area of a rectangle, base times height.
 
-- **Not a formula image:** a bee climbs a ladder, for *b* and *h*. It gives you two letters, but not what to do with them.
+- **Not a formula image:** a basketball bounces off a hat, for *b* and *h*. It gives you two letters, but not what to do with them.
 - **A formula image:** you cover a floor with square tiles. The base tells you how many tiles fit in a row, and the height tells you how many rows. Now you can see why you multiply.
 
 Picture what the parts **do**, not what the letters look like. Letters change from book to book, and they can mislead you. In a [study of middle school students](/evidence/#formula-images), more of them misread an expression when *c* stood for the price of a cake than when the letter was *x*. Some took *c* to mean the cake itself.
+
+Memory teachers [Harry Lorayne and Jerry Lucas](https://www.penguinrandomhouse.com/books/103600/the-memory-book-by-harry-lorayne-and-jerry-lucas/) do turn letters and signs into pictures, and link them in order. That can hold the order, but it won't tell you why a sign is minus.
 
 These questions help you find what a part does:
 
@@ -118,14 +120,14 @@ This is true wherever 3x + 1 isn't zero, so x can't be −1/3.
 
 ## Find the part you miss
 
-A picture should protect the exact spot where you go wrong. When you write a formula in your notes, add the common error beside it. The error tells you what the picture has to show.
+A picture should protect the exact spot where you go wrong. When you write a formula in your notes, add the common error beside it. The error tells you what the picture has to show. Say why the wrong version looks right, and why it isn't.
 
 ### The square of a sum
 
 - **Formula:** (a + b)² = a² + 2ab + b²
 - **When it's true:** for any numbers.
 - **Common error:** leaving out 2ab.
-- **The picture has to show the two extra strips.** A square garden has sides of length *a*. Each side grows by *b*. The garden gains two long strips, each with an area of *a* · *b*, and a small corner, *b*².
+- **The picture has to show the two extra strips.** A square garden has sides of length *a*. Each side grows by *b*. The garden gains two long strips, each with an area of *a* · *b*, and a small corner, *b*². The cut-up square is [Euclid's](https://mathcs.clarku.edu/~djoyce/java/elements/bookII/propII4.html); the garden is ours.
 - **Easy check:** if a and b are both 1, (1 + 1)² is 4. Without 2ab, you'd get 2.
 
 ### The product rule
@@ -142,11 +144,11 @@ This tells you how much an average would vary from one sample to the next. Here,
 
 - **Formula:** standard error = σ / √n
 - **When it's true:** when each value is picked independently, at random, from the same population.
-- **Common error:** dividing by n and not by its square root.
+- **Easy to miss:** you divide by the square root of n, not by n.
 - **The picture has to show the root.** A wave as high as σ rolls toward n people standing in a square block. Only the front row splits it. With 9 people the block is 3 by 3, so you divide by 3.
 - **Easy check:** if n is 1, your "average" is just one value, so the standard error is σ. To cut it in half, you need four times as many people, because that doubles the front row.
 
-The block only helps you remember the root. The reason for it is in your statistics book.
+The block only helps you remember the root. When you add up n values, some highs and lows cancel, so the total's spread is only √n times σ. The average is that total divided by n, and √n · σ / n is [the same as σ / √n](https://onlinestatbook.com/2/sampling_distributions/samp_dist_mean.html).
 
 ## Steps
 
@@ -155,12 +157,12 @@ The block only helps you remember the root. The reason for it is in your statist
 3. **Circle the part you get wrong.** Look at old homework if you aren't sure.
 4. **Push each part.** Finish this sentence: "If this goes up, the answer goes ___, because ___."
 5. **Find a small situation that behaves the same way,** such as laying a lawn, filling a room or pushing on a wall. Give the part you circled its own action.
-6. **Try to break it.** Change one thing in the scene and see if the formula agrees. Then swap two parts of the formula. If the scene still seems fine, it isn't protecting you yet.
+6. **Try to break it.** Push one part to zero, or to something huge, and see if the scene and the formula agree. Then swap two parts of the formula. If the scene still seems fine, it isn't protecting you yet.
 7. **Close your notes.** Run the scene, write the formula, and check it symbol by symbol.
-8. **Test an easy case** where you already know the answer.
+8. **Test an easy case** where you already know the answer. If the formula has units, check that both sides match.
 9. **Solve a real problem with it now,** and a different one tomorrow.
 
-Make your own scene when you can. In [experiments with chemistry facts](/evidence/#link-method), people who made up their own memory aids remembered more than people who were given someone else's.
+Make your own scene when you can. In [experiments with chemistry facts](/evidence/#link-method), people who made up their own memory aids remembered more than people who were given someone else's. The [link method](/techniques/link-method/#steps) page gives the other side.
 
 ## Practice on your own notes
 
@@ -181,10 +183,7 @@ Then make three [retrieval cards](/templates/retrieval-card/): one asks for the 
 
 - **You learn it wrong.** A missed minus sign, well remembered, costs you every time. Check the formula before you make the scene.
 - **You leave out the conditions.** "*g* isn't zero" is part of the rule. Put it in the scene, like the lawn with no width.
-- **You picture the letters.** Ask what each part does.
-- **You make a scene for everything.** Pick the two or three formulas you keep missing.
 - **You treat the scene as a proof.** It's a memory aid. The proof is in your textbook.
-- **You stop at the scene.** Always finish by writing the formula and solving a problem.
 
 ## Without pictures
 
@@ -260,7 +259,7 @@ If you forget step 1 and use 25, you get about 1.03 L, which is far too small.
 
 It's thin. We found no study that tests scenes like these on college formulas.
 
-- **Children and teenagers:** stories that act out math rules helped in small studies. In one, 8-year-olds learned fraction rules through a story about joggers and a swimming pool. We read about it in a later review, not in the original. In another, 13- and 14-year-olds with learning disabilities in math kept their gains longer with stories than with copying the steps.
+- **Children and teenagers:** stories that act out math rules helped in small studies. Masachika Nakane, a school principal in Japan, developed this kind of story. In one study, 8-year-olds learned fraction rules through a story about joggers and a swimming pool. We read about it in a later review, not in the original. In another, 13- and 14-year-olds with learning disabilities in math kept their gains longer with stories than with copying the steps.
 - **College students:** in one small calculus study, an arrow *diagram* helped students use the chain rule. That's a picture, but not a scene. In a [survey of 1,323 statistics students](/evidence/#formula-images), the memory aids they could remember weren't always the ones they could use on a problem. That's why step 9 has you solve one.
 
 Spreading practice over several days has better support. For testing yourself, the evidence in math is thinner: a [2025 review](/evidence/#retrieval-practice) combined seven studies and found a small gain that could be chance. The [Evidence page](/evidence/#formula-images) has the sources.
@@ -271,11 +270,12 @@ To see whether a scene helps you, pick two formulas you keep missing. Make a sce
 
 ### Free to read
 
-- [Visualizing the chain rule and product rule](https://www.3blue1brown.com/lessons/chain-rule-and-product-rule/), Grant Sanderson, 3Blue1Brown. Video and text. It shows the product rule as a growing rectangle, like the one in our table.
+- [Visualizing the chain rule and product rule](https://www.3blue1brown.com/lessons/chain-rule-and-product-rule/), Grant Sanderson, 3Blue1Brown. Video and text. It shows the product rule as a growing rectangle, like the one in our product rule section.
 - [How to Understand Derivatives: The Product, Power & Chain Rules](https://betterexplained.com/articles/derivatives-product-power-chain/), BetterExplained. Everyday meanings for each rule.
 - [How to Think About the Product and Quotient Rules](https://www.themathdoctors.org/how-to-think-about-the-product-and-quotient-rules/), The Math Doctors. Compares the "low d-high" phrase with other ways to keep the order straight, and shows where the rules come from.
 - [Using Math in Physics: Anchor Equations](https://arxiv.org/abs/2011.12761), Edward Redish. Why it helps to know a few basic equations well. It's written for physics teachers.
 - [Uses of Mnemonics in Educational Settings](https://www.jstage.jst.go.jp/article/psysoc/45/2/45_2_69/_pdf/-char/en) (PDF), Emmanuel Manalo. A research review. Pages 72 to 75 describe the math stories, with fractions as bugs and numbers as warriors.
+- [Ultra Memory](https://www.youtube.com/watch?v=cPdqhDxuitM&t=4462s), Bob Kittell, 1990. A free video. Physics formulas start at 1:14:22. They picture the words, not what each part does.
 
 ### Books to buy
 

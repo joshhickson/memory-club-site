@@ -50,7 +50,7 @@ Day 1 is the day after you learn it.
 
 These plans are ours, and no study has tested them exactly. We based them partly on a [study of more than 1,350 people](/evidence/#spaced-review), who learned a set of facts, reviewed them once and took a test later. When the test was a week after the review, a gap of 1 day worked best of those tried. When it was five weeks after, the best gap was 7 to 11 days. For almost a year, it was 21 days.
 
-So don't worry about hitting the exact day. If you don't know your test date, use 1, 3 and 7 days, then come back every few weeks.
+So don't worry about hitting the exact day. [Dominic O'Brien](https://www.abebooks.com/9781907486975/Amazing-Memory-Learn-Life-Changing-Techniques-1907486976/plp)'s book suggests reviewing right after learning, then after a day, a week, a month, and three to six months. [Gabriel Wyner](https://www.penguinrandomhouse.ca/books/224541/fluent-forever-revised-edition-by-gabriel-wyner/9780593797495) starts at two to four days, then waits longer each time you remember: about nine days, then three weeks. No plan has been shown to be best. If you don't know your test date, use 1, 3 and 7 days, then come back every few weeks.
 
 ## Example 1: statistics
 
@@ -126,7 +126,7 @@ This takes about ten minutes.
 
 **If you don't want to track anything,** review each class the day after it meets, then spend a few minutes on something older.
 
-**If you use cards,** try the box method. New cards start in section 1. A right answer moves a card up a section, and a miss sends it back to 1. Look at section 1 every day, section 2 every two days, section 3 every four days, and so on. A flashcard app such as Anki can do the scheduling for you. It's free on computers and Android phones, but not on iPhones.
+**If you use cards,** try the box method, a version of the [Leitner box](https://www.penguinrandomhouse.ca/books/224541/fluent-forever-revised-edition-by-gabriel-wyner/9780593797495). New cards start in section 1. A right answer moves a card up a section, and a miss sends it back to 1. Look at section 1 every day, section 2 every two days, section 3 every four days, and so on. Before a test, go through every section once, even the cards that aren't due. A flashcard app such as Anki can do the scheduling for you. It's free on computers and Android phones, but not on iPhones.
 
 ## Common mistakes
 
@@ -220,7 +220,7 @@ We haven't read the first two yet.
 
 - [Study Like a Champ](https://www.apa.org/pubs/books/study-like-a-champ), Regan Gurung and John Dunlosky. Written for students by two psychology professors. Chapter 4 is about spacing.
 - [How We Learn](https://www.penguinrandomhouse.com/books/221559/how-we-learn-by-benedict-carey/9780812984293/), Benedict Carey. An easy read by a science reporter. Chapter 4 is about spacing.
-- [You Can Have an Amazing Memory](https://www.abebooks.com/9781907486975/Amazing-Memory-Learn-Life-Changing-Techniques-1907486976/plp), Dominic O'Brien. Chapters 13 and 26 give a memory champion's own review schedule. It comes from his experience, not from research, and we couldn't confirm the percentages in chapter 26.
+- [You Can Have an Amazing Memory](https://www.abebooks.com/9781907486975/Amazing-Memory-Learn-Life-Changing-Techniques-1907486976/plp), Dominic O'Brien. Chapter 13 gives a memory champion's own review method. Chapter 26 gives a longer schedule, which he credits to Ebbinghaus. We couldn't confirm the percentages there.
 
 ### Learn more about the examples
 

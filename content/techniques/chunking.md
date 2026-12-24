@@ -26,7 +26,7 @@ Now read them again in groups:
 
 > NASA · DNA · FAQ
 
-They're the same ten letters. The second list is easier because you already know what each group means. That's what makes it a chunk.
+They're the same ten letters. It's a classic test, and [Andrew Watson](https://www.learningandthebrain.com/blog/an-argument-against-chunking/) uses one like it. The second list is easier because you already know what each group means. That's what makes it a chunk.
 
 - **Not a chunk:** the first four terms in your notes, because they come first. You'd have to memorize the group as well as the terms.
 - **A chunk:** four terms that do the same job, under a name that says what the job is.
@@ -78,7 +78,7 @@ All four have one chlorine atom (Cl) and a charge of 1 minus. Going down the tab
 
 ### What you have now
 
-You have three group names, their rules and five formulas to memorize: **nitrate, sulfate, chlorate, carbonate and phosphate**. The rules give you the other seven.
+You have three group names, their rules and five formulas to memorize: **nitrate, sulfate, chlorate, carbonate and phosphate**. The rules give you the other seven. Each group has four ions, so you can tell when one is missing.
 
 **Know where the rules stop:**
 
@@ -214,7 +214,7 @@ In [four experiments](https://doi.org/10.1037/0096-3445.127.4.355), labels on gr
 
 ## How good is the evidence?
 
-The idea has good support in the lab. In a well-known set of experiments from 1969, people remembered word lists much better when the words were arranged in meaningful categories.
+The idea has good support in the lab. In a well-known set of [experiments from 1969](https://swap.stanford.edu/was/20160311035101/http://stanford.edu/~gbower/1969/hierarchical_retrieval_schemes.pdf), people remembered word lists much better when the words were arranged in meaningful categories.
 
 But the researchers made those groups, and the lists were plain words. We found no good study that taught chunking to college students and then measured their coursework. The [Evidence page](/evidence/#chunking) has the sources.
 
@@ -236,7 +236,7 @@ To see whether it helps you, take two lists of the same length. Sort one into gr
 
 ### Learn more about the examples
 
-We checked the course facts in these free textbooks. The groups and questions are our own.
+We checked the course facts in these free textbooks. The questions are our own, but the patterns aren't. [UM-Dearborn](https://umdearborn.edu/sites/default/files/unmanaged/pdf/science-learning/chem-nom-2.pdf) teaches the same rules for the ions, and the trig pattern is [well known](https://www.johndcook.com/blog/?p=12856).
 
 - Polyatomic ions: [Chemistry 2e, section 2.6](https://openstax.org/books/chemistry-2e/pages/2-6-ionic-and-molecular-compounds), OpenStax
 - Trig derivatives: [Calculus Volume 1, section 3.5](https://openstax.org/books/calculus-volume-1/pages/3-5-derivatives-of-trigonometric-functions), OpenStax

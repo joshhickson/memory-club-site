@@ -25,7 +25,7 @@ Say you need to remember a bottle, then a toddler.
 
 In the second one, the bottle *does something* to the toddler. Think of the bottle, and the toddler comes with it. Then the toddler does something to item 3, and so on down the list.
 
-The action matters more than how strange the scene is. In a [study of word pairs](/evidence/#link-method), pictures of two things acting on each other helped people remember. Making the pictures bizarre added nothing. So aim for clear, not crazy.
+The action matters more than how strange the scene is. In a [study of word pairs](/evidence/#link-method), pictures of two things acting on each other helped people remember. Making the pictures bizarre added nothing. Many memory books tell you to be as silly as you can. But [Kenneth Higbee](https://www.hachettebookgroup.com/titles/kenneth-l-higbee-phd/your-memory/9780738212975/), a psychologist, counted at least 30 studies, and in most, silly pictures worked no better or worse than sensible ones. So aim for clear, and add silly if you enjoy it.
 
 ## Example 1: psychology
 
@@ -50,7 +50,7 @@ Books differ a little on the ages. Use the ones in your own textbook.
 
 ### The chain
 
-The first picture needs a cue too. Psychologist [Kenneth Higbee](https://www.hachettebookgroup.com/titles/kenneth-l-higbee-phd/your-memory/9780738212975/) suggests tying it to something that goes with the list. Here, use the name in the question. *Erikson* sounds like "Erik's son," so picture Erik's son as a baby.
+The first picture needs a cue too. Kenneth Higbee suggests tying it to something that goes with the list. Here, use the name in the question. *Erikson* sounds like "Erik's son," so picture Erik's son as a baby.
 
 Picture each link before you read the next.
 
@@ -81,16 +81,16 @@ Look away and run the chain from the bottle. At each picture, say the stage's na
 ## Steps
 
 1. **Understand the list first.** Say what each item means in your own words. A chain can't fix a list you don't understand.
-2. **Write the items in order,** and check the list against your textbook or notes, so nothing is missing. Start with 5 to 10. That's our suggestion; we found no tested limit.
+2. **Write the items in order,** and check the list against your textbook or notes, so nothing is missing. Start with 5 to 10, like [Dominic O'Brien](https://www.abebooks.com/9781907486975/Amazing-Memory-Learn-Life-Changing-Techniques-1907486976/plp)'s first lists. We found no tested limit.
 3. **Give each item a picture.** The best one shows what the item does or means. Next best is an example of it. If neither works, use something that [sounds like the word](/techniques/substitute-words/).
-4. **Put yourself in the first scene,** so you know where the chain starts.
+4. **Tie item 1 to the name of the topic,** because nothing else leads you to it. A test question often gives you that name.
 5. **Join item 1 to item 2 with one action.** One thing hits, opens, spills on, chases or turns into the other. Use the first link that comes to mind.
-6. **Join item 2 to item 3.** Leave item 1 behind. You only ever hold two items at a time.
+6. **Join item 2 to item 3.** Leave item 1 behind. You only ever hold two items at a time, as [Bob Kittell](https://www.youtube.com/watch?v=cPdqhDxuitM&t=141s) teaches.
 7. **Go on to the end. Then cover the list and run the chain.** At each picture, say the real name *and* what it means.
 8. **Fix only the links that broke.** Leave the rest alone.
 9. **Run it backward, then start from the middle.** If you can do both, one lost link won't cost you the whole list.
 
-Make your own pictures when you can, even if you start from ours. In [experiments with chemistry facts](/evidence/#link-method), people who made up their own memory aids remembered more than people who were given someone else's.
+Make your own pictures when you can, even if you start from ours. In [experiments with chemistry facts](/evidence/#link-method), people who made up their own memory aids remembered more than people who were given someone else's. With Latin words, though, high school students in one experiment did better with aids their classmates had made.
 
 ## Practice on your own notes
 
@@ -123,7 +123,7 @@ Build a chain of words. Write one short sentence per link, with a strong verb: "
 ## When not to use it
 
 - **You need to jump to item 6.** You have to run a chain to get there. Use the [peg system](/techniques/peg-system/), which gives each number its own object.
-- **The list is long.** One broken link can cost you everything after it. Use the [method of loci](/techniques/method-of-loci/), which puts each item in a place you know.
+- **The list is long.** One broken link can cost you everything after it. Use the [method of loci](/techniques/method-of-loci/), which puts each item in a place you know. Or make chains of ten or fewer, and hang the first item of each on a [peg](/techniques/peg-system/).
 - **The same item comes up again and again.** The chain can jump to the wrong place. Mark each one differently, as in the [heart example](#example-2-anatomy), or use the method of loci.
 - **There's no order to keep,** as with terms and their definitions, or a set of formulas. Make one picture for each pair, or test yourself with [retrieval practice](/techniques/retrieval-practice/).
 - **The order comes from a reason you can explain.** If each step causes the next, learn the reason first. You may not need a chain.
@@ -196,13 +196,12 @@ To see whether it helps you, learn two similar lists, one with a chain and one y
 - [How to Use the Mnemonic Link System](https://artofmemory.com/blog/mnemonic-links/), Art of Memory. A short first example, with tips for keeping the order straight.
 - [Memory Skills: Stories, Links, Journeys, and Rooms](https://academicsuccess.ucf.edu/sarconline/wp-content/uploads/sites/32/2017/07/links_and_stories1.pdf) (PDF), University of Central Florida. A handout for college students that covers four methods. Skip its last line about test scores, which we couldn't confirm.
 - [Memorization Strategies](https://learningcenter.unc.edu/tips-and-tools/enhancing-your-memory/), The Learning Center at UNC-Chapel Hill. How to fit memory techniques in with understanding, testing yourself and spacing.
-
-Some of these tell you to make pictures as strange as possible. You don't have to.
+- [Ultra Memory](https://www.youtube.com/watch?v=cPdqhDxuitM&t=94s), Bob Kittell, 1990. A free video. Linking starts at 1:34.
 
 ### Books to buy
 
 - [You Can Have an Amazing Memory](https://www.abebooks.com/9781907486975/Amazing-Memory-Learn-Life-Changing-Techniques-1907486976/plp), Dominic O'Brien. Chapters 4 to 7 build up to this method, with exercises. Chapter 8 tells how it let him down on a deck of cards, and what he used instead.
-- [Your Memory: How It Works and How to Improve It](https://www.hachettebookgroup.com/titles/kenneth-l-higbee-phd/your-memory/9780738212975/), Kenneth Higbee. By a psychology professor. The most careful of these books about what studies found. It covers linking in chapter 9 and pegs in chapter 11.
+- [Your Memory: How It Works and How to Improve It](https://www.hachettebookgroup.com/titles/kenneth-l-higbee-phd/your-memory/9780738212975/), Kenneth Higbee. By a [psychology professor](https://news.byu.edu/news/new-research-supports-unforgettable-education-week-course). The most careful of these books about what studies found. It covers linking in chapter 9 and pegs in chapter 11.
 - [The Memory Book](https://www.penguinrandomhouse.com/books/103600/the-memory-book-by-harry-lorayne-and-jerry-lucas/), Harry Lorayne and Jerry Lucas. A classic on linking, with chapters on speeches and errands. It insists on ridiculous pictures. You don't need them.
 
 ### Learn more about the examples

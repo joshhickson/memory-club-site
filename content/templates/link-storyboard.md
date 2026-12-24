@@ -17,7 +17,7 @@ description: Turn a list of up to ten items into one chain of small scenes.
 
 **My list:** ______________________________
 
-**I start the chain by:** ______________________________
+**I tie item 1 to the topic's name by:** ______________________________
 
 | Number | Item | Stand-in, if it needs one | What it does to the next item |
 |---|---|---|---|
