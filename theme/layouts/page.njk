@@ -6,6 +6,15 @@ layout: base.njk
 {% include "source-switch.njk" %}
 {% include "notice.njk" %}
 <div class="prose">{{ content | safe }}</div>
+{% if show == "requests" %}
+<div class="prose">
+<h2 id="ask-for-a-course">Ask for a course</h2>
+{% if club.course_request_link %}<p>Tell us your college, your course and what would help. The form doesn’t ask for your name or email, so we can’t write back. You can also use it to report a mistake.</p>
+<p class="actions"><a class="button" href="{{ club.course_request_link }}">Open the request form</a></p>
+<p>The form opens on Google’s website.</p>
+{% else %}<p>The request form isn’t open yet. Its link will be posted here.</p>{% endif %}
+</div>
+{% endif %}
 {% if show == "contact" %}
 <div class="prose">
 <h2 id="contact">How to reach the club</h2>

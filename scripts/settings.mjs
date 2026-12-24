@@ -4,7 +4,7 @@ import path from "node:path";
 import * as yaml from "js-yaml";
 
 export const TBA = "To be announced";
-const TEXT = ["name", "status_label", "tagline", "description", "intro", "intro_short", "disclaimer", "contact_email", "join_link", "address"];
+const TEXT = ["name", "status_label", "tagline", "description", "intro", "intro_short", "disclaimer", "contact_email", "join_link", "course_request_link", "address"];
 const MEETING = ["date", "time", "room", "topic", "technique", "slides"];
 
 export function markdownFiles(dir = "content") {
@@ -41,6 +41,7 @@ export function parseSettings(source, env = {}) {
   if (!s.name) problems.push(`"name" is empty. The site needs a name.`);
   if (typeof s.launched !== "boolean") problems.push(`"launched" must be true or false, without quotation marks.`);
   if (s.join_link && !/^https:\/\/\S+$/.test(s.join_link)) problems.push(`"join_link" must start with https:// and have no spaces.`);
+  if (s.course_request_link && !/^https:\/\/\S+$/.test(s.course_request_link)) problems.push(`"course_request_link" must start with https:// and have no spaces.`);
   if (s.contact_email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s.contact_email)) problems.push(`"contact_email" doesn't look like an email address.`);
 
   if (!s.address && env.SITE_ADDRESS) s.address = env.SITE_ADDRESS;

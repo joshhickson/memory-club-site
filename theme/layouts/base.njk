@@ -30,18 +30,19 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
-{% macro navLinks(current) -%}
+{# The top line has no room for Accessibility. The phone menu and the footer have it. #}
+{% macro navLinks(current, short) -%}
 {% for item in [
   ["/start-here/", "Start Here"], ["/techniques/", "Techniques"], ["/meetings/", "Meetings"],
-  ["/templates/", "Templates"], ["/evidence/", "Evidence"], ["/about/", "About"],
+  ["/templates/", "Templates"], ["/student-resources/", "Student Resources"], ["/evidence/", "Evidence"], ["/about/", "About"],
   ["/accessibility/", "Accessibility"], ["/join/", "Join"]] %}
-<li><a href="{{ item[0] }}"{% if current == item[0] %} aria-current="page"{% elif item[0] in current %} class="within"{% endif %}>{{ item[1] }}</a></li>
+{% if not (short and item[0] == "/accessibility/") %}<li><a href="{{ item[0] }}"{% if current == item[0] %} aria-current="page"{% elif item[0] in current %} class="within"{% endif %}>{{ item[1] }}</a></li>{% endif %}
 {%- endfor %}
 {%- endmacro %}
 <header class="top">
 <div class="wrap">
 <a class="brand" href="/"{% if home %} aria-current="page"{% endif %}>{% include "mark-small.njk" %}<span><span class="name">{{ club.name }}</span>{% if club.status_label %} <span class="status">{{ club.status_label }}</span>{% endif %}</span></a>
-<nav class="nav" aria-label="Main"><ul>{{ navLinks(plainUrl) }}</ul></nav>
+<nav class="nav" aria-label="Main"><ul>{{ navLinks(plainUrl, true) }}</ul></nav>
 <button class="theme" type="button" aria-label="Dark colors" title="Light or dark colors" aria-pressed="false" hidden><svg class="moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z" fill="currentColor"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
 <details class="menu"><summary>Menu</summary><nav aria-label="Menu"><ul>{{ navLinks(plainUrl) }}</ul></nav></details>
 </div>

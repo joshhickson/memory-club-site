@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import { EleventyHtmlBasePlugin, IdAttributePlugin } from "@11ty/eleventy";
+import temml from "temml";
 import { loadSettings, unfinishedFiles, TBA } from "./scripts/settings.mjs";
 import { sourceMode } from "./scripts/source-mode.mjs";
 import { explain } from "./scripts/compare-lines.mjs";
@@ -69,18 +70,44 @@ export default function (config) {
     return this.url?.endsWith("/sources/") ? sources.withSources(url) : url;
   });
 
-  config.addPassthroughCopy({ "theme/assets": "assets", "content/slides": "slides" });
+  config.addPassthroughCopy({ "theme/assets": "assets", "content/slides": "slides", "content/student-resources/files": "student-resources/files" });
 
   config.addPreprocessor("page-text", "md", (data, content) => prepare(content, data));
   config.amendLibrary("md", (md) => {
     // Wide tables scroll inside their own box on small screens, and can be scrolled with the keyboard.
-    md.renderer.rules.table_open = (tokens, i) => {
+    md.renderer.rules.table_open = (tokens, i, options, env) => {
+      // On phones, each row of a course page's fact table becomes a block, with its column names inside.
+      if (env?.page?.inputPath.includes("/student-resources/")) {
+        const names = [];
+        let column = 0;
+        for (let n = i; tokens[n].type !== "table_close"; n++) {
+          if (tokens[n].type === "th_open") names.push(tokens[n + 1].content);
+          if (tokens[n].type === "tr_open") column = 0;
+          if (tokens[n].type === "td_open") tokens[n].attrSet("data-name", names[column++]);
+        }
+        return `<div class="table-scroll">\n<table class="${names[0] === "Study day" ? "plan" : "fact-table"}">\n`;
+      }
       let columns = 0;
       for (let n = i; tokens[n].type !== "thead_close"; n++) if (tokens[n].type === "th_open") columns++;
       return `<div class="table-scroll"${columns > 2 ? ' tabindex="0" role="group" aria-label="Table, scrolls sideways"' : ""}>\n<table class="columns-${columns}">\n`;
     };
     md.renderer.rules.table_close = () => "</table>\n</div>\n";
     md.renderer.rules.th_open = () => '<th scope="col">';
+    // On the course pages, $x^2$ becomes MathML, which browsers and screen readers can read without a script.
+    md.inline.ruler.before("escape", "math", (state, silent) => {
+      if (state.src[state.pos] !== "$" || !state.env?.page?.inputPath.includes("/student-resources/")) return false;
+      const end = state.src.indexOf("$", state.pos + 1);
+      if (end < 0) throw new Error(`A formula in ${state.env.page.inputPath} has no closing $: ${state.src.slice(state.pos, state.pos + 60)}`);
+      // A full stop or comma stays on the same line as the formula before it. A prime mark is already raised, so it isn't a power.
+      const after = /^[.,;:?!)”"]*/.exec(state.src.slice(end + 1))[0];
+      if (!silent) {
+        const math = temml.renderToString(state.src.slice(state.pos + 1, end), { throwOnError: true })
+          .replace(/<msup>(<m[in][^>]*>[^<]*<\/m[in]>)<mo[^>]*>′<\/mo><\/msup>/g, '<mrow>$1<mo lspace="0" rspace="0.05em">′</mo></mrow>');
+        state.push("html_inline", "", 0).content = after ? `<span class="keep">${math}${after}</span>` : math;
+      }
+      state.pos = end + 1 + after.length;
+      return true;
+    });
     md.use(sources.plugin);
   });
 

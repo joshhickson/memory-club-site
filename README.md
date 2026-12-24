@@ -60,6 +60,16 @@ To keep the new words, you need a computer with the club's private `memory-club-
 3. Commit `sources.json` here, together with the page.
 4. [Publish the change](#publish-a-change).
 
+## Student Resources
+
+`content/student-resources` has a page for each campus, and a folder of course pages beside it.
+
+- **To add a campus or course,** copy how Sierra College and Calculus 1 are done, and add a link on the page above it. Say that the college didn't make or approve the pages.
+- **The two Calculus 1 pages, the PDF and the picture are made by a script** in the private `memory-club-hq` repository, in `courses/MATH-0030/public`. Don't edit them by hand.
+- **Formulas** go between dollar signs, such as `$x^2$`. This works only in this folder.
+- **The request form's link** is `course_request_link` in `settings.yml`. While it's empty, the page says the form isn't open yet.
+- Source Mode doesn't cover these pages.
+
 ## Launch the site for the first time
 
 **Don't start until the club has decided to go public.** Get the club's OK for step 4 in particular: it makes everything in this repository public, including its history and the names on past commits.

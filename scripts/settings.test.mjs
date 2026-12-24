@@ -26,6 +26,7 @@ for (const [what, extra, message] of [
   ["a missing slide file", 'meetings:\n  - date: "2027-02-09"\n    slides: "nope.pdf"', /aren't in content\/slides/],
   ["an unknown technique", 'meetings:\n  - date: "2027-02-09"\n    technique: "nope"', /no technique page/],
   ["an unsafe join link", 'join_link: "http://example.org"', /must start with https/],
+  ["an unsafe request form link", 'course_request_link: "http://example.org"', /"course_request_link" must start with https/],
   ["a bad email", 'contact_email: "nope"', /doesn't look like an email/],
   ["a missing quotation mark", 'tagline: "oops', /can't be read near line/],
 ]) test(`${what} is explained`, () => assert.throws(() => parseSettings(minimal(extra)), message));

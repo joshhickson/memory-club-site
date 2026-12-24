@@ -34,6 +34,10 @@ contact_email: ""
 # The full link to the sign-up form. It must start with https://
 join_link: ""
 
+# The full link to the form where students ask for study material for a course.
+# It shows on the Student Resources page. It must start with https://
+course_request_link: ""
+
 # The site's full web address, for example
 # "https://example.github.io/memory-club-site/" or "https://example.org/".
 # If this is empty, publishing uses the address GitHub gives the site.

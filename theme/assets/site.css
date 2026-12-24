@@ -123,7 +123,7 @@ svg { display: block; }
 }
 @media (max-width: 22rem) { .brand { flex-basis: 100%; } }
 /* The full menu needs this much room to share a line with the logo and the light/dark button. */
-@media (min-width: 74rem) {
+@media (min-width: 78rem) {
   .nav { display: block; }
   .nav ul { gap: 0 1.1rem; }
   .menu { display: none; }
@@ -302,6 +302,22 @@ blockquote > :last-child { margin-bottom: 0; }
 .empty svg { width: 11rem; flex: none; padding-top: .6rem; background: #fcdb9f; border: 3px solid var(--ink); }
 .empty div { flex: 1 1 16rem; }
 .empty p { margin-bottom: .4em; }
+
+/* Course pages: formulas, answers that open, and a drawing that stays on white in dark mode */
+math { font-family: "Cambria Math", "STIX Two Math", "Latin Modern Math", "Noto Sans Math", math; font-size: 1.08em; }
+.keep { white-space: nowrap; }
+.plan :is(th, td) { padding-right: .8rem; }
+@media screen and (max-width: 40rem) {
+  .fact-table, .fact-table :is(tbody, tr, td) { display: block; }
+  .fact-table thead { display: none; }
+  .fact-table tr { padding-block: .7rem; border-bottom: 1px solid var(--rule); }
+  .fact-table td { padding: .15rem 0; border: 0; }
+  .fact-table td:first-child { font-weight: 650; }
+  .fact-table td:not(:first-child)::before { content: attr(data-name) ": "; font-size: .9em; opacity: .85; }
+}
+.prose details { margin: 0 0 1.5rem; }
+.prose details summary { width: fit-content; padding-block: .3rem; color: var(--link); cursor: pointer; }
+.prose img[src$=".svg"] { display: block; width: 100%; height: auto; padding: .5rem; background: #fff; border-radius: .4rem; }
 
 /* Printable sheets: always black on white, on screen and on paper */
 .sheet-tools { max-width: 46rem; }
