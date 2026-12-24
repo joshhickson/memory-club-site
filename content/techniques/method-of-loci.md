@@ -1,6 +1,6 @@
 ---
 title: Method of Loci
-order: 5
+order: 3
 description: Put what you want to remember in spots along a route you know well, then walk the route in your mind to collect it. With full examples from health science and an American history essay.
 ---
 

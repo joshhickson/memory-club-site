@@ -1,6 +1,6 @@
 ---
 title: Peg System
-order: 4
+order: 5
 description: Give each number a fixed object, then hang a numbered list on those objects so you can go straight to any item. With all ten amendments in the Bill of Rights and the twelve cranial nerves.
 ---
 

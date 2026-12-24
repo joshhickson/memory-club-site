@@ -1,6 +1,6 @@
 ---
 title: Link Method
-order: 3
+order: 4
 description: Turn a list you must know in order into a chain of small scenes, where each picture leads to the next. With full examples from psychology and anatomy.
 ---
 
