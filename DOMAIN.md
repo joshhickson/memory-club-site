@@ -1,12 +1,12 @@
 # The club's domain: memoryclub.org
 
-**Created:** 2026-12-22 · **Updated:** 2026-12-22
+**Created:** 2026-12-22 · **Updated:** 2026-12-23
 
 The site's address is `https://memoryclub.org/`. `www.memoryclub.org` sends people there. The domain is registered at GoDaddy until 2027-12-22.
 
-**Where it stands (2026-12-22):** the site is live, and all the DNS records below are in place. Two-step sign-in, auto-renew, domain privacy and the domain lock are on. GitHub has verified the domain for the `joshhickson` account.
+**Where it stands (2026-12-23):** the site is live, and all the DNS records below are in place. Two-step sign-in, auto-renew, domain privacy and the domain lock are on. GitHub has verified the domain for the `joshhickson` account.
 
-**Still pending when this was written:** the security certificate. GitHub issues it by itself, which can take up to 24 hours. Then turn on **Enforce HTTPS** in the repository's **Settings → Pages**. If there's no certificate after a day, remove the custom domain there and enter it again.
+**Security certificate:** issued on 2026-12-23, and **Enforce HTTPS** is on. GitHub had never started the request, although every DNS record was right. Removing the custom domain and entering it again started it, and the certificate was approved within a minute. GitHub renews it by itself. If it ever goes missing for a day, do the same again.
 
 The steps stay here for whoever sets this up again, for example after a move to a club account.
 

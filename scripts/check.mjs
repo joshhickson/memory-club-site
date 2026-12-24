@@ -79,6 +79,26 @@ await pool(views.flatMap(({ name, width, height, colorScheme }) => pages.map((p)
   await ctx.close();
 })));
 
+// The header: the light and dark button is never alone on a line, and above 352 pixels everything is on one line.
+await pool(pages.filter((p) => /^\/([\w-]+\/)?$/.test(p)).map((p) => async () => {
+  const page = await browser.newPage();
+  await page.goto(server.at(p));
+  await page.evaluate(() => document.fonts.ready);
+  const bad = [];
+  for (let width = 320; width <= 1440; width += 10) {
+    await page.setViewportSize({ width, height: 700 });
+    const ok = await page.evaluate(() => {
+      const line = (css) => { const r = document.querySelector(css).getBoundingClientRect(); return r.height ? r : null; };
+      const share = (a, b) => a && b && a.top < b.bottom && b.top < a.bottom;
+      const button = line(".theme"), menu = line(".menu summary") ?? line(".nav");
+      return share(button, menu) && (innerWidth <= 352 || share(button, line(".brand")));
+    });
+    if (!ok) bad.push(width);
+  }
+  if (bad.length) fail(p, `the header wraps badly between ${bad[0]} and ${bad.at(-1)} pixels wide`);
+  await page.close();
+}));
+
 // The switch: light at first even on a dark device, then dark, remembered on the next page.
 {
   const ctx = await browser.newContext({ colorScheme: "dark" });
