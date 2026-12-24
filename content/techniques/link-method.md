@@ -38,7 +38,7 @@ Read the meanings first. Each picture shows what its stage is about, so the pict
 | Stage | Age&nbsp;range | The question at this stage | Picture |
 |---|---|---|---|
 | 1. Trust vs. mistrust | 0–1 | Will someone take care of me? | A baby's **bottle** |
-| 2. Autonomy vs. shame and doubt | 1–3 | Can I do things myself? *Autonomy* means independence. | A toddler who got dressed alone, in **mismatched clothes** |
+| 2. Autonomy vs. shame and doubt | 1–3 | Can I do things myself? *Autonomy* means independence. | A toddler who got dressed alone, in **mismatched clothes** and huge boots |
 | 3. Initiative vs. guilt | 3–6 | Is it okay to start things and lead? | A small captain on a **cardboard ship** |
 | 4. Industry vs. inferiority | 7–11 | Am I good at things, compared with other kids? *Industry* here means working hard, not factories. | A **ribbon** on a school project |
 | 5. Identity vs. role confusion | 12–18 | Who am I? | A teenager trying on **masks** |
@@ -50,17 +50,23 @@ Books differ a little on the ages. Use the ones in your own textbook.
 
 ### The chain
 
-You're in the first scene, so you know where to start. Picture each link before you read the next.
+The first picture needs a cue too. Psychologist [Kenneth Higbee](https://www.hachettebookgroup.com/titles/kenneth-l-higbee-phd/your-memory/9780738212975/) suggests tying it to something that goes with the list. Here, use the name in the question. *Erikson* sounds like "Erik's son," so picture Erik's son as a baby.
 
-1. **Trust to autonomy.** You hold out a **bottle** for a baby. It squirts milk all over a toddler, who won't let you help and changes alone, into **mismatched clothes** and huge boots.
+Picture each link before you read the next.
+
+1. **Trust to autonomy.** You hold out a **bottle** for Erik's baby son. It squirts milk all over a toddler, who won't let you help and changes alone, into **mismatched clothes** and huge boots.
 2. **Autonomy to initiative.** The boots stomp onto a **cardboard ship**. Its small captain shouts, "Follow my plan!"
 3. **Initiative to industry.** The captain steers the ship into a classroom table and knocks the **ribbon** off a school project.
-4. **Industry to identity.** The ribbon flies up and sticks to a mirror, where a teenager is trying on **masks**.
+4. **Industry to identity.** A teenager grabs the ribbon and uses it to tie on **masks**, one after another, in front of a mirror.
 5. **Identity to intimacy.** The teenager takes off the last mask and sits down, as themselves, at a **small table** with someone they love.
 6. **Intimacy to generativity.** The table grows roots and becomes a **tree**. The couple show some children how to plant another.
 7. **Generativity to integrity.** A leaf falls from the tree into a **photo album**. Its owner looks over the pages and smiles.
 
 Link 5 carries part of the theory. Erikson said you need a sense of who you are before you can be close to someone else. In the chain, the mask comes off *before* the teenager sits down.
+
+**If a link breaks, think of the people.** They get older as you go: baby, toddler, small child, schoolchild, teenager, couple, adults with children, older person. Ask who comes next.
+
+**The pictures show only the healthy side.** Once you know the chain, let each scene go wrong to get the other half. No bottle comes (*mistrust*). People laugh at the clothes (*shame and doubt*). The captain is scolded for leading (*guilt*). Everyone else gets a ribbon (*inferiority*). No mask feels right (*role confusion*). The second chair stays empty (*isolation*). Nothing gets planted (*stagnation*). The album is full of regrets (*despair*).
 
 ### Check yourself
 
@@ -154,8 +160,10 @@ The heart is two pumps side by side. The right side sends blood that is low in o
 3. The pump squirts the water up an elephant's **trunk**.
 4. The trunk blows up two **balloons**. Inside them, the water turns from blue to red.
 5. **Red vines** grow out of the balloons and carry the water down into a **red lobby**.
-6. A bishop in the lobby tips his **mitre**, and the water runs through it into a **thick-walled red pump**.
+6. The red lobby floods. A bishop's **mitre** opens at its two points, lets the water through one way and snaps shut behind it. The water lands in a **thick-walled red pump**.
 7. The pump kicks so hard that the water bursts out of a **fire hose** and sprays the whole city.
+
+**If you lose a stop, use the pattern.** In this chain, each side goes through the same five kinds of stop: vein, atrium, valve, ventricle, artery. The lungs come in the middle. 5 + 1 + 5 makes 11, so you can work out which one is missing.
 
 The colors are part of the lesson: blue for low oxygen, red for high. That's how diagrams show it. Real low-oxygen blood is dark red.
 
@@ -172,9 +180,11 @@ We left out the two valves at the exits, to keep the chain short. The *pulmonary
 
 ## How good is the evidence?
 
-It's promising, but thin. The best result comes from one small study from 1969. Students learned 12 lists of ten words. Those who turned each list into a story later recalled about 93% of the words. Those who had the same time but no story recalled about 13%.
+It's promising, but thin. In [two experiments with everyday errands](https://doi.org/10.1007/BF03399551), college students who linked a list of 15 or 22 errands recalled more than students who weren't told how. The link still helped two days later. In [another study](https://doi.org/10.1037/0022-0663.75.6.830), linking helped college students learn lists of 12 words, but it made no clear difference on a later test. Higbee's book says that test came a week later. So don't skip the review.
 
-That study had only 24 students, and it used plain word lists. When each list was tested right away, both groups did almost perfectly, so the difference showed up only later. We found no study of the link method with real course material, and nothing that shows better grades. The [Evidence page](/evidence/#link-method) has the sources.
+The most striking result is for a close relative: one story made from the whole list. In a [small study from 1969](https://doi.org/10.3758/BF03332778), students learned 12 lists of ten words. Those who turned each list into a story later recalled about 93% of the words. Those who had the same time but no story recalled about 13%.
+
+The 1969 study had only 24 students, and it used plain word lists. When each list was tested right away, both groups did almost perfectly, so the difference showed up only later. We found no study of the link method with real course material, and nothing that shows better grades. The [Evidence page](/evidence/#link-method) has the sources.
 
 To see whether it helps you, learn two similar lists, one with a chain and one your usual way. Spend the same time on each, then test both two days later.
 
@@ -192,8 +202,8 @@ Some of these tell you to make pictures as strange as possible. You don't have t
 ### Books to buy
 
 - [You Can Have an Amazing Memory](https://www.abebooks.com/9781907486975/Amazing-Memory-Learn-Life-Changing-Techniques-1907486976/plp), Dominic O'Brien. Chapters 4 to 7 build up to this method, with exercises. Chapter 8 tells how it let him down on a deck of cards, and what he used instead.
-- [Your Memory: How It Works and How to Improve It](https://www.hachettebookgroup.com/titles/kenneth-l-higbee-phd/your-memory/9780738212975/), Kenneth Higbee. By a psychology professor. The publisher says it covers the link, loci and peg systems. We haven't read it yet.
-- [The Memory Book](https://www.penguinrandomhouse.com/books/103600/the-memory-book-by-harry-lorayne-and-jerry-lucas/), Harry Lorayne and Jerry Lucas. A well-known popular book on memory techniques, including linking. We haven't read it yet.
+- [Your Memory: How It Works and How to Improve It](https://www.hachettebookgroup.com/titles/kenneth-l-higbee-phd/your-memory/9780738212975/), Kenneth Higbee. By a psychology professor. The most careful of these books about what studies found. It covers linking in chapter 9 and pegs in chapter 11.
+- [The Memory Book](https://www.penguinrandomhouse.com/books/103600/the-memory-book-by-harry-lorayne-and-jerry-lucas/), Harry Lorayne and Jerry Lucas. A classic on linking, with chapters on speeches and errands. It insists on ridiculous pictures. You don't need them.
 
 ### Learn more about the examples
 

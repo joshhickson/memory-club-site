@@ -33,7 +33,7 @@ They're the same ten letters. The second list is easier because you already know
 
 A chunk with a **rule** is better still. If you know one item, the rule gives you another.
 
-"Chunking" has other meanings, so don't be surprised when you look it up. Some people use it for splitting a big job into small tasks. Others use it for practicing a skill until its steps feel like one step. This page is about grouping facts.
+"Chunking" has other meanings, so don't be surprised when you look it up. Some people use it for splitting a big job into small tasks. Others use it for practicing a method until it feels like one step. This page is mostly about grouping facts, with [a short part on methods](#the-other-chunking-a-method).
 
 ## Example 1: chemistry
 
@@ -200,6 +200,18 @@ That's a way to check yourself. It isn't a proof. Your textbook shows where the 
 
 If you know the pattern and still drop one sign, a [formula image](/techniques/formula-images/) can protect that one spot.
 
+## The other chunking: a method
+
+Use this for a kind of problem, not for a list of facts. The chunk is the whole method, such as the product rule in calculus.
+
+1. **Solve one problem in full, on paper.** Keep a worked solution nearby, but look only if you're stuck.
+2. **Name the parts.** Put the steps in a few groups, and label each group with what it's for, such as "find the two derivatives."
+3. **Solve it again tomorrow,** with everything closed. Then try a new problem of the same kind, and later [mix in other kinds](/techniques/interleaving/).
+
+Solving it again is advice from Barbara Oakley's [A Mind for Numbers](https://www.penguinrandomhouse.com/books/314056/a-mind-for-numbers-by-barbara-oakley-phd/). Naming the parts comes from Daniel Willingham's [Outsmart Your Brain](https://www.simonandschuster.com/books/Outsmart-Your-Brain/Daniel-T-Willingham/9781982167172).
+
+In [four experiments](https://doi.org/10.1037/0096-3445.127.4.355), labels on groups of steps helped people solve new problems. But those labels were already in the examples people studied. We found no test of the whole routine.
+
 ## How good is the evidence?
 
 The idea has good support in the lab. In a well-known set of experiments from 1969, people remembered word lists much better when the words were arranged in meaningful categories.
@@ -219,8 +231,8 @@ To see whether it helps you, take two lists of the same length. Sort one into gr
 
 ### Books to buy
 
-- [A Mind for Numbers](https://www.penguinrandomhouse.com/books/314056/a-mind-for-numbers-by-barbara-oakley-phd/), Barbara Oakley. For math and science students. It uses "chunking" in the other sense, practicing until the steps feel like one. We haven't read it yet.
-- [Outsmart Your Brain](https://www.simonandschuster.com/books/Outsmart-Your-Brain/Daniel-T-Willingham/9781982167172), Daniel Willingham. By a psychologist, with advice on finding the structure in a lecture and organizing your notes. We've read only part of it.
+- [A Mind for Numbers](https://www.penguinrandomhouse.com/books/314056/a-mind-for-numbers-by-barbara-oakley-phd/), Barbara Oakley. For math and science students. It uses "chunking" in the other sense, practicing a method until it feels like one step. Chapters 4 and 7 have the steps.
+- [Outsmart Your Brain](https://www.simonandschuster.com/books/Outsmart-Your-Brain/Daniel-T-Willingham/9781982167172), Daniel Willingham. By a psychologist. Chapter 4 is about organizing your notes, and chapter 6 shows how to label the parts of a solved problem.
 
 ### Learn more about the examples
 

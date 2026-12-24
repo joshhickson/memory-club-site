@@ -53,10 +53,10 @@ In an introductory biology course, your group splits up the parts of a cell. Eac
 |---|---|---|---|
 | **Dana** | Nucleus | Holds most of the cell's DNA | The letters D, N, A are in **Dana**, in order. She keeps the instructions. |
 | **Rosa** | Ribosomes | Build proteins | **R**osa, **r**ibosomes. She told you she builds furniture. |
-| **Priya** | Golgi apparatus | Sorts, tags and packages proteins and fats, then sends them where they're needed | Nothing in her name matches, and that's fine. Picture her behind a shipping counter, putting labels on boxes. |
+| **Priya** | Golgi apparatus | Sorts, tags and packages proteins and fats, then sends them where they're needed | No letters match. She told you her name means "beloved" or "dear". Picture her behind a shipping counter, writing "Dear..." on every box before she sends it. |
 | **Mateo** | Mitochondria | Release energy from food molecules and store it in ATP, which the cell uses as fuel | **M**ateo, **m**itochondria. He told you he bikes to campus, and that takes energy. |
 
-Letters won't usually match this neatly. Priya's row shows what to do when they don't: picture the person doing the job.
+Letters won't usually match this neatly. Priya's row shows what to do when they don't: use something the person told you, and picture them doing the job.
 
 ### The recalls
 
@@ -123,8 +123,8 @@ Look at each painting before you read about it.
 </figure>
 
 - **What gives it away:** it feels like a moment of real life. She turns from her easel with her lips parted, as if you just walked in. You can see the brush strokes, above all in the clothes. (*Brushwork* is the word for how the strokes look.)
-- **Name picture:** a **star**. Her last name means "leading star", and she often signed with her initials and a star.
-- **Scene:** a star swings around in its chair to chat with you, paintbrush in hand.
+- **Name picture:** a **star** that **lies** back. Say *Leyster* as LIE-ster. Her last name means "leading star", and she often signed with her initials and a star.
+- **Scene:** a star lies back in its chair, laughing, then swings around to chat with you, paintbrush in hand.
 
 ### Rembrandt
 
@@ -134,7 +134,7 @@ Look at each painting before you read about it.
 </figure>
 
 - **What gives it away:** warm brown darkness, with most of the light on his face. You can see every crease. The coat and hands are loose and blurry next to it. He was in his fifties and had lost most of his money.
-- **Name picture:** "**remember**".
+- **Name picture:** "**remember**". Art teacher Ian Sands [uses this one in class](https://theartofeducation.edu/2013/10/make-art-history-sticky-using-hooks-to-help-students-learn/), as "rememberandt".
 - **Scene:** the room fades to brown until only his lined face is left. "*Remember* this face," he says, "and forget the coat."
 
 ### Artemisia Gentileschi
@@ -146,8 +146,8 @@ Look at each painting before you read about it.
 
 - **What gives it away:** hard, bright light against near-black shadow. One figure fills the whole picture, with her head thrown back. Gentileschi learned from the work of Caravaggio, an Italian painter known for this kind of light.
 - **The subject:** Mary Magdalene is a follower of Jesus in the Bible. *Ecstasy* here means being swept up in religious feeling.
-- **Name picture:** "**art mystery**", for *Artemisia* (in Italian, ar-teh-MEE-zyah).
-- **Scene:** a spotlight snaps on in a pitch-dark room and catches a woman with her head thrown back. Who is holding the light? It's an art mystery.
+- **Name picture:** "**art mystery**" for *Artemisia* (in Italian, ar-teh-MEE-zyah), and "**gent, less key**" for *Gentileschi* (jen-tee-LESS-kee).
+- **Scene:** a spotlight snaps on in a pitch-dark room and catches a woman with her head thrown back. Who is holding the light? It's an art mystery, until you see him: a gent, less his key, using the light to hunt for it.
 
 ### Tell the two dark ones apart
 
@@ -229,7 +229,7 @@ You'll know it's working when you can say the name before you look, on a differe
 - **You always read the name tag.** That's practice at reading. Recall first, then look.
 - **You're too shy to ask again.** It's much easier on the first day than in week eight.
 - **You build a picture in the middle of a conversation.** You can lose the conversation *and* the name. Use a fact they told you.
-- **You choose a detail that could hurt.** Don't use weight, skin, scars, disability or anything else you wouldn't want used about you. Some memory books suggest these. A voice, an interest or a place works well, and clothes and hair can change by next week anyway.
+- **You choose a detail that could hurt.** Don't use weight, skin, race, an accent, scars, disability or anything else you wouldn't want used about you. Some memory books suggest a few of these. An interest, a place or something they told you works well, and clothes and hair can change by next week anyway.
 - **You tell people your link.** Keep it to yourself. Jokes about names get old, even kind ones.
 - **The hook changes the name.** If it makes you say the name wrong, throw it out.
 - **You learn a textbook name with no idea attached.** Then you can name the photo and still miss the question.
@@ -239,7 +239,7 @@ You'll know it's working when you can say the name before you look, on a differe
 For people you meet, you don't need pictures at all. The steps above work without them. These can help too:
 
 - **Use a fact.** "Rosa, who builds furniture." Say it as one phrase.
-- **Use the voice.** Notice its speed, pitch or rhythm, and say the name to yourself that way.
+- **Use the voice.** Notice its speed or pitch.
 - **Use the place.** "Priya sits by the window." Remember that people move.
 - **Ask for name cards or a round of names** at the start of a meeting. It helps everyone.
 
@@ -283,11 +283,11 @@ To see whether it helps you, use the steps with half of a new group and your usu
 
 - [You Can Have an Amazing Memory](https://www.abebooks.com/9781907486975/Amazing-Memory-Learn-Life-Changing-Techniques-1907486976/plp), Dominic O'Brien. Chapter 22 teaches the picture method, with ten faces to practice on. Skip its advice to notice scars and skin color.
 - [A Teacher's Guide to Learning Student Names](https://www.oupress.com/9780806194660/a-teachers-guide-to-learning-student-names/), Michelle D. Miller. A short book by a psychologist. We haven't read it yet.
-- [Remember It!](https://www.abramsbooks.com/product/remember-it_9781419732560/), Nelson Dellis. A beginner's book by a memory champion. We haven't read it yet.
+- [Remember It!](https://www.abramsbooks.com/product/remember-it_9781419732560/), Nelson Dellis. Chapter 3 teaches the picture method, with worked examples. Skip its pictures about people's looks. Some of the pictures in its appendix are crude too.
 
 ### Learn more about the examples
 
-We checked the course facts in these free sources. The links and scenes are our own.
+We checked the course facts in these free sources. The links and scenes are our own, except "remember" for Rembrandt.
 
 - Parts of a cell: [Concepts of Biology, section 3.3](https://openstax.org/books/concepts-biology/pages/3-3-eukaryotic-cells), OpenStax
 - Leyster: [Judith Leyster, the Leading Star of Her Time](https://www.nga.gov/stories/articles/art-close-judith-leyster-leading-star-her-time), National Gallery of Art

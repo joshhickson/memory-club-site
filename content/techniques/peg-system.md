@@ -33,9 +33,9 @@ A quick test: would anyone ever ask you for this item by its number? A calculus 
 
 ## The pegs
 
-Here are two sets. Shape pegs look like the number. Sound pegs rhyme with it, or nearly do. Pick the set that comes to mind faster.
+Here are two sets. *Shape pegs* look like the number. *Rhyme pegs* rhyme with it, or nearly do. Pick the set that comes to mind faster.
 
-| Number | Shape peg | Sound peg | Why the shape fits |
+| Number | Shape peg | Rhyme peg | Why the shape fits |
 |---|---|---|---|
 | 1 | Pencil | Sun | One straight line |
 | 2 | Swan | Glue | A curved neck |
@@ -69,14 +69,14 @@ This example uses the shape pegs. Read what each amendment protects before you p
 
 | Number | What it protects | The scene |
 |---|---|---|
-| 1 | Freedom of religion, speech and the press. The right to gather peacefully and to *petition*, which means asking the government to fix a problem | **Pencil.** A crowd carries one giant pencil. It writes a protest sign, then a newspaper headline, then names on a petition. Beside it, people of different religions pray in peace |
+| 1 | Freedom of religion, speech and the press. The right to gather peacefully and to *petition*, which means asking the government to fix a problem | **Pencil.** A crowd carries one giant pencil. It writes a protest sign, then a newspaper headline, then names on a petition. Last, it draws a church, a mosque and a temple, and people walk into whichever they like |
 | 2 | The right to keep and bear arms | **Swan.** A swan stands guard with an old musket under its wing |
 | 3 | In peacetime, the government can't put soldiers in your home without your consent | **Camel.** A camel with six soldiers on its back tries to squeeze through your front door. You point back at the street |
-| 4 | No unreasonable *searches* (looking through your things) or *seizures* (taking them, or you). A *warrant* is a judge's written permission. It needs *probable cause*, a good reason to suspect a crime | **Sailboat.** An officer climbs onto your sailboat and starts emptying the drawers. You ask, "Where's your warrant?" |
+| 4 | No unreasonable *searches* (looking through your things) or *seizures* (taking them, or you). A *warrant* is a judge's written permission. It needs *probable cause*, a good reason to suspect a crime | **Sailboat.** An officer pulls down your boat's sail and shakes it to see what falls out. Then he tows the boat away. You shout, "Where's your warrant?" |
 | 5 | You can't be made to testify against yourself, or be tried twice for the same crime (*double jeopardy*). The government must follow fair procedures (*due process*), use a *grand jury* to bring serious charges, and pay you fairly if it takes your property | **Hook.** A fishing hook holds your lips shut, so you say nothing. The court casts the hook at you a second time, and a sign pops up: "One try only" |
-| 6 | In a *criminal* case: a speedy and public trial, a fair jury, a lawyer, and the right to face the witnesses against you | **Cherry.** Twelve cherries sit in a jury box, tapping their watches. One more cherry, in a suit, stands up as your lawyer |
+| 6 | In a *criminal* case: a speedy and public trial, a fair jury, a lawyer, and the right to face the witnesses against you | **Cherry.** A cherry in handcuffs is on trial for a crime. Twelve more cherries sit in the jury box, tapping their watches. A cherry in a suit stands up as the lawyer and tells the witness, "Say it to my client's face" |
 | 7 | A jury trial in many federal *civil* cases, where one side sues the other, often for money | **Boomerang.** Your neighbor's boomerang smashes your window. You sue, and a jury decides who pays |
-| 8 | No cruel and unusual punishments, and no excessive fines or *bail* (money that lets you go free until your trial) | **Snowman.** A snowman is sentenced to an hour in a sauna. His bail is a billion dollars |
+| 8 | No cruel and unusual punishments, and no excessive fines or *bail* (money that lets you go free until your trial) | **Snowman.** A snowman stole one carrot. The judge fines him a mountain of coal, sets his bail at a billion dollars and orders his nose pulled off |
 | 9 | You have other rights, even if the Constitution doesn't list them | **Balloon.** Someone writes a list of rights on a balloon and runs out of room. The balloon keeps growing, and the blank part counts too |
 | 10 | Powers the Constitution doesn't give the federal government, or deny to the states, belong to the states or the people | **Bat and ball.** A federal umpire checks the rule book, finds nothing about this game, and hands the bat and ball to the states and the crowd |
 
@@ -147,7 +147,7 @@ Pegs don't get used up. In [two experiments](/evidence/#peg-system), students us
 A new list can still push out an old one, though. What to do depends on how long you need the first list.
 
 - **You don't need the old list anymore,** as with errands. Just reuse the pegs.
-- **You need both lists.** Use shape pegs for one and sound pegs for the other.
+- **You need both lists.** Use shape pegs for one and rhyme pegs for the other.
 - **You have several lists and one set of pegs.** Go back to the old scene and add the new item to it, instead of starting a fresh scene. In a [study of five word lists](/evidence/#peg-system), people who added to their old scenes remembered more of the lists at the end than people who made new ones. Adding makes you go over the old list each time.
 
 ## Common mistakes
@@ -161,7 +161,7 @@ A new list can still push out an old one, though. What to do depends on how long
 
 ## Without pictures
 
-Use the sound pegs, and say one short line aloud for each item: "Eight, gate: no cruel punishment past this gate." If English rhymes don't help, make a set in the language you know best.
+Use the rhyme pegs, and say one short line aloud for each item: "Eight, gate: no cruel punishment past this gate." If English rhymes don't help, make a set in the language you know best.
 
 You can also use your body. Touch your head for item 1, your eyes for item 2, and so on down. In [one study](/evidence/#peg-system), parts of the body worked as well as a familiar route for remembering lists in order, and how vividly people could picture things didn't predict how well they did.
 
@@ -176,7 +176,7 @@ You can also use your body. Touch your head for item 1, your eyes for item 2, an
 
 ## Example 2: anatomy
 
-This one is optional, and longer. It uses the **sound pegs**, so it won't get mixed up with the amendments. We added two near-rhymes to reach twelve: 11 is a **lemon** and 12 is a **shelf**.
+This one is optional, and longer. It uses the **rhyme pegs**, so it won't get mixed up with the amendments. We added two near-rhymes to reach twelve: 11 is a **lemon** and 12 is a **shelf**. [Fiona McPherson](https://mempowered.memory-key.com/mnemonics/pegword-mnemonic) also teaches these nerves with rhyming pegs, plus two extra. Our pictures are different from hers.
 
 ### What you're learning
 
@@ -186,20 +186,20 @@ Each nerve is *sensory* (S: it brings information in), *motor* (M: it makes some
 
 | Number | Nerve | Main jobs | The scene |
 |---|---|---|---|
-| I | **Olfactory** | Smell (S) | **Sun.** The hot sun bakes a pile of garbage, and you hold your nose |
+| I | **Olfactory** (from the Latin for "to smell") | Smell (S) | **Sun.** The hot sun bakes a pile of garbage, and you hold your nose |
 | II | **Optic** | Vision (S) | **Glue.** Someone smears glue on your glasses, and you can't see |
 | III | **Oculomotor** ("eye mover") | Most eye movements, lifting the eyelid, shrinking the pupil (M) | **Key.** You wind up a toy eye with a key. The lid springs open and the eye rolls around |
 | IV | **Trochlear** (from the Latin for "pulley") | One eye muscle, which runs through a loop like a rope through a pulley (M) | **Door.** An eye pulls a door open with a rope and a pulley |
 | V | **Trigeminal** (*tri* means three; it has three branches) | Feeling in the face, and chewing (B) | **Hive.** Three bees sting your face while you chew honeycomb |
-| VI | **Abducens** (*abduct* means move away) | Turns the eye outward (M) | **Bricks.** Bricks crash down beside you, and your eye slides outward to look |
-| VII | **Facial** | Facial expressions, some taste, making saliva (B) | **Oven.** You taste a cookie from the oven. Your mouth waters, and you break into a grin |
+| VI | **Abducens** (*abduct* means move away) | Turns the eye outward (M) | **Bricks.** Two bricks grab your eye and drag it outward, toward your ear. Your eye has been abducted |
+| VII | **Facial** | Facial expressions, some taste, making saliva (B) | **Oven.** The oven has a face. It tastes the cookie inside, its mouth waters, and it breaks into a grin |
 | VIII | **Vestibulocochlear** (the *vestibule* and *cochlea* are parts of the inner ear) | Balance and hearing (S) | **Gate.** You balance on top of a swinging gate and hear it squeak |
 | IX | **Glossopharyngeal** (*glosso* is tongue, *pharynx* is throat) | Throat muscles, some taste, making saliva (B) | **Sign.** You lick a road sign that says THROAT. Your mouth waters, and you swallow hard |
 | X | **Vagus** (Latin for "wandering") | Reaches down to the heart and digestive organs (B) | **Pen.** A pen line wanders down your neck, circles your heart and ends at your stomach |
-| XI | **Spinal accessory** | Neck and shoulder muscles (M) | **Lemon.** A crate of lemons lands on your shoulders. You turn your head and shrug it off |
-| XII | **Hypoglossal** (*hypo* is under, *glossal* is of the tongue) | Moves the tongue (M) | **Shelf.** You stick out your tongue to reach candy on a high shelf |
+| XI | **Spinal accessory** | Neck and shoulder muscles (M) | **Lemon.** Your new accessory is a string of lemons, pinned to your spine and draped over both shoulders. You turn your head to admire it, then shrug it off |
+| XII | **Hypoglossal** (*hypo* is under, *glossal* is of the tongue) | Moves the tongue (M) | **Shelf.** Candy is stuck to the underside of a shelf. You stick your tongue out under it and lick the candy off |
 
-Look for patterns too. Three nerves move the eyes (III, IV and VI), and all three are motor. Only I, II and VIII are purely sensory.
+Look for patterns too. Only I, II and VIII are purely sensory. Four do both: V, VII, IX and X. The other five are motor, and three of those move the eyes (III, IV and VI).
 
 The usual mix-up is V and VII, because both serve the face. V *feels* the face and chews. VII *moves* the face. In the scenes, V gets stung and VII smiles.
 
@@ -212,7 +212,7 @@ The usual mix-up is V and VII, because both serve the face. V *feels* the face a
 
 ## How good is the evidence?
 
-It fits the job, but there isn't much of it. In a study of 150 college students, those taught pegs or the method of loci did best at putting 20-word lists in exact order. In another, junior high students who learned a peg rhyme remembered more than twice as much right afterward as students who learned the lists their own way. Half of those 60 students had learning disabilities, and the rhyme helped both halves about equally.
+It fits the job, but there isn't much of it. In a study of 150 college students, those taught pegs or the method of loci did best at putting 20-word lists in exact order. In another, junior high students who learned a peg rhyme remembered more than twice as much right afterward as students who learned the lists their own way. Half of those 60 students had learning disabilities, and the rhyme helped both halves about equally on that first test. They were tested again a week and five months later. [Kenneth Higbee](https://www.hachettebookgroup.com/titles/kenneth-l-higbee-phd/your-memory/9780738212975/), a psychologist, reports that the peg group still recalled more than twice as much. We've read only the study's summary, which doesn't give those later numbers.
 
 Results after a delay are mixed. One study found that people taught pegs did about as well later as people who came up with their own ways to organize or picture the list. In the two experiments above, where students reused their pegs, the benefit was still there five days later. Nearly all of this research uses lists of simple words, and we found nothing that shows better grades. The [Evidence page](/evidence/#peg-system) has the sources.
 
@@ -230,7 +230,7 @@ Some of these say the weirder the picture, the better. A clear action matters mo
 ### Books to buy
 
 - [You Can Have an Amazing Memory](https://www.abebooks.com/9781907486975/Amazing-Memory-Learn-Life-Changing-Techniques-1907486976/plp), Dominic O'Brien. He never says "peg," but he teaches shapes and rhymes for numbers. Near the end of chapter 27, he uses them to remember the points of a phone call.
-- [Your Memory: How It Works and How to Improve It](https://www.hachettebookgroup.com/titles/kenneth-l-higbee-phd/your-memory/9780738212975/), Kenneth Higbee. By a psychology professor. The publisher says it covers the peg system. We haven't read it yet.
+- [Your Memory: How It Works and How to Improve It](https://www.hachettebookgroup.com/titles/kenneth-l-higbee-phd/your-memory/9780738212975/), Kenneth Higbee. By a psychology professor. Chapter 11 teaches the peg system, with rhymes and shapes for the numbers.
 
 ### Learn more about the examples
 

@@ -21,7 +21,7 @@ description: Turn a list of up to ten items into one chain of small scenes.
 
 | Number | Item | Stand-in, if it needs one | What it does to the next item |
 |---|---|---|---|
-| Example | Industry (working hard at school) | Ribbon on a school project | The ribbon flies up and sticks to a mirror, where a teenager tries on masks (the stand-in for the next item, Identity) |
+| Example | Industry (working hard at school) | Ribbon on a school project | A teenager grabs the ribbon and uses it to tie on masks (the stand-in for the next item, Identity) |
 | 1 | | | |
 | 2 | | | |
 | 3 | | | |

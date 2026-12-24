@@ -53,31 +53,33 @@ Three more words compare the liquid outside a cell with the liquid inside it:
 | **Isotonic** | the same amount | in and out equally | stays the same size |
 | **Hypertonic** | more solute than the inside | mostly out | shrinks |
 
+A plant cell also has a stiff wall around its membrane.
+
 ### Close the notes and answer
 
 Try these yourself before you read on. Cover the table.
 
 1. A red blood cell goes into pure water. What happens to it, and why?
-2. A red blood cell goes into very salty water. What happens, and why?
+2. A red blood cell goes into very salty water. What happens, and why? Which of the three words describes that water?
 3. Why doesn't a plant cell burst in pure water?
 
 ### One student's try
 
 > 1. It swells, because water goes in.
-> 2. It swells more, because salt goes in.
+> 2. The water is hypertonic. The cell swells more, because salt goes in.
 > 3. I don't know.
 
 ### The check
 
 1. **Right, but add the reason.** There's more solute inside the cell than outside, so water moves in. The cell can burst.
-2. **Wrong.** The membrane holds the salt back, so the *water* moves. There's more solute outside, so water leaves and the cell shrinks.
-3. **Missed.** A plant cell has a stiff wall around its membrane, and the wall limits the swelling.
+2. **The word is right, but the rest is wrong.** The membrane holds the salt back, so the *water* moves. There's more solute outside, so water leaves and the cell shrinks.
+3. **Missed.** The stiff wall limits the swelling.
 
 ### What the student does next
 
 The student knew the word *osmosis* but thought the salt moved. Rereading might never have shown that. So they write one new question: "In osmosis, what moves and what stays?"
 
-Then they close the notes and answer again: "Water moves, salt stays. If it's saltier outside, water leaves and the cell shrinks." They also redo question 3. Now each answer has been right once, and that's enough for today.
+Then they close the notes and answer again: "Water moves, salt stays. If it's saltier outside, water leaves and the cell shrinks." They also redo question 1, with the reason this time, and question 3. Now each answer has been right once, and that's enough for today.
 
 ## Steps
 
@@ -127,7 +129,19 @@ What you do with the blank page depends on the class:
 - Say or write the whole answer before you flip.
 - **Right:** set the card aside for today. **Wrong:** put it at the back of the stack.
 - Finish when every card has been right once. Next time, bring back the *whole* stack.
-- For a formula, put four things on the back: the formula, when it applies, the usual mistake and a problem that uses it.
+- **Shuffle the stack each time,** so the order doesn't give you hints. Psychologist [Daniel Willingham](https://www.simonandschuster.com/books/Outsmart-Your-Brain/Daniel-T-Willingham/9781982167172) advises this.
+
+### Write cards you can mark
+
+- **Ask one small thing on each card.** "Explain osmosis" is too big. Try "In osmosis, what moves?" and "In osmosis, which side does the water move toward?"
+- **Word it so there's one right answer,** and don't give the answer away in the question.
+- **Make key terms work both ways.** One card asks what *hypotonic* means. Another describes it and asks for the word.
+- **Add some "why" and "how do these connect" cards.** For a long answer, put a short outline on the back.
+- **For a formula, make three cards:** one asks for the formula, one asks when you can use it, and one gives a problem to solve. Put the worked steps and the usual mistake on the back of the problem card.
+
+This is advice, not a study result. Willingham suggests small questions, cards that work both ways, "why" and "connect" cards, and short outlines. [Gabriel Wyner](https://www.penguinrandomhouse.ca/books/224541/fluent-forever-revised-edition-by-gabriel-wyner/9780593797495), in a book for language students, says to ask for one right answer at a time. [Andy Matuschak](https://andymatuschak.org/prompts/), who writes about flashcards, warns against giving the answer away. The set of three formula cards is our own, but the problem card follows [Barbara Oakley](https://www.penguinrandomhouse.com/books/314056/a-mind-for-numbers-by-barbara-oakley-phd).
+
+We found no study of one thing per card. In [one experiment](https://doi.org/10.1037/h0101829), cards about concepts beat cards about details on a short-answer test for weaker learners, but not for stronger ones.
 
 Check each card against your textbook when you write it, so you don't memorize a mistake. The printable [retrieval card](/templates/retrieval-card/) has space for the question, the answer and the reason.
 
@@ -137,7 +151,6 @@ Check each card against your textbook when you write it, so you don't memorize a
 - **Skipping the check.** You can practice a wrong answer until it sticks.
 - **Quitting because it feels bad.** It feels harder than rereading. That doesn't mean it isn't working.
 - **Learning the card, not the idea.** Answer in your own words, and change the question now and then.
-- **Dropping a card for good after one right answer.** Set it aside for today only.
 - **Spending the whole session making cards.** Use a blank page, or cover part of your notes.
 
 ## Without pictures or writing
@@ -218,7 +231,7 @@ To see whether it helps you, take two similar sections of a chapter. Reread one,
 
 ### Books to buy
 
-We haven't read these in full yet.
+We've read the last two in full, but not the first.
 
 - [Study Like a Champ](https://www.apa.org/pubs/books/study-like-a-champ), Regan Gurung and John Dunlosky. Written for students by two psychology professors. It has a chapter on retrieval practice and one on problem-solving classes.
 - [Make It Stick](https://www.makeitstick.com/), Peter Brown, Henry Roediger and Mark McDaniel. Tells the research through stories. Chapter 2 is about retrieval.
