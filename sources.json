@@ -2450,6 +2450,38 @@
    "Cost": "free",
    "Link": "https://www.archives.gov/founding-docs/bill-of-rights/what-does-it-say",
    "Free copy": "https://www.archives.gov/founding-docs/bill-of-rights/what-does-it-say"
+  },
+  "evans-1910": {
+   "Short name": "William Evans, 1910",
+   "Title": "How to Memorize",
+   "Author": "William Evans",
+   "Year": "1910",
+   "Kind": "memory teacher",
+   "Cost": "free",
+   "Link": "https://archive.org/details/in.ernet.dli.2015.272135",
+   "Free copy": "https://archive.org/details/in.ernet.dli.2015.272135"
+  },
+  "pan-rickard-2017": {
+   "Short name": "Pan and Rickard, 2017",
+   "Title": "Does Retrieval Practice Enhance Learning and Transfer Relative to Restudy for Term-Definition Facts?",
+   "Author": "Steven C. Pan and Timothy C. Rickard",
+   "Year": "2017",
+   "Kind": "lab experiment",
+   "Cost": "free",
+   "Link": "https://doi.org/10.1037/xap0000124",
+   "Free copy": "https://sc-pan.github.io/pdf/PR_JEPA_2017.pdf",
+   "DOI or ISBN": "10.1037/xap0000124"
+  },
+  "rivers-2025": {
+   "Short name": "Rivers, Northern and Tauber, 2025",
+   "Title": "Does Retrieval Demand Moderate the Effectiveness of Covert Retrieval Practice? Comparing Covert and Overt Retrieval Practice for Learning Key Terms and Definitions",
+   "Author": "Michelle L. Rivers, Paige E. Northern and Sarah K. Tauber",
+   "Year": "2025",
+   "Kind": "lab experiment",
+   "Cost": "free",
+   "Link": "https://doi.org/10.1007/s10648-025-10040-4",
+   "Free copy": "https://link.springer.com/article/10.1007/s10648-025-10040-4",
+   "DOI or ISBN": "10.1007/s10648-025-10040-4"
   }
  },
  "methods": {
@@ -3063,6 +3095,11 @@
    "Part of": "peg-system",
    "In one line": "Build one picture word for each number from its consonant sounds"
   },
+  "first-letter-cues": {
+   "Name": "First letters as cues",
+   "Part of": "word-for-word",
+   "In one line": "Write only the first letter of each word, then say the whole text from those letters"
+  },
   "note-taking": {
    "Name": "Taking notes",
    "Part of": "study",
@@ -3137,6 +3174,11 @@
    "Name": "Name what each step is for",
    "Part of": "study",
    "In one line": "Put a label on each part of a worked solution that says what it achieves, so you can use the method when the details change"
+  },
+  "build-the-sentence": {
+   "Name": "Build the sentence from its core",
+   "Part of": "word-for-word",
+   "In one line": "Write the shortest clause that makes sense, then add one piece at a time, writing the whole again each time"
   }
  },
  "evidence": [
@@ -4444,6 +4486,24 @@
    "Who was tested": "six experiments with passages from textbooks",
    "Tested when": "2 days",
    "Where in it": "Abstract"
+  },
+  {
+   "Method": "flashcards",
+   "Source": "pan-rickard-2017",
+   "What they found": "Practicing a term from its definition, or a definition from its term, helped the other direction little more than restudying did (Experiments 2 to 4). In Experiment 4, definition recall was .49 after practice in the same direction, .43 after the other direction and .42 after restudy. Compared with no practice at all (Experiment 1), the other direction did gain. Practice was multiple choice with feedback.",
+   "For or against": "mixed",
+   "Who was tested": "undergraduates at one university, about 50 to 110 in each of five experiments",
+   "Tested when": "2 days",
+   "Where in it": "Abstract; p. 9 of the free copy for the scores"
+  },
+  {
+   "Method": "flashcards",
+   "Source": "rivers-2025",
+   "What they found": "Students who typed their answers in practice later recalled .50 and .53 of the ideas in each definition. Those who answered silently recalled .41 and .43, and those who restudied .35 and .40. The gap was smaller for single terms. Silent practice was faster and gained more per minute. Paraphrases counted as right, so this isn't about exact wording.",
+   "For or against": "for",
+   "Who was tested": "98 and 382 undergraduates, two experiments",
+   "Tested when": "2 days",
+   "Where in it": "Abstract; Results of both experiments"
   }
  ],
  "parts": {
@@ -6636,6 +6696,13 @@
    ]
   },
   "start-here.find-your-technique.row9": {
+   "page": "start-here",
+   "section": "Find your technique",
+   "kind": "row",
+   "text": "A definition or theorem you need word for word | Exact wording, on the retrieval practice page",
+   "links": []
+  },
+  "start-here.find-your-technique.row10": {
    "page": "start-here",
    "section": "Find your technique",
    "kind": "row",
@@ -29547,9 +29614,10 @@
    "page": "techniques/retrieval-practice",
    "section": "Practice on your own notes › If you use flashcards",
    "kind": "item",
-   "text": "Say or write the whole answer before you flip.",
+   "text": "Say or write the whole answer before you flip. In two experiments, students recalled about half of each definition they had practiced by typing, and about four-tenths of those they had only answered in their heads. Typing took longer, though, and answering silently gave more per minute.",
    "links": [
     {
+     "Covers": "Say or write the whole answer before you flip.",
      "Claim": "how to do it",
      "Method": "flashcards",
      "Source": "ls-flashcards",
@@ -29558,12 +29626,31 @@
      "Direct link": "https://www.learningscientists.org/blog/2016/2/20-1"
     },
     {
+     "Covers": "Say or write the whole answer before you flip.",
      "Claim": "how to do it",
      "Method": "flashcards",
      "Source": "ls-retrieval",
      "Says": "backs it",
      "Where in it": "the page",
      "Direct link": "https://www.learningscientists.org/blog/2016/6/23-1"
+    },
+    {
+     "Covers": "In two experiments, students recalled about half of each definition they had practiced by typing, and about four-tenths of those they had only answered in their heads.",
+     "Claim": "it works",
+     "Method": "flashcards",
+     "Source": "rivers-2025",
+     "Says": "backs it",
+     "Where in it": "Results of both experiments",
+     "Direct link": "https://doi.org/10.1007/s10648-025-10040-4"
+    },
+    {
+     "Covers": "Typing took longer, though, and answering silently gave more per minute.",
+     "Claim": "it works",
+     "Method": "flashcards",
+     "Source": "rivers-2025",
+     "Says": "backs it",
+     "Where in it": "Results of both experiments",
+     "Direct link": "https://doi.org/10.1007/s10648-025-10040-4"
     }
    ]
   },
@@ -29812,10 +29899,10 @@
    "page": "techniques/retrieval-practice",
    "section": "Practice on your own notes › Write cards you can mark",
    "kind": "p",
-   "text": "This is advice, not a study result. Willingham suggests small questions, cards that work both ways, \"why\" and \"connect\" cards, and short outlines. Gabriel Wyner, in a book for language students, says to ask for one right answer at a time. Andy Matuschak, who writes about flashcards, warns against giving the answer away. The set of three formula cards is our own, but the problem card follows Barbara Oakley.",
+   "text": "Most of this is advice, not a study result. Willingham suggests small questions, cards that work both ways, \"why\" and \"connect\" cards, and short outlines. Gabriel Wyner, in a book for language students, says to ask for one right answer at a time. Andy Matuschak, who writes about flashcards, warns against giving the answer away. The set of three formula cards is our own, but the problem card follows Barbara Oakley.",
    "links": [
     {
-     "Covers": "This is advice, not a study result.",
+     "Covers": "Most of this is advice, not a study result.",
      "Claim": "our own work",
      "Source": "memory-club"
     },
@@ -29879,7 +29966,7 @@
    "page": "techniques/retrieval-practice",
    "section": "Practice on your own notes › Write cards you can mark",
    "kind": "p",
-   "text": "We found no study of one thing per card. In one experiment, cards about concepts beat cards about details on a short-answer test for weaker learners, but not for stronger ones.",
+   "text": "Making key terms work both ways has some support. In one study, practicing in one direction helped with the other little more than rereading did. We found no study of one thing per card. In another experiment, cards about concepts beat cards about details on a short-answer test for weaker learners, but not for stronger ones.",
    "links": [
     {
      "Covers": "We found no study of one thing per card.",
@@ -29887,13 +29974,31 @@
      "Source": "memory-club"
     },
     {
-     "Covers": "In one experiment, cards about concepts beat cards about details on a short-answer test for weaker learners, but not for stronger ones.",
+     "Covers": "In another experiment, cards about concepts beat cards about details on a short-answer test for weaker learners, but not for stronger ones.",
      "Claim": "it works",
      "Method": "card-writing",
      "Source": "lin-2018",
      "Says": "backs it",
      "Where in it": "Abstract",
      "Direct link": "https://doi.org/10.1037/h0101829"
+    },
+    {
+     "Covers": "Making key terms work both ways has some support.",
+     "Claim": "it works",
+     "Method": "flashcards",
+     "Source": "pan-rickard-2017",
+     "Says": "backs some of it",
+     "Where in it": "Abstract; p. 9 of the free copy",
+     "Direct link": "https://sc-pan.github.io/pdf/PR_JEPA_2017.pdf"
+    },
+    {
+     "Covers": "In one study, practicing in one direction helped with the other little more than rereading did.",
+     "Claim": "it works",
+     "Method": "flashcards",
+     "Source": "pan-rickard-2017",
+     "Says": "backs it",
+     "Where in it": "Abstract; p. 9 of the free copy",
+     "Direct link": "https://sc-pan.github.io/pdf/PR_JEPA_2017.pdf"
     }
    ]
   },
@@ -29911,6 +30016,239 @@
      "Says": "backs it",
      "Where in it": "Step Five",
      "Direct link": "https://www.magneticmemorymethod.com/memory-palace-for-math/"
+    }
+   ]
+  },
+  "retrieval-practice.practice-on-your-own-notes.when-the-wording-has-to-be-exact.p1": {
+   "page": "techniques/retrieval-practice",
+   "section": "Practice on your own notes › When the wording has to be exact",
+   "kind": "p",
+   "text": "For most questions, your own words are fine. But some instructors want a definition or theorem word for word. Ask if yours does, and learn your class's version. For example:",
+   "links": [
+    {
+     "Claim": "our own work",
+     "Source": "memory-club"
+    }
+   ]
+  },
+  "retrieval-practice.practice-on-your-own-notes.when-the-wording-has-to-be-exact.quote1": {
+   "page": "techniques/retrieval-practice",
+   "section": "Practice on your own notes › When the wording has to be exact",
+   "kind": "quote",
+   "text": "A prime number is a whole number greater than 1 whose only positive factors are 1 and itself.",
+   "links": [
+    {
+     "Claim": "course fact",
+     "Source": "prealgebra2e",
+     "Says": "backs it",
+     "Where in it": "section 2.4",
+     "Direct link": "https://openstax.org/books/prealgebra-2e/pages/2-4-find-multiples-and-factors"
+    }
+   ]
+  },
+  "retrieval-practice.practice-on-your-own-notes.when-the-wording-has-to-be-exact.step1": {
+   "page": "techniques/retrieval-practice",
+   "section": "Practice on your own notes › When the wording has to be exact",
+   "kind": "step",
+   "text": "Understand it first. Explain it with an example: 7 is prime, but 6 isn't, because 2 × 3 = 6.",
+   "links": [
+    {
+     "Covers": "Understand it first.",
+     "Claim": "how to do it",
+     "Method": "understand-first",
+     "Source": "evans-1910",
+     "Says": "backs it",
+     "Where in it": "p. 47 (PDF p. 48)",
+     "Direct link": "https://archive.org/details/in.ernet.dli.2015.272135"
+    },
+    {
+     "Covers": "7 is prime, but 6 isn't, because 2 × 3 = 6.",
+     "Claim": "course fact",
+     "Source": "prealgebra2e",
+     "Says": "backs it",
+     "Where in it": "section 2.4",
+     "Direct link": "https://openstax.org/books/prealgebra-2e/pages/2-4-find-multiples-and-factors"
+    },
+    {
+     "Covers": "Explain it with an example:",
+     "Claim": "our own work",
+     "Source": "memory-club"
+    }
+   ]
+  },
+  "retrieval-practice.practice-on-your-own-notes.when-the-wording-has-to-be-exact.step2": {
+   "page": "techniques/retrieval-practice",
+   "section": "Practice on your own notes › When the wording has to be exact",
+   "kind": "step",
+   "text": "Build it up. Write the shortest part that makes sense. Add one piece at a time, rewriting the whole line. Ask what each piece does.",
+   "links": [
+    {
+     "Covers": "Build it up. Write the shortest part that makes sense. Add one piece at a time, rewriting the whole line.",
+     "Claim": "how to do it",
+     "Method": "build-the-sentence",
+     "Source": "evans-1910",
+     "Says": "backs it",
+     "Where in it": "p. 61 (PDF p. 62)",
+     "Direct link": "https://archive.org/details/in.ernet.dli.2015.272135"
+    },
+    {
+     "Covers": "Ask what each piece does.",
+     "Claim": "our own work",
+     "Source": "memory-club"
+    }
+   ]
+  },
+  "retrieval-practice.practice-on-your-own-notes.when-the-wording-has-to-be-exact.item1": {
+   "page": "techniques/retrieval-practice",
+   "section": "Practice on your own notes › When the wording has to be exact",
+   "kind": "item",
+   "text": "A prime number is a whole number",
+   "links": [
+    {
+     "Claim": "course fact",
+     "Source": "prealgebra2e",
+     "Says": "backs it",
+     "Where in it": "section 2.4",
+     "Direct link": "https://openstax.org/books/prealgebra-2e/pages/2-4-find-multiples-and-factors"
+    }
+   ]
+  },
+  "retrieval-practice.practice-on-your-own-notes.when-the-wording-has-to-be-exact.item2": {
+   "page": "techniques/retrieval-practice",
+   "section": "Practice on your own notes › When the wording has to be exact",
+   "kind": "item",
+   "text": "...greater than 1. That keeps out 1.",
+   "links": [
+    {
+     "Claim": "course fact",
+     "Source": "prealgebra2e",
+     "Says": "backs it",
+     "Where in it": "section 2.4",
+     "Direct link": "https://openstax.org/books/prealgebra-2e/pages/2-4-find-multiples-and-factors"
+    }
+   ]
+  },
+  "retrieval-practice.practice-on-your-own-notes.when-the-wording-has-to-be-exact.item3": {
+   "page": "techniques/retrieval-practice",
+   "section": "Practice on your own notes › When the wording has to be exact",
+   "kind": "item",
+   "text": "...whose only positive factors are 1 and itself. That keeps out 4, because 2 is a factor too.",
+   "links": [
+    {
+     "Claim": "course fact",
+     "Source": "prealgebra2e",
+     "Says": "backs it",
+     "Where in it": "section 2.4",
+     "Direct link": "https://openstax.org/books/prealgebra-2e/pages/2-4-find-multiples-and-factors"
+    }
+   ]
+  },
+  "retrieval-practice.practice-on-your-own-notes.when-the-wording-has-to-be-exact.step3": {
+   "page": "techniques/retrieval-practice",
+   "section": "Practice on your own notes › When the wording has to be exact",
+   "kind": "step",
+   "text": "Cover it and write it from memory. Then check every word. \"1 or greater\" would let 1 in.",
+   "links": [
+    {
+     "Covers": "Cover it and write it from memory. Then check every word.",
+     "Claim": "how to do it",
+     "Method": "flashcards",
+     "Source": "evans-1910",
+     "Says": "backs some of it",
+     "Where in it": "p. 83 (PDF p. 84)",
+     "Direct link": "https://archive.org/details/in.ernet.dli.2015.272135"
+    },
+    {
+     "Covers": "\"1 or greater\" would let 1 in.",
+     "Claim": "our own work",
+     "Source": "memory-club"
+    }
+   ]
+  },
+  "retrieval-practice.practice-on-your-own-notes.when-the-wording-has-to-be-exact.step4": {
+   "page": "techniques/retrieval-practice",
+   "section": "Practice on your own notes › When the wording has to be exact",
+   "kind": "step",
+   "text": "If you're stuck, use first letters: A p n i a w n g t 1 w o p f a 1 a i. Say the line from those, then without them.",
+   "links": [
+    {
+     "Covers": "If you're stuck, use first letters:",
+     "Claim": "how to do it",
+     "Method": "first-letter-cues",
+     "Source": "dellis-2018",
+     "Says": "backs some of it",
+     "Where in it": "chapter 6, Tips for memorizing some of the other things your bumfuzzled brain has to deal with"
+    },
+    {
+     "Covers": "A p n i a w n g t 1 w o p f a 1 a i.",
+     "Claim": "our own work",
+     "Source": "memory-club"
+    },
+    {
+     "Covers": "Say the line from those, then without them.",
+     "Claim": "how to do it",
+     "Method": "first-letter-cues",
+     "Source": "dellis-2018",
+     "Says": "backs it",
+     "Where in it": "chapter 6, Tips for memorizing some of the other things your bumfuzzled brain has to deal with"
+    }
+   ]
+  },
+  "retrieval-practice.practice-on-your-own-notes.when-the-wording-has-to-be-exact.step5": {
+   "page": "techniques/retrieval-practice",
+   "section": "Practice on your own notes › When the wording has to be exact",
+   "kind": "step",
+   "text": "Repeat step 3 on later days.",
+   "links": [
+    {
+     "Claim": "how to do it",
+     "Method": "review-rounds",
+     "Source": "dunlosky-2023",
+     "Says": "backs it",
+     "Where in it": "p. 83 (PDF p. 1)",
+     "Direct link": "https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-successive-relearning-dunlosky-greve-badali-wissman-rawson.pdf"
+    }
+   ]
+  },
+  "retrieval-practice.practice-on-your-own-notes.when-the-wording-has-to-be-exact.p2": {
+   "page": "techniques/retrieval-practice",
+   "section": "Practice on your own notes › When the wording has to be exact",
+   "kind": "p",
+   "text": "A theorem with a condition missing can be false.",
+   "links": [
+    {
+     "Claim": "our own work",
+     "Source": "memory-club"
+    }
+   ]
+  },
+  "retrieval-practice.practice-on-your-own-notes.when-the-wording-has-to-be-exact.p3": {
+   "page": "techniques/retrieval-practice",
+   "section": "Practice on your own notes › When the wording has to be exact",
+   "kind": "p",
+   "text": "The build-up is adapted from William Evans, who claimed in 1910, with no test, that it takes almost no effort. The first letters come from Nelson Dellis. We found no study of either one for learning definitions. Short of time? Skip step 2, but not step 3.",
+   "links": [
+    {
+     "Covers": "The build-up is adapted from William Evans, who claimed in 1910, with no test, that it takes almost no effort.",
+     "Claim": "about a source",
+     "Method": "build-the-sentence",
+     "Source": "evans-1910",
+     "Says": "backs it",
+     "Where in it": "p. 62 (PDF p. 63)",
+     "Direct link": "https://archive.org/details/in.ernet.dli.2015.272135"
+    },
+    {
+     "Covers": "The first letters come from Nelson Dellis.",
+     "Claim": "about a source",
+     "Method": "first-letter-cues",
+     "Source": "dellis-2018",
+     "Says": "backs it",
+     "Where in it": "chapter 6, Tips for memorizing some of the other things your bumfuzzled brain has to deal with"
+    },
+    {
+     "Covers": "We found no study of either one for learning definitions. Short of time? Skip step 2, but not step 3.",
+     "Claim": "our own work",
+     "Source": "memory-club"
     }
    ]
   },
@@ -29998,9 +30336,10 @@
    "page": "techniques/retrieval-practice",
    "section": "Common mistakes",
    "kind": "item",
-   "text": "Learning the card, not the idea. Answer in your own words, and change the question now and then.",
+   "text": "Learning the card, not the idea. Answer in your own words, and change the question now and then. The exception is wording that has to be exact.",
    "links": [
     {
+     "Covers": "Learning the card, not the idea. Answer in your own words, and change the question now and then.",
      "Claim": "how to do it",
      "Method": "flashcards",
      "Source": "ls-flashcards",
@@ -30009,12 +30348,21 @@
      "Direct link": "https://www.learningscientists.org/blog/2016/2/20-1"
     },
     {
+     "Covers": "Learning the card, not the idea. Answer in your own words, and change the question now and then.",
      "Claim": "how to do it",
      "Method": "flashcards",
      "Source": "dunlosky-2023",
      "Says": "backs it",
      "Where in it": "p. 85 (PDF p. 3)",
      "Direct link": "https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-successive-relearning-dunlosky-greve-badali-wissman-rawson.pdf"
+    },
+    {
+     "Covers": "The exception is wording that has to be exact.",
+     "Claim": "how to do it",
+     "Method": "word-for-word",
+     "Source": "horsley-2014",
+     "Says": "backs it",
+     "Where in it": "chapter 14, Using the methods"
     }
    ]
   },
@@ -30843,6 +31191,21 @@
      "Says": "backs it",
      "Where in it": "section 3.3",
      "Direct link": "https://openstax.org/books/calculus-volume-1/pages/3-3-differentiation-rules"
+    }
+   ]
+  },
+  "retrieval-practice.reading-list.learn-more-about-the-examples.item3": {
+   "page": "techniques/retrieval-practice",
+   "section": "Reading list › Learn more about the examples",
+   "kind": "item",
+   "text": "Prime numbers: Prealgebra 2e, section 2.4, OpenStax",
+   "links": [
+    {
+     "Claim": "about a source",
+     "Source": "prealgebra2e",
+     "Says": "backs it",
+     "Where in it": "section 2.4",
+     "Direct link": "https://openstax.org/books/prealgebra-2e/pages/2-4-find-multiples-and-factors"
     }
    ]
   },

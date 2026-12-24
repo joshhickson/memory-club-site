@@ -128,7 +128,7 @@ What you do with the blank page depends on the class:
 
 ### If you use flashcards
 
-- Say or write the whole answer before you flip.
+- Say or write the whole answer before you flip. In [two experiments](https://doi.org/10.1007/s10648-025-10040-4), students recalled about half of each definition they had practiced by typing, and about four-tenths of those they had only answered in their heads. Typing took longer, though, and answering silently gave more per minute.
 - **Right:** set the card aside for today. **Wrong:** put it at the back of the stack. Both steps come from [John Dunlosky and colleagues](https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-successive-relearning-dunlosky-greve-badali-wissman-rawson.pdf).
 - Finish when every card has been right once. Next time, bring back the *whole* stack.
 - **Shuffle the stack each time,** so the order doesn't give you hints. Psychologist [Daniel Willingham](https://www.simonandschuster.com/books/Outsmart-Your-Brain/Daniel-T-Willingham/9781982167172) advises this.
@@ -141,18 +141,37 @@ What you do with the blank page depends on the class:
 - **Add some "why" and "how do these connect" cards.** For a long answer, put a short outline on the back.
 - **For a formula, make three cards:** one asks for the formula, one asks when you can use it, and one gives a problem to solve. Put the worked steps and the usual mistake on the back of the problem card.
 
-This is advice, not a study result. Willingham suggests small questions, cards that work both ways, "why" and "connect" cards, and short outlines. [Gabriel Wyner](https://www.penguinrandomhouse.ca/books/224541/fluent-forever-revised-edition-by-gabriel-wyner/9780593797495), in a book for language students, says to ask for one right answer at a time. [Andy Matuschak](https://andymatuschak.org/prompts/), who writes about flashcards, warns against giving the answer away. The set of three formula cards is our own, but the problem card follows [Barbara Oakley](https://www.penguinrandomhouse.com/books/314056/a-mind-for-numbers-by-barbara-oakley-phd).
+Most of this is advice, not a study result. Willingham suggests small questions, cards that work both ways, "why" and "connect" cards, and short outlines. [Gabriel Wyner](https://www.penguinrandomhouse.ca/books/224541/fluent-forever-revised-edition-by-gabriel-wyner/9780593797495), in a book for language students, says to ask for one right answer at a time. [Andy Matuschak](https://andymatuschak.org/prompts/), who writes about flashcards, warns against giving the answer away. The set of three formula cards is our own, but the problem card follows [Barbara Oakley](https://www.penguinrandomhouse.com/books/314056/a-mind-for-numbers-by-barbara-oakley-phd).
 
-We found no study of one thing per card. In [one experiment](https://doi.org/10.1037/h0101829), cards about concepts beat cards about details on a short-answer test for weaker learners, but not for stronger ones.
+Making key terms work both ways has some support. In [one study](https://doi.org/10.1037/xap0000124), practicing in one direction helped with the other little more than rereading did. We found no study of one thing per card. In [another experiment](https://doi.org/10.1037/h0101829), cards about concepts beat cards about details on a short-answer test for weaker learners, but not for stronger ones.
 
 Check each card against your textbook when you write it, so you don't memorize a mistake. The printable [retrieval card](/templates/retrieval-card/) has space for the question, the answer and the reason.
+
+### When the wording has to be exact
+
+For most questions, your own words are fine. But some instructors want a definition or theorem word for word. Ask if yours does, and learn your class's version. For example:
+
+> A prime number is a whole number greater than 1 whose only positive factors are 1 and itself.
+
+1. **Understand it first.** Explain it with an example: 7 is prime, but 6 isn't, because 2 × 3 = 6.
+2. **Build it up.** Write the shortest part that makes sense. Add one piece at a time, rewriting the whole line. Ask what each piece does.
+   - *A prime number is a whole number*
+   - *...greater than 1.* That keeps out 1.
+   - *...whose only positive factors are 1 and itself.* That keeps out 4, because 2 is a factor too.
+3. **Cover it and write it from memory.** Then check every word. "1 or greater" would let 1 in.
+4. **If you're stuck, use first letters:** *A p n i a w n g t 1 w o p f a 1 a i.* Say the line from those, then without them.
+5. **Repeat step 3 on later days.**
+
+A theorem with a condition missing can be false.
+
+The build-up is adapted from [William Evans](https://archive.org/details/in.ernet.dli.2015.272135), who claimed in 1910, with no test, that it takes almost no effort. The first letters come from [Nelson Dellis](https://www.abramsbooks.com/product/remember-it_9781419732560/). We found no study of either one for learning definitions. Short of time? Skip step 2, but not step 3.
 
 ## Common mistakes
 
 - **Looking first, then thinking "I knew that."** If you didn't say it or write it before you looked, count it as a miss.
 - **Skipping the check.** You can practice a wrong answer until it sticks.
 - **Quitting because it feels bad.** It feels harder than rereading. That doesn't mean it isn't working.
-- **Learning the card, not the idea.** Answer in your own words, and change the question now and then.
+- **Learning the card, not the idea.** Answer in your own words, and change the question now and then. The exception is [wording that has to be exact](#when-the-wording-has-to-be-exact).
 - **Spending the whole session making cards.** Making your own [can help](/evidence/#retrieval-practice), but you still need to test yourself. To skip the cards, use a blank page, or cover part of your notes.
 
 ## Without pictures or writing
@@ -245,3 +264,4 @@ We checked the course facts in these free textbooks. The questions, answers and 
 
 - Osmosis: [Biology 2e, section 5.2](https://openstax.org/books/biology-2e/pages/5-2-passive-transport), OpenStax
 - The product rule: [Calculus Volume 1, section 3.3](https://openstax.org/books/calculus-volume-1/pages/3-3-differentiation-rules), OpenStax
+- Prime numbers: [Prealgebra 2e, section 2.4](https://openstax.org/books/prealgebra-2e/pages/2-4-find-multiples-and-factors), OpenStax

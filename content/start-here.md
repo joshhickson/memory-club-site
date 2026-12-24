@@ -46,6 +46,7 @@ What are you trying to learn?
 | **A formula you keep getting wrong** | [Formula images](/techniques/formula-images/) |
 | **Problems that look alike,** when you can't tell which method to use | [Interleaving](/techniques/interleaving/) |
 | **People's names,** in class or in your textbook | [Names and faces](/techniques/names-and-faces/) |
+| **A definition or theorem you need word for word** | [Exact wording](/techniques/retrieval-practice/#when-the-wording-has-to-be-exact), on the retrieval practice page |
 | **Anything that will be on a test** | [Retrieval practice](/techniques/retrieval-practice/), then [spaced review](/techniques/spaced-review/) |
 
 **Not sure?** Start with [retrieval practice](/techniques/retrieval-practice/). It works with notes from almost any class, and it's one of the two techniques here with the [strongest research](/evidence/#strong-evidence) behind it. The other is spaced review.
