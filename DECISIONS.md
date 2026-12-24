@@ -1,6 +1,6 @@
 # Decisions: club website
 
-**Created:** 2026-12-22 · **Updated:** 2026-12-23
+**Created:** 2026-12-22 · **Updated:** 2026-12-24
 
 Choices made while building, by S6a Bricks. None was confirmed by the user unless it says so.
 
@@ -27,7 +27,7 @@ Choices made while building, by S6a Bricks. None was confirmed by the user unles
 | 18 | New colors, taken from the user's screenshot: cream, greens, lime, amber and teal, with no purple (2026-12-22) | The user's choice |
 | 19 | Everyone starts with light colors. A button in the header switches to dark, and the visitor's own browser remembers it. It uses one saved value, `theme`; `npm run check` still blocks any other storage | The user's choice (hub D-37). Without saving, the switch would reset on every page |
 | 20 | New Home, About and Join wording: a headline that says what the site is, the user's mission and vision, and a shorter "Who can join". The three quick wins left the home page | The user's review, in the hub's `website-review-log.md`. This replaces the old approved wording |
-| 21 | Sierra College is named only on the Join page | Hub D-36 |
+| 21 | Sierra College is named only on the Join page and in Student Resources | Hub D-36 and D-60 |
 | 22 | The site uses the brain-and-house logo the user supplied on 2026-12-22, redrawn as vector art. `theme/assets/logo.svg` is the full logo; the header and browser tab use a simpler version (`mark-small.njk`, `icon.svg`) that stays clear when small | The user asked for the icons, the house and the branding to be reworked, and gave the logo |
 | 23 | The home page house is the logo opened up: brain, gable, keyhole door, chimney. The ten room drawings were redrawn with one line weight and four main object colors, and one main idea each | So the house, the drawings and the logo look like one set |
 | 24 | Dark green and rust now come from the logo. Main buttons are dark green, and wall colors are slightly softer. The club's name is in bold capitals, as in the logo; headings keep Caprasimo | Session's choice, to match the logo |
@@ -39,6 +39,7 @@ Choices made while building, by S6a Bricks. None was confirmed by the user unles
 | 30 | The build stops when a page's words don't match `sources.json`. Numbers, signs, capitals, headings and tables count. Commas, full stops, quotes, dashes, bold and links don't | So a changed line can't keep a source that no longer fits it. The file holds the pages' words, so the error can show what they were. The build itself lists the lines for it, so the two always read a page the same way |
 | 31 | Worksheets print without labels. Other pages print each note under its line | Worksheets have to fit one page, and a label can't be pressed on paper |
 | 32 | Source Mode's labels share four of the rooms' colors. The outlines of its switch, buttons and notes are black in light mode and green in dark mode | The labels follow when a room's color changes. On the dark page, a black outline or even the green of the page dividers is too faint for something you can press |
+| 33 | Retrieval practice and spaced review come first, on the Techniques page and in the house. The other eight keep their order | They have the strongest evidence. The user's choice (hub D-33) |
 
 ## Changes to S5's text
 

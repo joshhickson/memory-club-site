@@ -1,6 +1,6 @@
 ---
 title: Spaced Review
-order: 5
+order: 2
 description: Come back to the same material on several days, and let your test date decide which days. With full examples from statistics and U.S. government.
 ---
 

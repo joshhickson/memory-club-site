@@ -20825,14 +20825,14 @@
    "page": "techniques/method-of-loci",
    "section": "When not to use it",
    "kind": "item",
-   "text": "You have a single fact or formula. There's no set to walk through, so a palace only adds work. Learn what the formula means, make one picture for the part you keep getting wrong (formula images), and use it in problems.",
+   "text": "You have one short fact or formula. Palaces are especially good for lists, so one short item doesn't need one. Learn what the formula means, make one picture for the part you keep getting wrong (formula images), and use it in problems. Some teachers do put a formula in a palace: Anthony Metivier walks through an example, and Barbara Oakley describes placing a picture for an equation. We found no study that tested it.",
    "links": [
     {
-     "Covers": "You have a single fact or formula. There's no set to walk through, so a palace only adds work.",
+     "Covers": "You have one short fact or formula. Palaces are especially good for lists, so one short item doesn't need one.",
      "Claim": "how to do it",
      "Method": "method-of-loci",
      "Source": "aom-reuse",
-     "Says": "backs it",
+     "Says": "backs some of it",
      "Where in it": "the page",
      "Direct link": "https://artofmemory.com/blog/reuse-memory-palaces/"
     },
@@ -20843,6 +20843,28 @@
      "Source": "aom-2026",
      "Says": "backs some of it",
      "Where in it": "p. 38"
+    },
+    {
+     "Covers": "Some teachers do put a formula in a palace: Anthony Metivier walks through an example,",
+     "Claim": "how to do it",
+     "Method": "method-of-loci",
+     "Source": "metivier-math",
+     "Says": "backs it",
+     "Where in it": "Detailed example, near the end",
+     "Direct link": "https://www.magneticmemorymethod.com/memory-palace-for-math/"
+    },
+    {
+     "Covers": "and Barbara Oakley describes placing a picture for an equation.",
+     "Claim": "how to do it",
+     "Method": "method-of-loci",
+     "Source": "oakley-2014",
+     "Says": "backs it",
+     "Where in it": "chapter 11, more memory tips"
+    },
+    {
+     "Covers": "We found no study that tested it.",
+     "Claim": "our own work",
+     "Source": "memory-club"
     }
    ]
   },

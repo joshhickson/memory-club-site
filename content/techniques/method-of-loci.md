@@ -1,6 +1,6 @@
 ---
 title: Method of Loci
-order: 3
+order: 5
 description: Put what you want to remember in spots along a route you know well, then walk the route in your mind to collect it. With full examples from health science and an American history essay.
 ---
 
@@ -135,7 +135,7 @@ You don't have to see the place. You only have to know what comes next.
 
 ## When not to use it
 
-- **You have a single fact or formula.** There's no set to walk through, so a palace only adds work. Learn what the formula means, make one picture for the part you keep getting wrong ([formula images](/techniques/formula-images/)), and use it in problems.
+- **You have one short fact or formula.** Palaces are [especially good for lists](https://artofmemory.com/blog/reuse-memory-palaces/), so one short item doesn't need one. Learn what the formula means, make one picture for the part you keep getting wrong ([formula images](/techniques/formula-images/)), and use it in problems. Some teachers do put a formula in a palace: [Anthony Metivier](https://www.magneticmemorymethod.com/memory-palace-for-math/) walks through an example, and [Barbara Oakley](https://www.penguinrandomhouse.com/books/314056/a-mind-for-numbers-by-barbara-oakley-phd) describes placing a picture for an equation. We found no study that tested it.
 - **You need items by number.** Use the [peg system](/techniques/peg-system/).
 - **You have only four or five easy items.** A chain of small scenes (the [link method](/techniques/link-method/)) or a sentence is quicker.
 - **You need to solve problems.** A palace can hold the steps, but it can't give you the practice.

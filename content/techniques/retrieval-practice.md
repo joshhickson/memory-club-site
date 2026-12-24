@@ -1,6 +1,6 @@
 ---
 title: Retrieval Practice
-order: 4
+order: 1
 description: Close your notes, pull the answer out of your own memory, then check it. With full examples from biology and calculus.
 ---
 

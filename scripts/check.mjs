@@ -10,7 +10,8 @@ const read = (f) => fs.readFileSync(`_site/${f}`, "utf8");
 const fileOf = (p) => p.slice(1) + (p.endsWith("/") ? "index.html" : "");
 
 // ---- 1. Links, labels and words ----
-const BANNED = [/guaranteed a\b/i, /easily memoriz/i, /photographic memory/i, /all research shows/i, /professors will have to change/i];
+const BANNED = [/guaranteed a\b/i, /easily memoriz/i, /photographic memory/i, /all research shows/i, /professors will have to change/i,
+  /proven to raise grades/i, /scientifically proven system/i, /doubles? your memory/i, /remember it for months/i, /\b50% better/i, /20 (to|–|-) ?30% better/i];
 const TRACKERS = /google-analytics|googletagmanager|gtag\(|plausible|fathom|matomo|hotjar|facebook\.net|document\.cookie|localStorage|sessionStorage|sendBeacon/i;
 const ids = Object.fromEntries(pages.map((p) => [p, new Set([...read(fileOf(p)).matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]))]));
 let links = 0;
