@@ -6,11 +6,13 @@
 <path class="mark-trim" stroke-width="8" stroke-linecap="butt" stroke-linejoin="miter" d="M17 187h189l114-87.5L434 187h189"/>
 <path class="mark-solid" d="M507 128h40v34h-40zM506 118h42a4 4 0 0 1 4 4v5a4 4 0 0 1-4 4h-42a4 4 0 0 1-4-4v-5a4 4 0 0 1 4-4z"/>
 <path class="mark-rust" d="M516 131h22v26h-22z"/>
-<path class="mark-line mark-rust" stroke-width="7" d="M297 202v-35a23 23 0 0 1 46 0v35z"/>
-<path class="mark-solid" d="M316 176a8.5 8.5 0 1 1 8 0l3 17h-14z"/></g></svg>
-<ul class="rooms">
+<g class="mark-line" stroke-width="6"><circle cx="320" cy="168" r="17" fill="#aae4e2"/><path d="M320 151v34M303 168h34"/></g></g></svg>
+<div class="floors">
+<ul class="rooms" role="list">
 {%- for t in collections.techniques %}
 <li class="room room-{{ t.fileSlug }}"><a href="{{ t.url }}">{% include "rooms/" + t.fileSlug + ".svg" %}<span>{{ t.data.title }}</span></a></li>
 {%- endfor %}
 </ul>
+<a class="entry" href="/start-here/"><b>Start Here</b><svg viewBox="0 0 60 104" preserveAspectRatio="xMidYMax meet" aria-hidden="true" focusable="false"><g stroke="#000" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path fill="#dd4426" d="M7 97V28a23 23 0 0 1 46 0v69z"/><path fill="#dfa02f" d="M2 96h56v6H2z"/><path stroke="none" d="M26 52a8 8 0 1 1 8 0l3.5 18h-15z"/></g></svg></a>
+</div>
 </div>

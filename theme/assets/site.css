@@ -164,23 +164,38 @@ svg { display: block; }
 @media screen { :root[data-theme="dark"] :is(.house, .mark) { --mark: #000; --paper: #fcf8ed; } }
 .roof { width: 106.667%; margin: 0 0 -1px -3.333%; }
 .house::after { content: ""; display: block; height: 7px; margin: -7px -3% 0; border-radius: 4px; background: var(--wall); }
-.rooms { list-style: none; margin: 0; padding: 0 7px 7px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 7px; background: var(--wall); }
-.room { overflow: hidden; display: flex; margin: 0; background: var(--room); }
+/* Rooms fill each floor from the left and wrap. The front door is a link of its own, after the list of ten,
+   but it stands between the last two rooms. */
+.floors { padding: 0 7px 7px; display: flex; flex-wrap: wrap; gap: 7px; background: var(--wall); }
+.rooms { display: contents; list-style: none; }
+.room { overflow: hidden; display: flex; flex: 1 1 40%; min-width: 0; margin: 0; background: var(--room); }
+.room:nth-child(3) { flex-basis: 57%; }
+.room:nth-child(4) { flex-basis: 36%; }
+.room:nth-child(n + 9) { flex-basis: 34%; }
+.room:nth-child(10) { order: 2; }
+.entry { order: 1; flex: 0 0 clamp(2.45rem, 15.5vw, 5.5rem); display: flex; flex-direction: column; background: #fcf1d6; color: var(--ink); line-height: 1.2; text-align: center; text-decoration: none; }
+.entry b { padding: .35rem 0 .4rem; background: var(--label); border-bottom: 4px solid var(--ink); font-weight: 650; }
+.entry svg { flex: 1 1 0; min-height: 0; width: 100%; margin-top: .5rem; padding-inline: 3px; }
 .room a { display: flex; flex-direction: column; justify-content: flex-end; width: 100%; color: var(--ink); font-weight: 650; line-height: 1.2; text-decoration: none; }
-.room svg { width: 100%; height: clamp(4.5rem, 24vw, 6.5rem); margin-top: .8rem; }
+.room svg { width: 100%; height: clamp(4.5rem, 23.5vw, 6.5rem); margin-top: .8rem; }
 .room span { flex: 1; display: block; padding: .4rem .6rem .55rem; background: var(--label); border-top: 4px solid var(--ink); }
-.room a:hover span { text-decoration: underline; }
-.room a:focus-visible { outline: 4px solid var(--ink); outline-offset: -7px; }
-.room a:focus-visible span { text-decoration: underline; }
+.room a:hover span, .entry:hover b { text-decoration: underline; }
+.room a:focus-visible, .entry:focus-visible { outline: 4px solid var(--ink); outline-offset: -7px; }
+.room a:focus-visible span, .entry:focus-visible b { text-decoration: underline; }
 @media (max-width: 26rem) {
-  .room a { font-size: .92rem; }
+  .room a, .entry { font-size: .92rem; }
   .room span { padding-inline: .4rem; }
 }
+@media (max-width: 22.5rem) {
+  .room:nth-child(n + 9) a, .entry { font-size: .83rem; }
+  .room:nth-child(n + 9) span { padding-inline: .25rem; }
+  .entry { flex-basis: 2.4rem; }
+}
 @media (min-width: 40rem) {
-  .rooms { grid-template-columns: repeat(6, 1fr); }
-  .room { grid-column: span 2; }
-  .room:nth-child(-n + 2) { grid-column: span 3; }
-  .room:nth-child(3) { grid-column: span 4; }
+  .room { flex-basis: 30%; }
+  .room:nth-child(-n + 3) { flex-basis: 40%; }
+  .room:nth-child(4), .room:nth-child(5) { flex-basis: 25%; }
+  .entry { flex-basis: 5.8rem; }
 }
 @media (min-width: 62rem) {
   .hero { grid-template-columns: 5fr 7fr; gap: 3.5rem; align-items: start; }
