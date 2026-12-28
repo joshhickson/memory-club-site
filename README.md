@@ -90,6 +90,8 @@ When the club is chartered, change `status_label` to `""`. Also update `intro`, 
 
 The person who made this site owns it: this repository, the domain and the site's own words, drawings and design. The Sierra College club uses it with the owner's permission. The club doesn't own it, so it isn't handed over when officers change.
 
+**License:** the code is under the MIT License, so anyone may reuse it. The words, drawings, logo and name are all rights reserved. [LICENSE](LICENSE) says exactly what's covered.
+
 ## Let someone help run the site
 
 1. Agree with the owner on what the person will do.

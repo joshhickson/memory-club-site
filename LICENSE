@@ -1,0 +1,46 @@
+Memory Club website
+Copyright (c) 2026 joshhickson
+
+The CODE in this repository is under the MIT License, below. Nothing else is.
+
+"Code" means:
+- eleventy.config.js, package.json and package-lock.json
+- everything in scripts/ and .github/
+- theme/assets/site.css, site.js and theme.js
+- the HTML and template code in theme/layouts/, but not the drawings or the
+  sentences in those files
+
+ALL RIGHTS RESERVED on everything else, including:
+- the name Memory Club, the logo, the icon and the link picture
+- all drawings, including the house, its rooms and the brain
+- all words: content/, settings.yml, sources.json and the .md files
+
+Use those only with the owner's written permission.
+
+Not ours, and under their own terms:
+- the fonts, in theme/assets/fonts/ (licenses beside them)
+- the paintings, in theme/assets/paintings/ (public domain, see CREDITS.txt)
+
+----------------------------------------------------------------------------
+
+MIT License (applies to the code only)
+
+Copyright (c) 2026 joshhickson
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
