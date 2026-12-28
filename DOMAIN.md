@@ -1,6 +1,6 @@
-# The club's domain: memoryclub.org
+# The site's domain: memoryclub.org
 
-**Created:** 2026-12-22 · **Updated:** 2026-12-23
+**Created:** 2026-12-22 · **Updated:** 2026-12-28
 
 The site's address is `https://memoryclub.org/`. `www.memoryclub.org` sends people there. The domain is registered at GoDaddy until 2027-12-22.
 
@@ -13,7 +13,7 @@ The steps stay here for whoever sets this up again, for example after a move to 
 ## Part 1: Protect the domain
 
 1. In GoDaddy, turn on two-step sign-in and auto-renew.
-2. Decide where the site's repository will live at launch: a personal account or a GitHub organization for the club. Do the next steps in that account's settings. If the repository moves to another account later, repeat them there.
+2. The site's repository lives in the owner's personal account. Do the next steps in that account's settings. If the repository moves to another account later, repeat them there.
 3. On GitHub, open that account's **Settings → Pages** (the account's settings, not the repository's) and click **Add a domain**. Enter `memoryclub.org`.
 4. GitHub shows a TXT record. In GoDaddy, open the domain's **DNS** page and add it. For the name, enter only the part before `.memoryclub.org`.
 5. Back on GitHub, click **Verify**. The record can take up to 24 hours to show up. Leave it in GoDaddy afterwards.
@@ -54,7 +54,7 @@ On GoDaddy's **DNS** page:
 
 ## Later
 
-- **Handing over:** move the domain to a club-owned GoDaddy account, and record who pays and when it renews. If the domain lapses, the site's address stops working and someone else can buy it.
+- **Who owns it:** the site's owner owns the domain and pays for it. It isn't handed to the club. Keep auto-renew on: if the domain lapses, the site's address stops working and someone else can buy it.
 - **A club email address** at this domain is possible, but it needs a mail service. Nothing is set up.
 
 The GitHub values come from [GitHub's custom domain guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site), checked 2026-12-22.

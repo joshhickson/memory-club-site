@@ -1,6 +1,6 @@
 # Memory Club website
 
-**Created:** 2026-12-22 · **Updated:** 2026-12-23
+**Created:** 2026-12-22 · **Updated:** 2026-12-28
 
 A small website for a student memory club. You can run it from GitHub in a web browser, with nothing to install and no code to write. There's one exception: changing the words on the technique pages, the templates, Start Here or Evidence takes a computer that's set up for it. See [Source Mode](#source-mode).
 
@@ -86,18 +86,20 @@ To keep the new words, you need a computer with the club's private `memory-club-
 
 When the club is chartered, change `status_label` to `""`. Also update `intro`, `intro_short`, `disclaimer` and the "Interest Group" section of `content/about.md`. Then publish again.
 
-## Hand over the site
+## Who owns the site
 
-1. Agree on the new site keeper and a second person who can step in.
-2. Ask each of them to turn on two-factor sign-in for their GitHub account.
-3. If this repository belongs to a person, create a GitHub organization for the club, with both of them as owners.
-4. Move the repository there: **Settings → General → Danger Zone → Transfer ownership**.
-5. In the new place, check that **Settings → Pages** still says **GitHub Actions**. Without a custom domain, the site's address changes, so update links and QR codes.
-6. If there's a custom domain, move its registrar account to the club as well, and note when it renews.
-7. Move the sign-up form and the contact address to club accounts, and update `settings.yml` if they change.
-8. Have the new keeper edit a page and publish it while you watch.
-9. Give the new keeper access to the private `memory-club-hq` repository. They can't change the technique pages without it.
-10. Remove the access of anyone who has left.
+The person who made this site owns it: this repository, the domain and the site's own words, drawings and design. The Sierra College club uses it with the owner's permission. The club doesn't own it, so it isn't handed over when officers change.
+
+## Let someone help run the site
+
+1. Agree with the owner on what the person will do.
+2. Ask them to turn on two-factor sign-in for their GitHub account.
+3. Add them under **Settings → Collaborators**. The repository and the domain stay with the owner.
+4. Have them edit a page and publish it while you watch.
+5. If they'll change the technique pages, the owner also gives them access to the private `memory-club-hq` repository. Those pages can't be changed without it.
+6. Remove the access of anyone who has left.
+
+The club's sign-up form and its answers belong to the club. When officers change, give the new officers access to them, and update `settings.yml` if the join link or contact address changes.
 
 ## For someone who codes
 
