@@ -30,13 +30,13 @@ The one exception is high school students in Dual Enrollment or Academic Enrichm
 
 {% include "meetings.njk" %}
 
-We’ll meet in person on campus, with a faculty advisor in the room.
+We’ll meet in person on campus, with a faculty advisor once we have one.
 
 At the first meeting, we’ll ask which classes you’re taking and practice on those. After that, each meeting will cover one technique, and you’ll use it on your own notes.
 
 ### At meetings, you can:
 
-- use any [“Without pictures”](/accessibility/#you-dont-need-to-see-pictures-in-your-head) version, without giving a reason
+- use [a version without mental pictures](/accessibility/#you-dont-need-to-see-pictures-in-your-head), without giving a reason
 - pass when it’s your turn to share or recall
 - answer in writing, aloud, or only to yourself
 - step out and come back

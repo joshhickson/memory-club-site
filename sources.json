@@ -6243,7 +6243,7 @@
    "page": "start-here",
    "section": "Why it matters",
    "kind": "p",
-   "text": "The usual way to study can fool you. In a survey of 177 college students, 84% said they reread their notes or textbook. Rereading makes a page look familiar, and that's easy to mistake for knowing it. Then the exam asks you to answer with the page closed.",
+   "text": "The usual way to study can fool you. In a survey of 177 college students, 84% said they reread their notes or textbook. Rereading makes a page look familiar, and that's easy to mistake for knowing it. Then you need to remember it with the page closed, on a test or in a conversation.",
    "links": [
     {
      "Covers": "The usual way to study can fool you.",
@@ -6272,10 +6272,10 @@
      "Direct link": "https://learningcenter.unc.edu/tips-and-tools/enhancing-your-memory/"
     },
     {
-     "Covers": "Then the exam asks you to answer with the page closed.",
+     "Covers": "Then you need to remember it with the page closed, on a test or in a conversation.",
      "Claim": "how to do it",
      "Source": "ucsd-retrieval",
-     "Says": "backs it",
+     "Says": "backs some of it",
      "Where in it": "the page",
      "Direct link": "https://psychology.ucsd.edu/undergraduate-program/undergraduate-resources/academic-writing-resources/effective-studying/retrieval-practice.html"
     }

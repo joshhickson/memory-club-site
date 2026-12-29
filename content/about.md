@@ -15,5 +15,5 @@ A community, on campuses and beyond, where people learn how to use their memory 
 
 ## What’s here
 
-- **This website:** guides to [ten techniques](/techniques/), [templates](/templates/) you can print or fill in, and [the research](/evidence/) behind them. There’s also [study material](/student-resources/) for some college courses.
+- **This website:** guides to [ten techniques](/techniques/), [templates](/templates/) you can print or fill in, and [the research](/evidence/) behind them. There’s also [study material](/student-resources/) for college courses, starting with Calculus 1.
 - **Local clubs:** groups that meet in person to practice the techniques together. The first one is getting started at [Sierra College](/clubs/sierra-college/). You don’t need a club to use the site.

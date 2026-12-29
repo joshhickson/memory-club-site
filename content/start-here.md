@@ -11,7 +11,7 @@ School and work give you a lot to remember, but you may never have been shown ho
 
 ## Why it matters
 
-**The usual way to study can fool you.** In a [survey of 177 college students](/evidence/#retrieval-practice), 84% said they reread their notes or textbook. Rereading makes a page look familiar, and that's easy to mistake for knowing it. Then the exam asks you to answer with the page closed.
+**The usual way to study can fool you.** In a [survey of 177 college students](/evidence/#retrieval-practice), 84% said they reread their notes or textbook. Rereading makes a page look familiar, and that's easy to mistake for knowing it. Then you need to remember it with the page closed, on a test or in a conversation.
 
 In [one study](/evidence/#retrieval-practice), one group of college students kept rereading a passage. Another group read it, then practiced recalling it. A week later, the rereaders remembered 40% of it. The group that practiced recalling remembered 61%.
 

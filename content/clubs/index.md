@@ -10,6 +10,6 @@ A local club meets in person to practice the techniques on this site together. Y
 
 This is the only club so far. If you can’t join it, everything on this site is still free to use on your own. [Start Here](/start-here/) helps you pick a technique.
 
-## For club meetings
+## For a study group or a club
 
 The [Exit Ticket](/templates/exit-ticket/) is a one-page sheet for the last five minutes of a meeting. It has three short questions and a card for your review dates.
