@@ -49,7 +49,7 @@ What are you trying to learn?
 | **A definition or theorem you need word for word** | [Exact wording](/techniques/retrieval-practice/#when-the-wording-has-to-be-exact), on the retrieval practice page |
 | **Anything you don't want to forget,** whether or not there's a test | [Retrieval practice](/techniques/retrieval-practice/), then [spaced review](/techniques/spaced-review/) |
 
-**Not sure?** Start with [retrieval practice](/techniques/retrieval-practice/). It works for almost any subject, and it's one of the two techniques here with the [strongest research](/evidence/#strong-evidence) behind it. The other is spaced review.
+**Not sure?** Start with [retrieval practice](/techniques/retrieval-practice/). You can use it for almost any subject, and it's one of the two techniques here with the [strongest research](/evidence/#strong-evidence) behind it. The other is spaced review.
 
 ## Try it yourself
 

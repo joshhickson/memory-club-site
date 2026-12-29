@@ -6804,10 +6804,19 @@
    "page": "start-here",
    "section": "Find your technique",
    "kind": "p",
-   "text": "Not sure? Start with retrieval practice. It works for almost any subject, and it's one of the two techniques here with the strongest research behind it. The other is spaced review.",
+   "text": "Not sure? Start with retrieval practice. You can use it for almost any subject, and it's one of the two techniques here with the strongest research behind it. The other is spaced review.",
    "links": [
     {
-     "Covers": "Start with retrieval practice. It works for almost any subject, and it's one of the two techniques here with the strongest research behind it.",
+     "Covers": "You can use it for almost any subject,",
+     "Claim": "how to do it",
+     "Method": "retrieval-practice",
+     "Source": "dunlosky-teachers",
+     "Says": "backs it",
+     "Where in it": "the page",
+     "Direct link": "https://www.aft.org/ae/fall2013/dunlosky"
+    },
+    {
+     "Covers": "Start with retrieval practice. You can use it for almost any subject, and it's one of the two techniques here with the strongest research behind it.",
      "Claim": "it works",
      "Method": "retrieval-practice",
      "Source": "dunlosky-2013",
