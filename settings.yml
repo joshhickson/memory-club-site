@@ -1,38 +1,29 @@
 # ─────────────────────────────────────────────────────────────
-#  CLUB SETTINGS: the one file for facts that may change
+#  SITE SETTINGS: the one file for facts that may change
 # ─────────────────────────────────────────────────────────────
 #  * Change only what is between the quotation marks.
 #  * Leave "" (empty) for anything not decided. The site will say
-#    "To be announced".
+#    that it's to be announced.
 #  * Lines that start with # are notes. The site ignores them.
 
-# The club's name, everywhere on the site.
+# The site's name, on every page.
 name: "Memory Club"
 
-# Shown after the name in the page title, header and social cards.
-# Once the club is chartered, change this to "" to remove the label. Also update
-# intro, intro_short and disclaimer below, and "What 'Interest Group' means" in content/about.md.
-status_label: "Interest Group"
-
 # The big line on the home page, and the sentence under it.
-tagline: "Memory techniques for college students"
-description: "Free guides that help you memorize course material, so you can do better in your classes."
+tagline: "Memory techniques anyone can use"
+description: "Free guides to help you remember what you’re learning, for a class, for work or for yourself."
 
-# Who the club is for, in a sentence or two. Shown on the home and About
-# pages, and at the end of each technique and template.
-intro: "We’re a new, student-run club, and any college student can use this site. We’re not an official college club yet. You don’t need any experience or a good memory."
+# Shown under those on the home page, and at the end of each technique and template.
+intro: "You don’t need any experience or a good memory."
 
-# A shorter version, shown at the top of each technique and template.
-intro_short: "Free memory and study techniques for college students, from a new student-run club."
+# Shown at the top of each technique and template.
+intro_short: "Free memory and study techniques for anyone."
 
 # Shown at the bottom of every page.
-disclaimer: "Student-run interest group. Not an official college club or website."
+disclaimer: "Memory Club is independent. No college runs it or has approved it."
 
-# Where people can reach the club. Use a club address, not a personal one.
+# Where people can reach us. Use a shared address, not a personal one.
 contact_email: ""
-
-# The full link to the sign-up form. It must start with https://
-join_link: ""
 
 # The full link to the form where students ask for study material for a course.
 # It shows on the Student Resources page. It must start with https://
@@ -43,9 +34,21 @@ course_request_link: "https://docs.google.com/forms/d/e/1FAIpQLSeB5zsJ5_mRTxGAHd
 # If this is empty, publishing uses the address GitHub gives the site.
 address: "https://memoryclub.org/"
 
-# Keep this false until the club is ready to be public. While it is false,
+# Keep this false until the site is ready to be public. While it is false,
 # search engines are told to stay away and the publish button refuses to run.
 launched: true
+
+# ─────────────────────────────────────────────────────────────
+#  THE SIERRA COLLEGE CLUB: shown only on that club's own page
+# ─────────────────────────────────────────────────────────────
+
+# The college's label for a group that has told the college it's starting a club.
+# On the day the club does that, make this "Interest Group". The page will then
+# show the label and explain it. Once the club is official, make it "" again.
+club_label: ""
+
+# The full link to the club's sign-up form. It must start with https://
+join_link: ""
 
 # The usual time and place, once they are known.
 usual_meeting:

@@ -8,9 +8,11 @@ const base = fs.readFileSync("settings.yml", "utf8");
 const minimal = (extra) => `name: "Test Club"\nlaunched: false\n${extra}`;
 
 test("the real settings file is valid", () => assert.ok(parseSettings(base).name));
-test("the label joins the name, and an empty label removes it", () => {
-  assert.equal(parseSettings(minimal('status_label: "Interest Group"')).fullName, "Test Club – Interest Group");
-  assert.equal(parseSettings(minimal('status_label: ""')).fullName, "Test Club");
+test("the local club's label is a setting of its own, and stays out of the site's name", () => {
+  const s = parseSettings(minimal('club_label: " Interest Group "'));
+  assert.equal(s.club_label, "Interest Group");
+  assert.equal(s.name, "Test Club");
+  assert.equal(parseSettings(minimal("")).club_label, "");
 });
 test("the address sets the path for a project site and a custom domain", () => {
   assert.equal(parseSettings(minimal('address: "https://example.github.io/club"')).pathPrefix, "/club/");

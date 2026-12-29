@@ -41,4 +41,4 @@ description: Ten number pegs, with space for one numbered list.
 
 **Without pictures:** use the rhyme pegs. In the last column, write one short line to say aloud.
 
-*{club and label}. Student-run club.*
+*{club}. memoryclub.org*

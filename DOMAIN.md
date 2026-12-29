@@ -1,6 +1,6 @@
 # The site's domain: memoryclub.org
 
-**Created:** 2026-12-22 · **Updated:** 2026-12-28
+**Created:** 2026-12-22 · **Updated:** 2026-12-29
 
 The site's address is `https://memoryclub.org/`. `www.memoryclub.org` sends people there. The domain is registered at GoDaddy until 2027-12-22.
 
@@ -18,7 +18,7 @@ The steps stay here for whoever sets this up again, for example after a move to 
 4. GitHub shows a TXT record. In GoDaddy, open the domain's **DNS** page and add it. For the name, enter only the part before `.memoryclub.org`.
 5. Back on GitHub, click **Verify**. The record can take up to 24 hours to show up. Leave it in GoDaddy afterwards.
 
-This stops anyone else on GitHub from publishing a site at the club's domain.
+This stops anyone else on GitHub from publishing a site at this domain.
 
 ## Part 2: Connect it (at launch)
 
@@ -50,7 +50,7 @@ On GoDaddy's **DNS** page:
 
 - `https://memoryclub.org/` opens the site, with a padlock.
 - `http://memoryclub.org/` and `https://www.memoryclub.org/` both end up there.
-- A shared link shows the club's picture and name.
+- A shared link shows the site's picture and name.
 
 ## Later
 

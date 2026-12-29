@@ -50,4 +50,4 @@ description: Turn a list of up to ten items into one chain of small scenes.
 
 **Without pictures:** write each link as a sentence of five words or so, with a strong verb. Read the chain aloud, then say it with the page covered.
 
-*{club and label}. Student-run club.*
+*{club}. memoryclub.org*

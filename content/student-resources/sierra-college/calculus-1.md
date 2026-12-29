@@ -484,4 +484,4 @@ New to this? Read Calculus Volume 1, [section 3.5](https://openstax.org/books/ca
 
 ## About these sheets
 
-Version 1, December 2026. Made by {club}, a student-run interest group. A computer math program checked every answer. If you find a mistake, [tell us](/student-resources/#ask-for-a-course).
+Version 1, December 2026. Made by {club}. A computer math program checked every answer. If you find a mistake, [tell us](/student-resources/#ask-for-a-course).

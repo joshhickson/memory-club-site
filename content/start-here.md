@@ -1,13 +1,13 @@
 ---
 title: Start Here
-description: Why memory techniques help with your classes, how they work, and which one fits what you're studying.
+description: Why memory techniques help, how they work, and which one fits what you're learning.
 ---
 
 # Start Here
 
-Your classes give you a lot to remember, but you may never have been shown how to remember it. This page explains why it's worth learning, how it works, and which technique fits what you're studying now.
+School and work give you a lot to remember, but you may never have been shown how to remember it. This page explains why it's worth learning, how it works, and which technique fits what you're learning now.
 
-**On this page:** [why it matters](#why-it-matters) · [how it works](#how-it-works) · [find your technique](#find-your-technique) · [try it on your next test](#try-it-on-your-next-test) · [what it can't do](#what-it-cant-do)
+**On this page:** [why it matters](#why-it-matters) · [how it works](#how-it-works) · [find your technique](#find-your-technique) · [try it yourself](#try-it-yourself) · [what it can't do](#what-it-cant-do)
 
 ## Why it matters
 
@@ -40,24 +40,24 @@ What are you trying to learn?
 |---|---|
 | **A list in order,** such as stages or steps | [Link method](/techniques/link-method/) |
 | **A numbered list,** when you need to know what number 8 is | [Peg system](/techniques/peg-system/) |
-| **The main points of an essay or a long topic** | [Method of loci](/techniques/method-of-loci/), also called a memory palace |
+| **The main points of a talk, an essay or a long topic** | [Method of loci](/techniques/method-of-loci/), also called a memory palace |
 | **New words** that sound like noise, such as medical terms or a new language | [Substitute words](/techniques/substitute-words/) |
 | **A long list in no special order** | [Chunking](/techniques/chunking/) |
 | **A formula you keep getting wrong** | [Formula images](/techniques/formula-images/) |
 | **Problems that look alike,** when you can't tell which method to use | [Interleaving](/techniques/interleaving/) |
-| **People's names,** in class or in your textbook | [Names and faces](/techniques/names-and-faces/) |
+| **People's names,** at work, in class or in a textbook | [Names and faces](/techniques/names-and-faces/) |
 | **A definition or theorem you need word for word** | [Exact wording](/techniques/retrieval-practice/#when-the-wording-has-to-be-exact), on the retrieval practice page |
-| **Anything that will be on a test** | [Retrieval practice](/techniques/retrieval-practice/), then [spaced review](/techniques/spaced-review/) |
+| **Anything you don't want to forget,** whether or not there's a test | [Retrieval practice](/techniques/retrieval-practice/), then [spaced review](/techniques/spaced-review/) |
 
-**Not sure?** Start with [retrieval practice](/techniques/retrieval-practice/). It works with notes from almost any class, and it's one of the two techniques here with the [strongest research](/evidence/#strong-evidence) behind it. The other is spaced review.
+**Not sure?** Start with [retrieval practice](/techniques/retrieval-practice/). It works for almost any subject, and it's one of the two techniques here with the [strongest research](/evidence/#strong-evidence) behind it. The other is spaced review.
 
-## Try it on your next test
+## Try it yourself
 
-1. Look at what's on your next test. Pick one part you find hard to remember.
+1. Pick one thing you find hard to remember, such as part of your next test, words in a new language or people's names at work.
 2. Find it in the table above, and read the first example on that technique's page.
 3. Use the steps on your own notes. Keep it small, such as one list or one page.
 4. The next day, close your notes and see what you still know. Fix what you missed.
-5. [Pick a few more days](/techniques/spaced-review/#pick-your-days) to do that again before the test.
+5. [Pick a few more days](/techniques/spaced-review/#pick-your-days) to do that again.
 
 Use one technique for a week or so before you add another.
 

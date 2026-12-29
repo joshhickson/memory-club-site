@@ -1,6 +1,6 @@
-# Decisions: club website
+# Decisions: Memory Club website
 
-**Created:** 2026-12-22 · **Updated:** 2026-12-24
+**Created:** 2026-12-22 · **Updated:** 2026-12-29
 
 Choices made while building, by S6a Bricks. None was confirmed by the user unless it says so.
 
@@ -27,7 +27,7 @@ Choices made while building, by S6a Bricks. None was confirmed by the user unles
 | 18 | New colors, taken from the user's screenshot: cream, greens, lime, amber and teal, with no purple (2026-12-22) | The user's choice |
 | 19 | Everyone starts with light colors. A button in the header switches to dark, and the visitor's own browser remembers it. It uses one saved value, `theme`; `npm run check` still blocks any other storage | The user's choice (hub D-37). Without saving, the switch would reset on every page |
 | 20 | New Home, About and Join wording: a headline that says what the site is, the user's mission and vision, and a shorter "Who can join". The three quick wins left the home page | The user's review, in the hub's `website-review-log.md`. This replaces the old approved wording |
-| 21 | Sierra College is named only on the Join page and in Student Resources | Hub D-36 and D-60 |
+| 21 | Sierra College is named only where it's needed: the clubs pages, About and Student Resources | Hub D-36, D-60 and D-119 |
 | 22 | The site uses the brain-and-house logo the user supplied on 2026-12-22, redrawn as vector art. `theme/assets/logo.svg` is the full logo; the header and browser tab use a simpler version (`mark-small.njk`, `icon.svg`) that stays clear when small | The user asked for the icons, the house and the branding to be reworked, and gave the logo |
 | 23 | The home page house is the logo opened up: brain, gable, keyhole door, chimney. The ten room drawings were redrawn with one line weight and four main object colors, and one main idea each | So the house, the drawings and the logo look like one set |
 | 24 | Dark green and rust now come from the logo. Main buttons are dark green, and wall colors are slightly softer. The club's name is in bold capitals, as in the logo; headings keep Caprasimo | Session's choice, to match the logo |
@@ -41,6 +41,12 @@ Choices made while building, by S6a Bricks. None was confirmed by the user unles
 | 32 | Source Mode's labels share four of the rooms' colors. The outlines of its switch, buttons and notes are black in light mode and green in dark mode | The labels follow when a room's color changes. On the dark page, a black outline or even the green of the page dividers is too faint for something you can press |
 | 33 | Retrieval practice and spaced review come first, on the Techniques page and in the house. Method of Loci is third, and the rest keep their order | The first two have the strongest evidence: the user's choice (hub D-33). Method of Loci is third because it has the widest drawing, and the house gives it a wide room |
 | 34 | The front door moved from the roof to the ground floor, between the last two rooms, with a "Start Here" sign that opens that page. A window took its place in the roof. The door is a link of its own, after the list of ten rooms | The user approved this picture on 2026-12-24. The ten drawings stayed the same, because each has to explain its technique to someone who has never heard of a memory palace. The logo keeps its door |
+| 35 | The site is for anyone, not only college students. New headline, first lines, mission, vision, About and footer, and Start Here speaks to people in or out of school (2026-12-29) | The user's new goal (hub D-119). They approved the words before anything was built. Replaces the wording in 16 and 20 |
+| 36 | Meetings and Join became one Clubs page, with a page for each club under it. Signing up, meetings, officer roles and what people can do at meetings are only on the club's own page. The "Next meeting" box left the home page | So the rest of the site can speak to anyone, and a college's rules apply to one page. Replaces 17. The minute-by-minute meeting plan is gone, because the first meeting now follows who shows up (hub D-106) |
+| 37 | `/join/` and `/meetings/` still work. Each sends people straight to the Sierra College page, with no script | The club's flyer has a code that opens `/join/` |
+| 38 | "Interest Group" is off the whole site until the club is declared. `club_label` brings it back, on the club's own page only, and `npm run check` stops if the words show up anywhere else | The user's choice (hub D-118) |
+| 39 | The Exit Ticket keeps its address, but the Clubs page links to it instead of the Templates page | It's for meetings |
+| 40 | The home page's browser title is its headline and the site's name | Without the label, the title was only "Memory Club", which doesn't say what the site is |
 
 ## Changes to S5's text
 

@@ -65,4 +65,4 @@ Sets to look at again in about 3 weeks, and the day before the test: ___________
 
 </div>
 
-*{club and label}. Student-run club.*
+*{club}. memoryclub.org*

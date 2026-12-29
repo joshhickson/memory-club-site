@@ -51,4 +51,4 @@ description: Ten stops along a route you know, with one thing to remember at eac
 
 **Without pictures:** skip the sketch. Use the last column for a sound, a texture, or one sentence to say at each stop.
 
-*{club and label}. Student-run club.*
+*{club}. memoryclub.org*

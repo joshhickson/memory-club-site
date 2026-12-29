@@ -7,11 +7,10 @@ import { explain } from "./scripts/compare-lines.mjs";
 
 const club = loadSettings();
 // The source list is made from the lines of these pages. Its script sets LIST_LINES to a file name, and the build writes
-// the lines there, exactly as it sees them. {club} stays as it is, so a new club name in settings.yml doesn't change a line.
+// the lines there, exactly as it sees them. {club} stays as it is, so a new name in settings.yml doesn't change a line.
 const listTo = process.env.LIST_LINES;
-// Used in Markdown pages: {club} is the club's name, {club and label} adds "Interest Group" while it applies,
-// and {intro} is the sentence about who the club is for.
-const fillNames = (text) => (listTo ? text : text.replaceAll("{club}", club.name).replaceAll("{club and label}", club.fullName).replaceAll("{intro}", club.intro));
+// Used in Markdown pages: {club} is the site's name.
+const fillNames = (text) => (listTo ? text : text.replaceAll("{club}", club.name));
 
 // Where each line comes from. The list is made in the private memory-club-hq repo; don't edit it by hand.
 function readSources() {
@@ -121,10 +120,11 @@ export default function (config) {
   config.addFilter("beside", (pages, slug, step) => pages[pages.findIndex((p) => p.fileSlug === slug) + step]);
   config.addFilter("bySlug", (pages, slug) => pages.find((p) => p.fileSlug === slug));
 
+  // The lists of techniques and templates. A template marked "for_clubs" is for club meetings, so the Clubs page links to it instead.
   for (const kind of ["techniques", "templates"]) {
     config.addCollection(kind, (api) =>
       api.getFilteredByGlob(`content/${kind}/*.md`)
-        .filter((p) => p.fileSlug !== kind)
+        .filter((p) => p.fileSlug !== kind && !p.data.for_clubs)
         .sort((a, b) => a.data.order - b.data.order));
   }
 

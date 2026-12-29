@@ -10,7 +10,10 @@ export const club = loadSettings();
 const TYPES = { ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript", ".svg": "image/svg+xml", ".woff2": "font/woff2", ".png": "image/png", ".pdf": "application/pdf" };
 
 export const files = fs.readdirSync("_site", { recursive: true }).map((f) => f.replaceAll("\\", "/")).filter((f) => fs.statSync(`_site/${f}`).isFile());
-export const pages = files.filter((f) => f.endsWith(".html")).map((f) => `/${f.replace(/index\.html$/, "")}`).sort();
+// An old address, such as /join/, sends people to a page's new address straight away, so there's nothing on it to look at.
+const [old, current] = [true, false].map((yes) => files.filter((f) => f.endsWith(".html") && fs.readFileSync(`_site/${f}`, "utf8").includes('http-equiv="refresh"') === yes)
+  .map((f) => `/${f.replace(/index\.html$/, "")}`).sort());
+export { old as moved, current as pages };
 
 export async function serve() {
   const server = http.createServer((req, res) => {

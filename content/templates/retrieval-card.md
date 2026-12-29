@@ -92,4 +92,4 @@ Two more cards go with this one: "What is the product rule?" and "When can I use
 
 **Without pictures:** leave the hook blank or use a phrase. For an audio card, record the question, leave five seconds of silence, then record the answer.
 
-*{club and label}. Student-run club.*
+*{club}. memoryclub.org*

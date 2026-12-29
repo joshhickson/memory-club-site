@@ -1,7 +1,7 @@
 // Checks the built site. Run it with: npm run check
 import fs from "node:fs";
 import { createRequire } from "node:module";
-import { club, files, pages, serve, openBrowser, pool } from "./browser.mjs";
+import { club, files, pages, moved, serve, openBrowser, pool } from "./browser.mjs";
 
 const axePath = createRequire(import.meta.url).resolve("axe-core/axe.min.js");
 const problems = [];
@@ -13,9 +13,9 @@ const fileOf = (p) => p.slice(1) + (p.endsWith("/") ? "index.html" : "");
 const BANNED = [/guaranteed a\b/i, /easily memoriz/i, /photographic memory/i, /all research shows/i, /professors will have to change/i,
   /proven to raise grades/i, /scientifically proven system/i, /doubles? your memory/i, /remember it for months/i, /\b50% better/i, /20 (to|–|-) ?30% better/i];
 const TRACKERS = /google-analytics|googletagmanager|gtag\(|plausible|fathom|matomo|hotjar|facebook\.net|document\.cookie|localStorage|sessionStorage|sendBeacon/i;
-const ids = Object.fromEntries(pages.map((p) => [p, new Set([...read(fileOf(p)).matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]))]));
+const ids = Object.fromEntries([...pages, ...moved].map((p) => [p, new Set([...read(fileOf(p)).matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]))]));
 let links = 0;
-for (const p of pages) {
+for (const p of [...pages, ...moved]) {
   const html = read(fileOf(p));
   for (const [, tag, attr, raw] of html.matchAll(/<(\w+)[^>]*?\s(href|src)="([^"]*)"/g)) {
     links++;
@@ -30,6 +30,7 @@ for (const p of pages) {
     if (!url.pathname.startsWith(club.pathPrefix)) { fail(p, `link misses the site's address: ${href}`); continue; }
     const target = `/${decodeURIComponent(url.pathname.slice(club.pathPrefix.length))}`;
     if (!files.includes(fileOf(target))) fail(p, `broken link: ${href}`);
+    else if (target !== p && moved.includes(target)) fail(p, `link to an old address: ${href}`);
     else if (url.hash && !ids[target]?.has(decodeURIComponent(url.hash.slice(1)))) fail(p, `link to a missing section: ${href}`);
   }
   const all = [...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
@@ -38,13 +39,16 @@ for (const p of pages) {
     if (!inside.replace(/<[^>]+>/g, "").trim()) fail(p, "a menu or list is empty");
   }
   const title = html.match(/<title>([^<]*)/)[1];
-  if (!title.includes(club.fullName)) fail(p, `the page title doesn't include "${club.fullName}"`);
+  if (!title.includes(club.name)) fail(p, `the page title doesn't include "${club.name}"`);
   if (!html.includes(club.disclaimer)) fail(p, "the disclaimer is missing");
   if (/name="robots" content="noindex/.test(html) === club.launched) fail(p, "the search engine setting doesn't match \"launched\"");
 }
 for (const f of files.filter((f) => /\.(html|css|js|svg|txt)$/.test(f))) {
   const text = read(f);
   for (const b of BANNED) if (b.test(text)) fail(f, `banned phrase: ${b.source}`);
+  // The site is for anyone. The college's label is only for a local club that has declared itself: on that club's own page,
+  // and on the old addresses that lead to it.
+  if (/interest group/i.test(text) && !(club.club_label && (f.startsWith("clubs/") || moved.some((p) => fileOf(p) === f)))) fail(f, "says “Interest Group”");
   // The light and dark switch may remember a visitor's choice in their own browser. Nothing else may store anything.
   if (TRACKERS.test(f === "assets/theme.js" ? text.replaceAll(/localStorage\.(get|set)Item\("theme"/g, "") : text)) fail(f, `looks like a tracker or stored data: ${text.match(TRACKERS)[0]}`);
   if (f.endsWith(".css") && /url\(["']?(https?:)?\/\//.test(text)) fail(f, "loads something from another site");
@@ -115,6 +119,18 @@ await pool(pages.filter((p) => /^\/([\w-]+\/)?$/.test(p)).map((p) => async () =>
   await ctx.close();
 }
 
+// Old addresses still lead somewhere, with JavaScript off too. The club's printed flyer has a code that opens /join/.
+for (const p of ["/join/", "/meetings/"]) if (!moved.includes(p)) fail(p, "this old address doesn't lead to the page that replaced it");
+await pool(moved.map((p) => async () => {
+  const [, to] = /http-equiv="refresh" content="0; url=([^"]*)"/.exec(read(fileOf(p))) ?? [], [address, section] = (to ?? "").split("#");
+  const target = `/${address.slice(club.pathPrefix.length)}`;
+  if (!pages.includes(target) || (section && !ids[target].has(section))) return fail(p, `leads to a page or section that isn't there: ${to}`);
+  const page = await browser.newPage({ javaScriptEnabled: false });
+  await page.goto(server.at(p));
+  await page.waitForURL(server.origin + to, { timeout: 5000 }).catch(() => fail(p, `a visitor ends up at ${page.url()}, not ${to}`));
+  await page.close();
+}));
+
 // ---- 3. Printables fit one Letter page ----
 const sheets = pages.filter((p) => read(fileOf(p)).includes('<article class="sheet'));
 await pool(sheets.map((p) => async () => {
@@ -142,8 +158,11 @@ await pool(sheets.map((p) => async () => {
 // Every line's labels are there, and links keep the mode as it is: on pages with sources showing they lead to more of them.
 const { parts } = JSON.parse(fs.readFileSync("sources.json", "utf8"));
 const addressOf = (line) => `/${line.page.replace(/\/index$/, "")}/`;
-// Which page shows a line. A technique's or template's description shows in the list of them.
-const sourced = Object.groupBy(Object.entries(parts), ([id, line]) => (id.endsWith(".summary") ? /^\/(techniques|templates)\/(?=.)/.exec(addressOf(line))?.[0] ?? "nowhere" : addressOf(line)));
+// Which page shows a line. A technique's or template's description shows in the list of them. The Exit Ticket isn't in the
+// list, because it's for club meetings: the Clubs page links to it.
+const listOf = (address) => (address === "/templates/exit-ticket/" ? null : /^\/(techniques|templates)\/(?=.)/.exec(address)?.[0]) ?? "nowhere";
+const sourced = Object.groupBy(Object.entries(parts), ([id, line]) => (id.endsWith(".summary") ? listOf(addressOf(line)) : addressOf(line)));
+if (!pages.includes("/clubs/") || !read("clubs/index.html").includes("/templates/exit-ticket/")) fail("/clubs/", "there's no link to the Exit Ticket");
 const withSources = [...new Set(Object.values(parts).map(addressOf))];
 let labels = 0;
 const wording = (p) => /<main[\s\S]*<\/main>/.exec(read(fileOf(p)))[0]

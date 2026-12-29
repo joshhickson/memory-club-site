@@ -2,7 +2,7 @@
   "name": "memory-club-site",
   "version": "1.0.0",
   "private": true,
-  "description": "A small static website for a student memory club",
+  "description": "memoryclub.org: free memory techniques anyone can use",
   "type": "module",
   "engines": {
     "node": ">=22"

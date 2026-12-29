@@ -1,10 +1,10 @@
 # Memory Club website
 
-**Created:** 2026-12-22 · **Updated:** 2026-12-28
+**Created:** 2026-12-22 · **Updated:** 2026-12-29
 
-A small website for a student memory club. You can run it from GitHub in a web browser, with nothing to install and no code to write. There's one exception: changing the words on the technique pages, the templates, Start Here or Evidence takes a computer that's set up for it. See [Source Mode](#source-mode).
+[memoryclub.org](https://memoryclub.org/): free memory techniques anyone can use. Local clubs use the site too, and each has [a page of its own](#local-clubs). You can run it from GitHub in a web browser, with nothing to install and no code to write. There's one exception: changing the words on the technique pages, the templates, Start Here or Evidence takes a computer that's set up for it. See [Source Mode](#source-mode).
 
-- **`settings.yml`** holds every fact that may change: the club's name, its label, meetings, the join link, the contact address and the site's address.
+- **`settings.yml`** holds every fact that may change: the site's name, headline, address and contact address, and the Sierra College club's label, sign-up link and meetings.
 - **`content/`** holds the words, one file per page.
 - **`theme/`** holds the design. You can leave it alone.
 - **`sources.json`** says where each line comes from. A script makes it, so don't edit it by hand. See [Source Mode](#source-mode).
@@ -20,9 +20,11 @@ Saving a change here doesn't change the public site. The public site changes onl
 5. Click **Commit changes**, say what you changed, and confirm.
 6. [Publish the change](#publish-a-change).
 
-`## ` starts a heading, `- ` starts a list item, `**bold**` makes bold text, and `[words](/join/)` makes a link. Write `{club}` where you want the club's name.
+`## ` starts a heading, `- ` starts a list item, `**bold**` makes bold text, and `[words](/clubs/)` makes a link. Write `{club}` where you want the site's name.
 
 ## Add a meeting
+
+Meetings show on the Sierra College club's page.
 
 1. Open `settings.yml` and click the pencil button.
 2. Find `meetings:` near the bottom. For the first meeting only, delete the `[]` after it.
@@ -53,12 +55,21 @@ Source Mode is the switch that shows where each line comes from. It's on the ten
 
 In a hurry? Put the old words back, and the site will publish.
 
-To keep the new words, you need a computer with the club's private `memory-club-hq` repository beside this one, plus Python and Node:
+To keep the new words, you need a computer with the private `memory-club-hq` repository beside this one, plus Python and Node:
 
 1. Run `npm install` in this folder, if you haven't yet.
 2. Follow "When a page changes" in `memory-club-hq/sources/README.md`. That makes a new `sources.json`.
 3. Commit `sources.json` here, together with the page.
 4. [Publish the change](#publish-a-change).
+
+## Local clubs
+
+The site speaks to anyone. Everything about joining, meetings and officers goes on a club's own page, in `content/clubs`. The Clubs page lists them. So far there's one, for Sierra College.
+
+- **On the day the Sierra College club is declared,** set `club_label` in `settings.yml` to `"Interest Group"`. The page then shows the college's label and explains it. When the sign-up form opens, add its link as `join_link`.
+- **When the college makes it an official club,** set `club_label` back to `""`, and change the first line of `content/clubs/sierra-college.md` and its description.
+- **`memoryclub.org/join` and `/meetings` are old addresses.** They send people to the Sierra College page. Keep `/join` working: the club's printed flyer has a code that opens it.
+- **The Exit Ticket** is a worksheet for club meetings. It says `for_clubs: true`, so the Clubs page links to it and the Templates page doesn't list it.
 
 ## Student Resources
 
@@ -72,19 +83,17 @@ To keep the new words, you need a computer with the club's private `memory-club-
 
 ## Launch the site for the first time
 
-**Don't start until the club has decided to go public.** Get the club's OK for step 4 in particular: it makes everything in this repository public, including its history and the names on past commits.
+**Don't start until the site's owner has decided to go public.** Get their OK for step 4 in particular: it makes everything in this repository public, including its history and the names on past commits.
 
 1. Finish the words. No page may contain `[CHECK]` or `[Placeholder`, and no page may say `placeholder: true` at the top. Publishing stops if one does.
 2. Read `QUESTIONS.md` and settle what's open.
-3. In `settings.yml`, fill in `join_link` and `contact_email`. `address` is already set to the club's domain. If you won't use that domain, make it `""`.
+3. In `settings.yml`, fill in `contact_email`. `address` is already set to the site's domain. If you won't use that domain, make it `""`.
 4. In **Settings → General → Danger Zone**, change the repository's visibility to public. GitHub's free plan needs this for a website.
 5. In **Settings → Pages**, under "Build and deployment", set **Source** to **GitHub Actions**.
-6. If the club has its own domain, enter it under **Custom domain** on the same page and click **Save**. Only then change the domain's DNS records, using the table in `DOMAIN.md`. Wait until GitHub says the check passed, then turn on **Enforce HTTPS**.
+6. If the site has its own domain, enter it under **Custom domain** on the same page and click **Save**. Only then change the domain's DNS records, using the table in `DOMAIN.md`. Wait until GitHub says the check passed, then turn on **Enforce HTTPS**.
 7. In `settings.yml`, change `launched: false` to `launched: true`.
 8. Follow [Publish a change](#publish-a-change).
-9. Open the site on a phone and a computer, and try the join link.
-
-When the club is chartered, change `status_label` to `""`. Also update `intro`, `intro_short`, `disclaimer` and the "Interest Group" section of `content/about.md`. Then publish again.
+9. Open the site on a phone and a computer, and try a few links.
 
 ## Who owns the site
 
@@ -101,7 +110,7 @@ The person who made this site owns it: this repository, the domain and the site'
 5. If they'll change the technique pages, the owner also gives them access to the private `memory-club-hq` repository. Those pages can't be changed without it.
 6. Remove the access of anyone who has left.
 
-The club's sign-up form and its answers belong to the club. When officers change, give the new officers access to them, and update `settings.yml` if the join link or contact address changes.
+The club's sign-up form and its answers belong to the club. When officers change, give the new officers access to them, and update `join_link` in `settings.yml` if the form changes.
 
 ## For someone who codes
 

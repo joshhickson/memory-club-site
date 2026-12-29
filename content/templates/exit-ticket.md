@@ -1,6 +1,7 @@
 ---
 title: Exit Ticket
 order: 6
+for_clubs: true
 description: Three short questions for the last five minutes of a club meeting, plus a card for your review dates.
 ---
 
@@ -72,4 +73,4 @@ Test yourself again 1, 3 and 7 days from today. Each time, recall first and chec
 
 </div>
 
-*{club and label}. Student-run club.*
+*{club}. memoryclub.org*

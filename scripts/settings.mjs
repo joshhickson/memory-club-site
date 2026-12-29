@@ -4,7 +4,7 @@ import path from "node:path";
 import * as yaml from "js-yaml";
 
 export const TBA = "To be announced";
-const TEXT = ["name", "status_label", "tagline", "description", "intro", "intro_short", "disclaimer", "contact_email", "join_link", "course_request_link", "address"];
+const TEXT = ["name", "tagline", "description", "intro", "intro_short", "disclaimer", "contact_email", "course_request_link", "address", "club_label", "join_link"];
 const MEETING = ["date", "time", "room", "topic", "technique", "slides"];
 
 export function markdownFiles(dir = "content") {
@@ -72,7 +72,6 @@ export function parseSettings(source, env = {}) {
   s.meetings.sort((a, b) => a.date.localeCompare(b.date));
 
   if (problems.length) throw new Error(`settings.yml needs fixing:\n${problems.map((p) => `  - ${p}`).join("\n")}`);
-  s.fullName = s.status_label ? `${s.name} – ${s.status_label}` : s.name;
   return s;
 }
 

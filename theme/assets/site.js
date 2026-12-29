@@ -1,12 +1,12 @@
 // The site works without this file. It adds three small conveniences.
 
-// 1. On the home page, skip meetings that have passed since the site was last published.
+// 1. On a club's page, skip meetings that have passed since the site was last published.
 const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles" }).format(new Date());
 const none = document.querySelector("[data-none]");
 if (none) {
   const meetings = [...none.parentElement.querySelectorAll("[data-date]")];
-  const next = meetings.find((m) => m.dataset.date >= today) ?? none;
-  for (const m of [...meetings, none]) m.hidden = m !== next;
+  for (const m of meetings) m.hidden = m.dataset.date < today;
+  none.hidden = meetings.some((m) => !m.hidden);
 }
 
 // 2. Show a print button on the templates.

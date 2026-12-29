@@ -1,30 +1,16 @@
 ---
 layout: base.njk
 ---
-{% macro details(m) %}
-<dl class="facts">
-<div><dt>Date</dt><dd>{% if m.date %}{{ m.date | niceDate }}{% else %}{{ club.usual_meeting.day | tba }}{% endif %}</dd></div>
-<div><dt>Time</dt><dd>{{ (m.time or club.usual_meeting.time) | tba }}</dd></div>
-<div><dt>Room</dt><dd>{{ (m.room or club.usual_meeting.room) | tba }}</dd></div>
-{% if m.topic %}<div><dt>Topic</dt><dd>{{ m.topic }}</dd></div>{% endif %}
-</dl>
-{% endmacro %}
 <div class="wrap hero">
 <div class="hero-words">
 <h1>{% for s in club.tagline | sentences %}<span>{{ s }}</span> {% endfor %}</h1>
 <p class="lead">{{ club.description }}</p>
 <p>{{ club.intro }}</p>
-<p class="actions"><a class="button" href="/techniques/">Browse the techniques</a> <a href="/join/">How to join the club</a></p>
-<section class="next" aria-labelledby="next-meeting">
-<h2 id="next-meeting">Next meeting</h2>
-{% for m in upcoming %}<div data-date="{{ m.date }}"{% if not loop.first %} hidden{% endif %}>{{ details(m) }}</div>
-{% endfor %}<div data-none{% if upcoming.length %} hidden{% endif %}>{% if club.usual_meeting.day or club.usual_meeting.time or club.usual_meeting.room %}{{ details({}) }}{% else %}<p>No meetings are scheduled yet. Date, time and room: to be announced.</p>{% endif %}</div>
-<p class="actions"><a href="/meetings/">What a meeting will look like</a></p>
-</section>
+<p class="actions"><a class="button" href="/techniques/">Browse the techniques</a> <a href="/clubs/">Local clubs</a></p>
 </div>
 <section class="hero-house" aria-labelledby="house-title">
 {% include "house.njk" %}
 <h2 id="house-title">Ten techniques, one in each room of the house. Pick one to see how it works.</h2>
 </section>
 </div>
-<section class="wrap purpose" aria-label="About the club"><div class="prose">{{ content | safe }}</div></section>
+<section class="wrap purpose" aria-label="About {{ club.name }}"><div class="prose">{{ content | safe }}</div></section>

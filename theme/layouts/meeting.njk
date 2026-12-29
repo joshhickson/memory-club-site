@@ -1,0 +1,9 @@
+<li data-date="{{ m.date }}"><h3>{{ m.date | niceDate }}</h3>
+<p>Time: {{ (m.time or club.usual_meeting.time) | tba }}</p>
+<p>Room: {{ (m.room or club.usual_meeting.room) | tba }}</p>
+{%- if m.topic %}
+<p>Topic: {{ m.topic }}</p>{% endif %}
+{%- if m.technique or m.slides %}
+<p class="links">
+{%- set t = collections.techniques | bySlug(m.technique) %}{% if t %}<a href="{{ t.url }}">{{ t.data.title }}</a>{% endif %}
+{%- if m.slides %} <a href="{{ m.slides }}">Slides<span class="vh"> for {{ m.date | niceDate }}</span></a>{% endif %}</p>{% endif %}</li>

@@ -2482,6 +2482,17 @@
    "Link": "https://doi.org/10.1007/s10648-025-10040-4",
    "Free copy": "https://link.springer.com/article/10.1007/s10648-025-10040-4",
    "DOI or ISBN": "10.1007/s10648-025-10040-4"
+  },
+  "rayner-2016": {
+   "Short name": "Rayner and others, 2016",
+   "Title": "So Much to Read, So Little Time: How Do We Read, and Can Speed Reading Help?",
+   "Author": "Keith Rayner, Elizabeth R. Schotter, Michael E. J. Masson, Mary C. Potter and Rebecca Treiman",
+   "Year": "2016",
+   "Kind": "review of studies",
+   "Cost": "free",
+   "Link": "https://doi.org/10.1177/1529100615623267",
+   "Free copy": "https://journals.sagepub.com/doi/full/10.1177/1529100615623267",
+   "DOI or ISBN": "10.1177/1529100615623267"
   }
  },
  "methods": {
@@ -3179,6 +3190,11 @@
    "Name": "Build the sentence from its core",
    "Part of": "word-for-word",
    "In one line": "Write the shortest clause that makes sense, then add one piece at a time, writing the whole again each time"
+  },
+  "speed-reading": {
+   "Name": "Reading faster",
+   "Part of": "reading",
+   "In one line": "Timed drills, side vision and quieting the inner voice: what teachers of speed reading advise, and what research says against it"
   }
  },
  "evidence": [
@@ -4504,6 +4520,42 @@
    "Who was tested": "98 and 382 undergraduates, two experiments",
    "Tested when": "2 days",
    "Where in it": "Abstract; Results of both experiments"
+  },
+  {
+   "Method": "speed-reading",
+   "Source": "rayner-2016",
+   "What they found": "Reading faster costs understanding. Doubling or tripling your speed while understanding just as well is unlikely. Skimming is fine when the gist is enough.",
+   "For or against": "against",
+   "Who was tested": "a review of decades of reading studies",
+   "Tested when": "varied",
+   "Where in it": "Abstract"
+  },
+  {
+   "Method": "speed-reading",
+   "Source": "rayner-2016",
+   "What they found": "Trying to silence the inner voice hurt understanding when a text was reasonably hard and readers had to draw conclusions.",
+   "For or against": "against",
+   "Who was tested": "three studies the review cites",
+   "Tested when": "not said in the review",
+   "Where in it": "Increasing Reading Speed and Maintaining Comprehension, Suppressing the inner voice"
+  },
+  {
+   "Method": "speed-reading",
+   "Source": "rayner-2016",
+   "What they found": "Looking back at earlier words supports understanding. Training people to use their side vision did not help them read faster with good understanding.",
+   "For or against": "against",
+   "Who was tested": "studies the review cites",
+   "Tested when": "not said in the review",
+   "Where in it": "Increasing Reading Speed and Maintaining Comprehension, Increasing the perceptual span"
+  },
+  {
+   "Method": "speed-reading",
+   "Source": "rayner-2016",
+   "What they found": "After a speed-reading class, adults went from about 280 to about 400 words a minute, and their understanding scores fell from 81% to 74% (Calef, Pieper and Coffey 1999).",
+   "For or against": "against",
+   "Who was tested": "adults before and after a speed-reading class, and a group who did not take it",
+   "Tested when": "after the class",
+   "Where in it": "Increasing Reading Speed and Maintaining Comprehension, Evaluations of trained speed readers"
   }
  ],
  "parts": {
@@ -6146,17 +6198,17 @@
    "page": "start-here",
    "section": "Summary",
    "kind": "p",
-   "text": "Why memory techniques help with your classes, how they work, and which one fits what you're studying.",
+   "text": "Why memory techniques help, how they work, and which one fits what you're learning.",
    "links": []
   },
   "start-here.top.p1": {
    "page": "start-here",
    "section": "Start Here",
    "kind": "p",
-   "text": "Your classes give you a lot to remember, but you may never have been shown how to remember it. This page explains why it's worth learning, how it works, and which technique fits what you're studying now.",
+   "text": "School and work give you a lot to remember, but you may never have been shown how to remember it. This page explains why it's worth learning, how it works, and which technique fits what you're learning now.",
    "links": [
     {
-     "Covers": "Your classes give you a lot to remember, but you may never have been shown how to remember it.",
+     "Covers": "School and work give you a lot to remember, but you may never have been shown how to remember it.",
      "Claim": "how to do it",
      "Source": "unc-memory",
      "Says": "backs some of it",
@@ -6164,12 +6216,19 @@
      "Direct link": "https://learningcenter.unc.edu/tips-and-tools/enhancing-your-memory/"
     },
     {
-     "Covers": "Your classes give you a lot to remember, but you may never have been shown how to remember it.",
+     "Covers": "School and work give you a lot to remember, but you may never have been shown how to remember it.",
      "Claim": "how to do it",
      "Source": "dunlosky-teachers",
      "Says": "backs some of it",
      "Where in it": "the page",
      "Direct link": "https://www.aft.org/ae/fall2013/dunlosky"
+    },
+    {
+     "Covers": "School and work give you a lot to remember, but you may never have been shown how to remember it.",
+     "Claim": "how to do it",
+     "Source": "make-it-stick",
+     "Says": "backs some of it",
+     "Where in it": "chapter 8, Make It Stick"
     }
    ]
   },
@@ -6177,7 +6236,7 @@
    "page": "start-here",
    "section": "Start Here",
    "kind": "p",
-   "text": "On this page: why it matters · how it works · find your technique · try it on your next test · what it can't do",
+   "text": "On this page: why it matters · how it works · find your technique · try it yourself · what it can't do",
    "links": []
   },
   "start-here.why-it-matters.p1": {
@@ -6567,7 +6626,7 @@
    "page": "start-here",
    "section": "Find your technique",
    "kind": "row",
-   "text": "The main points of an essay or a long topic | Method of loci, also called a memory palace",
+   "text": "The main points of a talk, an essay or a long topic | Method of loci, also called a memory palace",
    "links": [
     {
      "Claim": "how to do it",
@@ -6583,6 +6642,21 @@
      "Says": "backs it",
      "Where in it": "Book III, section 33",
      "Direct link": "http://penelope.uchicago.edu/Thayer/E/Roman/Texts/Rhetorica_ad_Herennium/3*.html#33"
+    },
+    {
+     "Claim": "how to do it",
+     "Method": "palace-speech",
+     "Source": "obrien-2011",
+     "Says": "backs it",
+     "Where in it": "chapter 24"
+    },
+    {
+     "Claim": "how to do it",
+     "Method": "palace-speech",
+     "Source": "kittell-video",
+     "Says": "backs it",
+     "Where in it": "41:29",
+     "Direct link": "https://www.youtube.com/watch?v=cPdqhDxuitM&t=2489s"
     }
    ]
   },
@@ -6676,7 +6750,7 @@
    "page": "start-here",
    "section": "Find your technique",
    "kind": "row",
-   "text": "People's names, in class or in your textbook | Names and faces",
+   "text": "People's names, at work, in class or in a textbook | Names and faces",
    "links": [
     {
      "Claim": "how to do it",
@@ -6706,7 +6780,7 @@
    "page": "start-here",
    "section": "Find your technique",
    "kind": "row",
-   "text": "Anything that will be on a test | Retrieval practice, then spaced review",
+   "text": "Anything you don't want to forget, whether or not there's a test | Retrieval practice, then spaced review",
    "links": [
     {
      "Claim": "it works",
@@ -6730,10 +6804,10 @@
    "page": "start-here",
    "section": "Find your technique",
    "kind": "p",
-   "text": "Not sure? Start with retrieval practice. It works with notes from almost any class, and it's one of the two techniques here with the strongest research behind it. The other is spaced review.",
+   "text": "Not sure? Start with retrieval practice. It works for almost any subject, and it's one of the two techniques here with the strongest research behind it. The other is spaced review.",
    "links": [
     {
-     "Covers": "Start with retrieval practice. It works with notes from almost any class, and it's one of the two techniques here with the strongest research behind it.",
+     "Covers": "Start with retrieval practice. It works for almost any subject, and it's one of the two techniques here with the strongest research behind it.",
      "Claim": "it works",
      "Method": "retrieval-practice",
      "Source": "dunlosky-2013",
@@ -6752,42 +6826,38 @@
     }
    ]
   },
-  "start-here.try-it-on-your-next-test.step1": {
+  "start-here.try-it-yourself.step1": {
    "page": "start-here",
-   "section": "Try it on your next test",
+   "section": "Try it yourself",
    "kind": "step",
-   "text": "Look at what's on your next test. Pick one part you find hard to remember.",
+   "text": "Pick one thing you find hard to remember, such as part of your next test, words in a new language or people's names at work.",
    "links": [
     {
-     "Covers": "Look at what's on your next test.",
-     "Claim": "how to do it",
-     "Method": "plan-dates",
-     "Source": "ucsd-spacing",
-     "Says": "backs it",
-     "Where in it": "the page",
-     "Direct link": "https://psychology.ucsd.edu/undergraduate-program/undergraduate-resources/academic-writing-resources/effective-studying/spaced-practice.html"
-    },
-    {
-     "Covers": "Pick one part you find hard to remember.",
+     "Covers": "Pick one thing you find hard to remember,",
      "Claim": "how to do it",
      "Method": "check-and-fix",
      "Source": "cornell-study",
      "Says": "backs some of it",
      "Where in it": "the page",
      "Direct link": "https://lsc.cornell.edu/how-to-study/studying-for-and-taking-exams/effective-study-strategies/"
+    },
+    {
+     "Covers": "such as part of your next test, words in a new language or people's names at work.",
+     "Claim": "our own work",
+     "Source": "memory-club"
     }
    ]
   },
-  "start-here.try-it-on-your-next-test.step2": {
+  "start-here.try-it-yourself.step2": {
    "page": "start-here",
-   "section": "Try it on your next test",
+   "section": "Try it yourself",
    "kind": "step",
    "text": "Find it in the table above, and read the first example on that technique's page.",
    "links": []
   },
-  "start-here.try-it-on-your-next-test.step3": {
+  "start-here.try-it-yourself.step3": {
    "page": "start-here",
-   "section": "Try it on your next test",
+   "section": "Try it yourself",
    "kind": "step",
    "text": "Use the steps on your own notes. Keep it small, such as one list or one page.",
    "links": [
@@ -6824,9 +6894,9 @@
     }
    ]
   },
-  "start-here.try-it-on-your-next-test.step4": {
+  "start-here.try-it-yourself.step4": {
    "page": "start-here",
-   "section": "Try it on your next test",
+   "section": "Try it yourself",
    "kind": "step",
    "text": "The next day, close your notes and see what you still know. Fix what you missed.",
    "links": [
@@ -6848,11 +6918,11 @@
     }
    ]
   },
-  "start-here.try-it-on-your-next-test.step5": {
+  "start-here.try-it-yourself.step5": {
    "page": "start-here",
-   "section": "Try it on your next test",
+   "section": "Try it yourself",
    "kind": "step",
-   "text": "Pick a few more days to do that again before the test.",
+   "text": "Pick a few more days to do that again.",
    "links": [
     {
      "Claim": "how to do it",
@@ -6864,9 +6934,9 @@
     }
    ]
   },
-  "start-here.try-it-on-your-next-test.p1": {
+  "start-here.try-it-yourself.p1": {
    "page": "start-here",
-   "section": "Try it on your next test",
+   "section": "Try it yourself",
    "kind": "p",
    "text": "Use one technique for a week or so before you add another.",
    "links": [
@@ -36848,7 +36918,7 @@
    "page": "templates/exit-ticket",
    "section": "My review card",
    "kind": "p",
-   "text": "{club and label}. Student-run club.",
+   "text": "{club}. memoryclub.org",
    "links": []
   },
   "link-storyboard.summary": {
@@ -37344,7 +37414,7 @@
    "page": "templates/link-storyboard",
    "section": "Link Storyboard",
    "kind": "p",
-   "text": "{club and label}. Student-run club.",
+   "text": "{club}. memoryclub.org",
    "links": []
   },
   "palace-map.summary": {
@@ -37783,7 +37853,7 @@
    "page": "templates/palace-map",
    "section": "Palace Map",
    "kind": "p",
-   "text": "{club and label}. Student-run club.",
+   "text": "{club}. memoryclub.org",
    "links": []
   },
   "peg-sheet.summary": {
@@ -38425,7 +38495,7 @@
    "page": "templates/peg-sheet",
    "section": "Peg Sheet",
    "kind": "p",
-   "text": "{club and label}. Student-run club.",
+   "text": "{club}. memoryclub.org",
    "links": []
   },
   "retrieval-card.summary": {
@@ -38978,7 +39048,7 @@
    "page": "templates/retrieval-card",
    "section": "Better questions",
    "kind": "p",
-   "text": "{club and label}. Student-run club.",
+   "text": "{club}. memoryclub.org",
    "links": []
   },
   "spacing-tracker.summary": {
@@ -39368,21 +39438,21 @@
    "page": "templates/spacing-tracker",
    "section": "Spacing Tracker",
    "kind": "p",
-   "text": "{club and label}. Student-run club.",
+   "text": "{club}. memoryclub.org",
    "links": []
   },
   "templates.summary": {
    "page": "templates/index",
    "section": "Summary",
    "kind": "p",
-   "text": "Six free worksheets to print, each on one page.",
+   "text": "Five free worksheets to print, each on one page.",
    "links": []
   },
   "templates.top.p1": {
    "page": "templates/index",
    "section": "Templates",
    "kind": "p",
-   "text": "Here are six free worksheets. Each one prints on a single US Letter page in black and white, and has a text version to fill in on a device.",
+   "text": "Here are five free worksheets. Each one prints on a single US Letter page in black and white, and has a text version to fill in on a device.",
    "links": []
   }
  }
