@@ -71,7 +71,7 @@ Our goal is to meet the Web Content Accessibility Guidelines (WCAG) 2.2, Level A
 
 ## Tell us about a problem
 
-We may have missed something. If you find a problem, please tell us. “How to reach the club” below has our contact address, or says so if we don’t have one yet. It helps to include:
+We may have missed something. If you find a problem, please tell us. “How to reach the club” below says how. It helps to include:
 
 - the page or activity
 - what you were trying to do

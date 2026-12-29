@@ -21,7 +21,7 @@ Your instructor's list comes first. Sierra College didn't make or approve these 
 **On a learning day** (about 45 to 60 minutes, which is a guess):
 
 1. **Learn.** Read the day's page. For each rule, say why it makes sense in your own words. If something is new to you, read that topic in any calculus or precalculus book.
-2. **Hide and write.** Cover everything to the right of the question. Write the answer on paper, and when it's true. Then check. If you missed one, mark it and try again until you get it right once today.
+2. **Hide and write.** Cover everything to the right of the question. On a phone, the answers are already hidden: tap “Show the answer” to check. Write the answer on paper, and when it's true. Then check. If you missed one, mark it and try again until you get it right once today.
 3. **Work it out.** Do the same with the second table. You don't memorize these. If one feels too slow, memorize it.
 4. **Read the “just understand” facts,** on the days that have them. You don't test yourself on these. Say what each one means.
 5. **Practice.** Do that day's problems.
@@ -108,16 +108,16 @@ New to this? Read [College Algebra 2e, section 1.2](https://openstax.org/books/c
 
 | Question | Answer | When it's true | Why, and what to watch for |
 |---|---|---|---|
-| Multiply two powers with the same base | $b^xb^y=b^{x+y}$ | $b>0$ | $2^3\cdot2^2$ is three 2s times two 2s. That is five 2s, or $2^5$.<br>**Watch out:** Add the exponents. Don't multiply them. |
-| A negative exponent | $b^{-y}=\dfrac1{b^y}$ | $b>0$ | Each step down divides by 2: $2^2=4$, $2^1=2$, $2^0=1$, $2^{-1}=\frac12$.<br>**Watch out:** It means “one over”, not a negative number. |
-| A power raised to a power | $(b^x)^y=b^{xy}$ | $b>0$ | $(2^3)^2$ is $2^3\cdot2^3$. That is two groups of three 2s, or $2^6$.<br>**Watch out:** Multiply the exponents. Don't add them. |
+| Multiply two powers with the same base <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $b^xb^y=b^{x+y}$ | $b>0$ | $2^3\cdot2^2$ is three 2s times two 2s. That is five 2s, or $2^5$.<br>**Watch out:** Add the exponents. Don't multiply them. |
+| A negative exponent <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $b^{-y}=\dfrac1{b^y}$ | $b>0$ | Each step down divides by 2: $2^2=4$, $2^1=2$, $2^0=1$, $2^{-1}=\frac12$.<br>**Watch out:** It means “one over”, not a negative number. |
+| A power raised to a power <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $(b^x)^y=b^{xy}$ | $b>0$ | $(2^3)^2$ is $2^3\cdot2^3$. That is two groups of three 2s, or $2^6$.<br>**Watch out:** Multiply the exponents. Don't add them. |
 
 ### Day 1: work out these 2
 
 | Try this | You should get | When it's true | Watch out |
 |---|---|---|---|
-| $\dfrac{b^x}{b^y}$: dividing by $b^y$ is multiplying by $b^{-y}$ | $b^{x-y}$ | $b>0$ | Subtract the exponents. Don't divide them. |
-| $b^0$: use $b^0\cdot b^x=b^{0+x}=b^x$ | $1$ | $b>0$ | Not 0. |
+| $\dfrac{b^x}{b^y}$: dividing by $b^y$ is multiplying by $b^{-y}$ <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $b^{x-y}$ | $b>0$ | Subtract the exponents. Don't divide them. |
+| $b^0$: use $b^0\cdot b^x=b^{0+x}=b^x$ <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $1$ | $b>0$ | Not 0. |
 
 ### Day 1: just understand these 2
 
@@ -161,22 +161,22 @@ New to this? Read Calculus Volume 1, [section 1.5](https://openstax.org/books/ca
 
 | Question | Answer | When it's true | Why, and what to watch for |
 |---|---|---|---|
-| What does $y=\log_b x$ mean? | $b^y=x$ | $b>0$, $b\ne1$, $x>0$ | $\log_28=3$ and $2^3=8$ say the same thing.<br>**Watch out:** The log is the exponent $y$, not $x$. |
-| Log of a product | $\log_b(xy)=\log_bx+\log_by$ | $b>0$, $b\ne1$; $x,y>0$ | Logs are exponents, and multiplying adds exponents. $\log_2(4\cdot8)=2+3$.<br>**Watch out:** Nothing simple happens to $\log_b(x+y)$. |
-| Log of a power | $\log_b(x^z)=z\log_bx$ | $b>0$, $b\ne1$; $x>0$ | $\log_2(4\cdot4\cdot4)=2+2+2$, which is $3\log_24$.<br>**Watch out:** The power must be on the $x$, not on the whole log. |
-| Change a log to natural logs | $\log_bx=\dfrac{\ln x}{\ln b}$ | $b>0$, $b\ne1$; $x>0$ | Start with $b^y=x$. Take $\ln$ of both sides: $y\ln b=\ln x$. Then divide.<br>**Watch out:** The base goes on the bottom. |
+| What does $y=\log_b x$ mean? <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $b^y=x$ | $b>0$, $b\ne1$, $x>0$ | $\log_28=3$ and $2^3=8$ say the same thing.<br>**Watch out:** The log is the exponent $y$, not $x$. |
+| Log of a product <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\log_b(xy)=\log_bx+\log_by$ | $b>0$, $b\ne1$; $x,y>0$ | Logs are exponents, and multiplying adds exponents. $\log_2(4\cdot8)=2+3$.<br>**Watch out:** Nothing simple happens to $\log_b(x+y)$. |
+| Log of a power <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\log_b(x^z)=z\log_bx$ | $b>0$, $b\ne1$; $x>0$ | $\log_2(4\cdot4\cdot4)=2+2+2$, which is $3\log_24$.<br>**Watch out:** The power must be on the $x$, not on the whole log. |
+| Change a log to natural logs <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\log_bx=\dfrac{\ln x}{\ln b}$ | $b>0$, $b\ne1$; $x>0$ | Start with $b^y=x$. Take $\ln$ of both sides: $y\ln b=\ln x$. Then divide.<br>**Watch out:** The base goes on the bottom. |
 
 ### Day 2: work out these 7
 
 | Try this | You should get | When it's true | Watch out |
 |---|---|---|---|
-| $b^{\log_bx}$: raise $b$ to the power that gives $x$ | $x$ | $b>0$, $b\ne1$; $x>0$ | Not for $x\le0$. |
-| $\log_b(b^x)$: what power of $b$ gives $b^x$? | $x$ | $b>0$, $b\ne1$; any $x$ | Here $x$ can be negative. |
-| $\log_b\dfrac xy$: write $\frac xy$ as $x\cdot y^{-1}$ | $\log_bx-\log_by$ | $b>0$, $b\ne1$; $x,y>0$ | Not $\frac{\log_bx}{\log_by}$. |
-| $\log_b\dfrac1y$: write $\frac1y$ as $y^{-1}$ | $-\log_by$ | $b>0$, $b\ne1$; $y>0$ | Not $\frac1{\log_by}$. |
-| $\log_bb$: what power of $b$ gives $b$? | $1$ | $b>0$, $b\ne1$ | So $\ln e=1$. |
-| $\log_b1$: what power of $b$ gives 1? | $0$ | $b>0$, $b\ne1$ | So $\ln1=0$. |
-| $b^x$ with base $e$: write $b$ as $e^{\ln b}$ | $e^{x\ln b}$ | $b>0$, $b\ne1$; any $x$ | Not $e^{b\ln x}$. |
+| $b^{\log_bx}$: raise $b$ to the power that gives $x$ <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $x$ | $b>0$, $b\ne1$; $x>0$ | Not for $x\le0$. |
+| $\log_b(b^x)$: what power of $b$ gives $b^x$? <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $x$ | $b>0$, $b\ne1$; any $x$ | Here $x$ can be negative. |
+| $\log_b\dfrac xy$: write $\frac xy$ as $x\cdot y^{-1}$ <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\log_bx-\log_by$ | $b>0$, $b\ne1$; $x,y>0$ | Not $\frac{\log_bx}{\log_by}$. |
+| $\log_b\dfrac1y$: write $\frac1y$ as $y^{-1}$ <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $-\log_by$ | $b>0$, $b\ne1$; $y>0$ | Not $\frac1{\log_by}$. |
+| $\log_bb$: what power of $b$ gives $b$? <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $1$ | $b>0$, $b\ne1$ | So $\ln e=1$. |
+| $\log_b1$: what power of $b$ gives 1? <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $0$ | $b>0$, $b\ne1$ | So $\ln1=0$. |
+| $b^x$ with base $e$: write $b$ as $e^{\ln b}$ <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $e^{x\ln b}$ | $b>0$, $b\ne1$; any $x$ | Not $e^{b\ln x}$. |
 
 ### Day 2: just understand these 2
 
@@ -216,20 +216,20 @@ New to this? Read Calculus Volume 1, [section 1.3](https://openstax.org/books/ca
 
 | Question | Answer | When it's true | Why, and what to watch for |
 |---|---|---|---|
-| Degrees to radians: 180, 30, 45, 60, 90 | $\begin{gathered}180^\circ=\pi\\30^\circ=\tfrac\pi6,\ 45^\circ=\tfrac\pi4\\60^\circ=\tfrac\pi3,\ 90^\circ=\tfrac\pi2\end{gathered}$ | Always | A half turn is $\pi$. $30^\circ$ is a sixth of $180^\circ$, so it is $\frac\pi6$.<br>**Watch out:** The smaller angle has the bigger bottom number. |
-| Sine and cosine of the angle at the point $(x,y)$ | $\cos\theta=x,\quad\sin\theta=y$ | Circle of radius 1 | Cosine is how far across. Sine is how far up.<br>**Watch out:** Cosine comes first, like $x$. |
-| Point at $\frac\pi6$ | $\left(\tfrac{\sqrt3}2,\tfrac12\right)$ | Circle of radius 1 | $30^\circ$ is a low angle, so the point is far across and not far up.<br>**Watch out:** Wide and low. Don't swap it with $\frac\pi3$. |
-| Point at $\frac\pi4$ | $\left(\tfrac{\sqrt2}2,\tfrac{\sqrt2}2\right)$ | Circle of radius 1 | $45^\circ$ is halfway, so across and up are equal.<br>**Watch out:** Not $\frac12$. |
-| Point at $\frac\pi3$ | $\left(\tfrac12,\tfrac{\sqrt3}2\right)$ | Circle of radius 1 | $60^\circ$ is a steep angle. It is the $\frac\pi6$ point with the numbers swapped.<br>**Watch out:** Narrow and tall. |
+| Degrees to radians: 180, 30, 45, 60, 90 <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\begin{gathered}180^\circ=\pi\\30^\circ=\tfrac\pi6,\ 45^\circ=\tfrac\pi4\\60^\circ=\tfrac\pi3,\ 90^\circ=\tfrac\pi2\end{gathered}$ | Always | A half turn is $\pi$. $30^\circ$ is a sixth of $180^\circ$, so it is $\frac\pi6$.<br>**Watch out:** The smaller angle has the bigger bottom number. |
+| Sine and cosine of the angle at the point $(x,y)$ <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\cos\theta=x,\quad\sin\theta=y$ | Circle of radius 1 | Cosine is how far across. Sine is how far up.<br>**Watch out:** Cosine comes first, like $x$. |
+| Point at $\frac\pi6$ <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\left(\tfrac{\sqrt3}2,\tfrac12\right)$ | Circle of radius 1 | $30^\circ$ is a low angle, so the point is far across and not far up.<br>**Watch out:** Wide and low. Don't swap it with $\frac\pi3$. |
+| Point at $\frac\pi4$ <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\left(\tfrac{\sqrt2}2,\tfrac{\sqrt2}2\right)$ | Circle of radius 1 | $45^\circ$ is halfway, so across and up are equal.<br>**Watch out:** Not $\frac12$. |
+| Point at $\frac\pi3$ <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\left(\tfrac12,\tfrac{\sqrt3}2\right)$ | Circle of radius 1 | $60^\circ$ is a steep angle. It is the $\frac\pi6$ point with the numbers swapped.<br>**Watch out:** Narrow and tall. |
 
 ### Day 3: work out these 4
 
 | Try this | You should get | When it's true | Watch out |
 |---|---|---|---|
-| Points at $0$, $\frac\pi2$, $\pi$, $\frac{3\pi}2$: where the circle crosses the axes | $\begin{gathered}(1,0),\ (0,1)\\(-1,0),\ (0,-1)\end{gathered}$ | Circle of radius 1 | Right, top, left, bottom. |
-| Points at $\frac{2\pi}3$, $\frac{3\pi}4$, $\frac{5\pi}6$: the points for $\frac\pi3$, $\frac\pi4$, $\frac\pi6$, moved to the upper left | $\begin{gathered}\left(-\tfrac12,\tfrac{\sqrt3}2\right)\\\left(-\tfrac{\sqrt2}2,\tfrac{\sqrt2}2\right)\\\left(-\tfrac{\sqrt3}2,\tfrac12\right)\end{gathered}$ | Circle of radius 1 | Only $x$ is negative. |
-| Points at $\frac{7\pi}6$, $\frac{5\pi}4$, $\frac{4\pi}3$: the points for $\frac\pi6$, $\frac\pi4$, $\frac\pi3$, moved to the lower left | $\begin{gathered}\left(-\tfrac{\sqrt3}2,-\tfrac12\right)\\\left(-\tfrac{\sqrt2}2,-\tfrac{\sqrt2}2\right)\\\left(-\tfrac12,-\tfrac{\sqrt3}2\right)\end{gathered}$ | Circle of radius 1 | Both are negative. |
-| Points at $\frac{5\pi}3$, $\frac{7\pi}4$, $\frac{11\pi}6$: the points for $\frac\pi3$, $\frac\pi4$, $\frac\pi6$, moved to the lower right | $\begin{gathered}\left(\tfrac12,-\tfrac{\sqrt3}2\right)\\\left(\tfrac{\sqrt2}2,-\tfrac{\sqrt2}2\right)\\\left(\tfrac{\sqrt3}2,-\tfrac12\right)\end{gathered}$ | Circle of radius 1 | Only $y$ is negative. |
+| Points at $0$, $\frac\pi2$, $\pi$, $\frac{3\pi}2$: where the circle crosses the axes <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\begin{gathered}(1,0),\ (0,1)\\(-1,0),\ (0,-1)\end{gathered}$ | Circle of radius 1 | Right, top, left, bottom. |
+| Points at $\frac{2\pi}3$, $\frac{3\pi}4$, $\frac{5\pi}6$: the points for $\frac\pi3$, $\frac\pi4$, $\frac\pi6$, moved to the upper left <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\begin{gathered}\left(-\tfrac12,\tfrac{\sqrt3}2\right)\\\left(-\tfrac{\sqrt2}2,\tfrac{\sqrt2}2\right)\\\left(-\tfrac{\sqrt3}2,\tfrac12\right)\end{gathered}$ | Circle of radius 1 | Only $x$ is negative. |
+| Points at $\frac{7\pi}6$, $\frac{5\pi}4$, $\frac{4\pi}3$: the points for $\frac\pi6$, $\frac\pi4$, $\frac\pi3$, moved to the lower left <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\begin{gathered}\left(-\tfrac{\sqrt3}2,-\tfrac12\right)\\\left(-\tfrac{\sqrt2}2,-\tfrac{\sqrt2}2\right)\\\left(-\tfrac12,-\tfrac{\sqrt3}2\right)\end{gathered}$ | Circle of radius 1 | Both are negative. |
+| Points at $\frac{5\pi}3$, $\frac{7\pi}4$, $\frac{11\pi}6$: the points for $\frac\pi3$, $\frac\pi4$, $\frac\pi6$, moved to the lower right <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\begin{gathered}\left(\tfrac12,-\tfrac{\sqrt3}2\right)\\\left(\tfrac{\sqrt2}2,-\tfrac{\sqrt2}2\right)\\\left(\tfrac{\sqrt3}2,-\tfrac12\right)\end{gathered}$ | Circle of radius 1 | Only $y$ is negative. |
 
 ### Day 3: the circle
 
@@ -270,21 +270,21 @@ New to this? Read Calculus Volume 1, [section 1.3](https://openstax.org/books/ca
 
 | Question | Answer | When it's true | Why, and what to watch for |
 |---|---|---|---|
-| Sine, cosine and tangent in a right triangle | $\begin{gathered}\sin\theta=\tfrac{\text{opp}}{\text{hyp}},\ \cos\theta=\tfrac{\text{adj}}{\text{hyp}}\\\tan\theta=\tfrac{\text{opp}}{\text{adj}}\end{gathered}$ | Right triangle | These are names for the ratios. “SOH-CAH-TOA” spells them.<br>**Watch out:** “Opposite” means across from the angle. |
-| $\tan\theta$ from sine and cosine | $\tan\theta=\dfrac{\sin\theta}{\cos\theta}$ | $\cos\theta\ne0$ | Divide $\frac{\text{opp}}{\text{hyp}}$ by $\frac{\text{adj}}{\text{hyp}}$. The hyp cancels and leaves $\frac{\text{opp}}{\text{adj}}$.<br>**Watch out:** Sine is on top. |
-| $\cot\theta$ from sine and cosine | $\cot\theta=\dfrac{\cos\theta}{\sin\theta}$ | $\sin\theta\ne0$ | Cotangent is tangent turned over, when $\tan\theta$ has a value and isn't 0.<br>**Watch out:** Cosine is on top. |
-| $\csc\theta$ | $\csc\theta=\dfrac1{\sin\theta}$ | $\sin\theta\ne0$ | This is a name for “one over sine”.<br>**Watch out:** Cosecant goes with sine, not cosine. |
-| $\sec\theta$ | $\sec\theta=\dfrac1{\cos\theta}$ | $\cos\theta\ne0$ | This is a name for “one over cosine”.<br>**Watch out:** Secant goes with cosine, not sine. |
-| The main trig identity | $\sin^2\theta+\cos^2\theta=1$ | Always | On the unit circle, across and up make a right triangle with longest side 1. Use $a^2+b^2=c^2$.<br>**Watch out:** Don't forget the squares. $\sin^2\theta$ means $(\sin\theta)^2$. |
+| Sine, cosine and tangent in a right triangle <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\begin{gathered}\sin\theta=\tfrac{\text{opp}}{\text{hyp}},\ \cos\theta=\tfrac{\text{adj}}{\text{hyp}}\\\tan\theta=\tfrac{\text{opp}}{\text{adj}}\end{gathered}$ | Right triangle | These are names for the ratios. “SOH-CAH-TOA” spells them.<br>**Watch out:** “Opposite” means across from the angle. |
+| $\tan\theta$ from sine and cosine <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\tan\theta=\dfrac{\sin\theta}{\cos\theta}$ | $\cos\theta\ne0$ | Divide $\frac{\text{opp}}{\text{hyp}}$ by $\frac{\text{adj}}{\text{hyp}}$. The hyp cancels and leaves $\frac{\text{opp}}{\text{adj}}$.<br>**Watch out:** Sine is on top. |
+| $\cot\theta$ from sine and cosine <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\cot\theta=\dfrac{\cos\theta}{\sin\theta}$ | $\sin\theta\ne0$ | Cotangent is tangent turned over, when $\tan\theta$ has a value and isn't 0.<br>**Watch out:** Cosine is on top. |
+| $\csc\theta$ <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\csc\theta=\dfrac1{\sin\theta}$ | $\sin\theta\ne0$ | This is a name for “one over sine”.<br>**Watch out:** Cosecant goes with sine, not cosine. |
+| $\sec\theta$ <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\sec\theta=\dfrac1{\cos\theta}$ | $\cos\theta\ne0$ | This is a name for “one over cosine”.<br>**Watch out:** Secant goes with cosine, not sine. |
+| The main trig identity <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\sin^2\theta+\cos^2\theta=1$ | Always | On the unit circle, across and up make a right triangle with longest side 1. Use $a^2+b^2=c^2$.<br>**Watch out:** Don't forget the squares. $\sin^2\theta$ means $(\sin\theta)^2$. |
 
 ### Day 4: work out these 4
 
 | Try this | You should get | When it's true | Watch out |
 |---|---|---|---|
-| $\csc\theta$, $\sec\theta$ and $\cot\theta$ in a right triangle: flip the three ratios | $\tfrac{\text{hyp}}{\text{opp}},\ \tfrac{\text{hyp}}{\text{adj}},\ \tfrac{\text{adj}}{\text{opp}}$ | Right triangle | Secant flips cosine. |
-| All six for a point $(x,y)$ on a circle of radius $r$: divide $x$ and $y$ by $r$ | $\begin{gathered}\sin\theta=\tfrac yr,\ \cos\theta=\tfrac xr\\\tan\theta=\tfrac yx,\ \cot\theta=\tfrac xy\\\sec\theta=\tfrac rx,\ \csc\theta=\tfrac ry\end{gathered}$ | Nothing on the bottom is 0 | Keep the signs of $x$ and $y$. |
-| $1+\cot^2\theta$: divide the main identity by $\sin^2\theta$ | $\csc^2\theta$ | $\sin\theta\ne0$ | Cot goes with csc. |
-| $\tan^2\theta+1$: divide the main identity by $\cos^2\theta$ | $\sec^2\theta$ | $\cos\theta\ne0$ | Tan goes with sec. |
+| $\csc\theta$, $\sec\theta$ and $\cot\theta$ in a right triangle: flip the three ratios <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\tfrac{\text{hyp}}{\text{opp}},\ \tfrac{\text{hyp}}{\text{adj}},\ \tfrac{\text{adj}}{\text{opp}}$ | Right triangle | Secant flips cosine. |
+| All six for a point $(x,y)$ on a circle of radius $r$: divide $x$ and $y$ by $r$ <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\begin{gathered}\sin\theta=\tfrac yr,\ \cos\theta=\tfrac xr\\\tan\theta=\tfrac yx,\ \cot\theta=\tfrac xy\\\sec\theta=\tfrac rx,\ \csc\theta=\tfrac ry\end{gathered}$ | Nothing on the bottom is 0 | Keep the signs of $x$ and $y$. |
+| $1+\cot^2\theta$: divide the main identity by $\sin^2\theta$ <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\csc^2\theta$ | $\sin\theta\ne0$ | Cot goes with csc. |
+| $\tan^2\theta+1$: divide the main identity by $\cos^2\theta$ <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\sec^2\theta$ | $\cos\theta\ne0$ | Tan goes with sec. |
 
 ### Day 4: practice
 
@@ -319,20 +319,20 @@ New to this? Read Calculus Volume 1, [section 1.3](https://openstax.org/books/ca
 
 | Question | Answer | When it's true | Why, and what to watch for |
 |---|---|---|---|
-| Sine of a sum | $\begin{aligned}\sin(x+h)={}&\sin x\cos h\\&+\cos x\sin h\end{aligned}$ | Always | The proof needs a drawing, so here's a quick check instead. With $h=0$: $\sin x\cdot1+\cos x\cdot0=\sin x$.<br>**Watch out:** Sine mixes the two and keeps the plus. |
-| Cosine of a sum | $\begin{aligned}\cos(x+h)={}&\cos x\cos h\\&-\sin x\sin h\end{aligned}$ | Always | A quick check with $60^\circ+30^\circ$: $\frac12\cdot\frac{\sqrt3}2-\frac{\sqrt3}2\cdot\frac12=0$, and $\cos90^\circ=0$.<br>**Watch out:** Cosine flips the plus to a minus. |
-| What does $y=\sin^{-1}x$ mean, and what is its range? | $\begin{gathered}\sin y=x\\-\tfrac\pi2\le y\le\tfrac\pi2\end{gathered}$ | $-1\le x\le1$ | The right half of the circle has every height exactly once.<br>**Watch out:** It isn't $1/\sin x$. |
-| What does $y=\cos^{-1}x$ mean, and what is its range? | $\begin{gathered}\cos y=x\\0\le y\le\pi\end{gathered}$ | $-1\le x\le1$ | The top half of the circle has every across value exactly once.<br>**Watch out:** The answer is never negative. |
-| What does $y=\tan^{-1}x$ mean, and what is its range? | $\begin{gathered}\tan y=x\\-\tfrac\pi2<y<\tfrac\pi2\end{gathered}$ | Any $x$ | The right half again, without its two ends. Cosine is 0 there, so tangent has no value.<br>**Watch out:** It never reaches $\pm\frac\pi2$. |
+| Sine of a sum <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\begin{aligned}\sin(x+h)={}&\sin x\cos h\\&+\cos x\sin h\end{aligned}$ | Always | The proof needs a drawing, so here's a quick check instead. With $h=0$: $\sin x\cdot1+\cos x\cdot0=\sin x$.<br>**Watch out:** Sine mixes the two and keeps the plus. |
+| Cosine of a sum <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\begin{aligned}\cos(x+h)={}&\cos x\cos h\\&-\sin x\sin h\end{aligned}$ | Always | A quick check with $60^\circ+30^\circ$: $\frac12\cdot\frac{\sqrt3}2-\frac{\sqrt3}2\cdot\frac12=0$, and $\cos90^\circ=0$.<br>**Watch out:** Cosine flips the plus to a minus. |
+| What does $y=\sin^{-1}x$ mean, and what is its range? <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\begin{gathered}\sin y=x\\-\tfrac\pi2\le y\le\tfrac\pi2\end{gathered}$ | $-1\le x\le1$ | The right half of the circle has every height exactly once.<br>**Watch out:** It isn't $1/\sin x$. |
+| What does $y=\cos^{-1}x$ mean, and what is its range? <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\begin{gathered}\cos y=x\\0\le y\le\pi\end{gathered}$ | $-1\le x\le1$ | The top half of the circle has every across value exactly once.<br>**Watch out:** The answer is never negative. |
+| What does $y=\tan^{-1}x$ mean, and what is its range? <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\begin{gathered}\tan y=x\\-\tfrac\pi2<y<\tfrac\pi2\end{gathered}$ | Any $x$ | The right half again, without its two ends. Cosine is 0 there, so tangent has no value.<br>**Watch out:** It never reaches $\pm\frac\pi2$. |
 
 ### Day 5: work out these 4
 
 | Try this | You should get | When it's true | Watch out |
 |---|---|---|---|
-| $\sin2\theta$: put $\theta$ in both places in the sine sum formula | $2\sin\theta\cos\theta$ | Always | Not $2\sin\theta$. |
-| $\cos2\theta$: put $\theta$ in both places in the cosine sum formula | $\cos^2\theta-\sin^2\theta$ | Always | A plus sign would give 1. |
-| $\cos^2\theta$ from $\cos2\theta$: in the line above, change $\sin^2\theta$ to $1-\cos^2\theta$ and solve | $\dfrac{1+\cos2\theta}2$ | Always | Cosine gets the plus. |
-| $\sin^2\theta$ from $\cos2\theta$: change $\cos^2\theta$ to $1-\sin^2\theta$ and solve | $\dfrac{1-\cos2\theta}2$ | Always | Sine gets the minus. |
+| $\sin2\theta$: put $\theta$ in both places in the sine sum formula <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $2\sin\theta\cos\theta$ | Always | Not $2\sin\theta$. |
+| $\cos2\theta$: put $\theta$ in both places in the cosine sum formula <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\cos^2\theta-\sin^2\theta$ | Always | A plus sign would give 1. |
+| $\cos^2\theta$ from $\cos2\theta$: in the line above, change $\sin^2\theta$ to $1-\cos^2\theta$ and solve <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\dfrac{1+\cos2\theta}2$ | Always | Cosine gets the plus. |
+| $\sin^2\theta$ from $\cos2\theta$: change $\cos^2\theta$ to $1-\sin^2\theta$ and solve <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\dfrac{1-\cos2\theta}2$ | Always | Sine gets the minus. |
 
 ### Day 5: just understand these 3
 
@@ -375,18 +375,18 @@ New to this? Read Calculus Volume 1, [section 3.3](https://openstax.org/books/ca
 
 | Question | Answer | When it's true | Why, and what to watch for |
 |---|---|---|---|
-| Derivative of $x^n$ | $nx^{n-1}$ | $n$ a constant, where $x^{n-1}$ is defined | A square with side $x$ has area $x^2$. When it grows, it grows along two sides of length $x$. That is $2x$.<br>**Watch out:** Not for $e^x$ or $2^x$, where $x$ is the exponent. |
-| Derivative of $e^x$ | $e^x$ | Always | $e$ is the special base where the graph's slope always equals its height.<br>**Watch out:** It doesn't change. Not $xe^{x-1}$. |
-| Derivative of $f\cdot g$ (Product Rule) | $f'g+fg'$ | Both have derivatives | A rectangle with sides $f$ and $g$ grows along both sides. One strip is $f'g$, the other is $fg'$.<br>**Watch out:** Not $f'g'$. |
-| Derivative of $\dfrac fg$ (Quotient Rule) | $\dfrac{gf'-fg'}{g^2}$ | Both have derivatives; $g\ne0$ | Call the fraction $q$. Then $f=qg$. Use the Product Rule, then solve for $q'$. The steps come after the tables.<br>**Watch out:** The order matters: “low d-high minus high d-low, over low squared.” Low is the bottom, and “d” means derivative of. |
-| Derivative of $f(g(x))$ (Chain Rule) | $f'(g(x))\cdot g'(x)$ | Both have derivatives | Rates multiply. If $g$ grows 3 times as fast as $x$, and $f$ grows 2 times as fast as $g$, then $f$ grows 6 times as fast as $x$.<br>**Watch out:** Don't forget to multiply by the derivative of the inside. |
+| Derivative of $x^n$ <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $nx^{n-1}$ | $n$ a constant, where $x^{n-1}$ is defined | A square with side $x$ has area $x^2$. When it grows, it grows along two sides of length $x$. That is $2x$.<br>**Watch out:** Not for $e^x$ or $2^x$, where $x$ is the exponent. |
+| Derivative of $e^x$ <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $e^x$ | Always | $e$ is the special base where the graph's slope always equals its height.<br>**Watch out:** It doesn't change. Not $xe^{x-1}$. |
+| Derivative of $f\cdot g$ (Product Rule) <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $f'g+fg'$ | Both have derivatives | A rectangle with sides $f$ and $g$ grows along both sides. One strip is $f'g$, the other is $fg'$.<br>**Watch out:** Not $f'g'$. |
+| Derivative of $\dfrac fg$ (Quotient Rule) <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\dfrac{gf'-fg'}{g^2}$ | Both have derivatives; $g\ne0$ | Call the fraction $q$. Then $f=qg$. Use the Product Rule, then solve for $q'$. The steps come after the tables.<br>**Watch out:** The order matters: “low d-high minus high d-low, over low squared.” Low is the bottom, and “d” means derivative of. |
+| Derivative of $f(g(x))$ (Chain Rule) <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $f'(g(x))\cdot g'(x)$ | Both have derivatives | Rates multiply. If $g$ grows 3 times as fast as $x$, and $f$ grows 2 times as fast as $g$, then $f$ grows 6 times as fast as $x$.<br>**Watch out:** Don't forget to multiply by the derivative of the inside. |
 
 ### Day 6: work out these 2
 
 | Try this | You should get | When it's true | Watch out |
 |---|---|---|---|
-| Derivative of a constant $c$: its graph is a flat line. What is the slope? | $0$ | $c$ a constant | Also for $2^8$ or $e^{10}$, which are just numbers. |
-| Derivative of $(g(x))^p$: Power Rule outside, then Chain Rule | $p(g(x))^{p-1}g'(x)$ | $g$ has a derivative, and $(g(x))^{p-1}$ is defined | Don't leave off $g'(x)$. |
+| Derivative of a constant $c$: its graph is a flat line. What is the slope? <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $0$ | $c$ a constant | Also for $2^8$ or $e^{10}$, which are just numbers. |
+| Derivative of $(g(x))^p$: Power Rule outside, then Chain Rule <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $p(g(x))^{p-1}g'(x)$ | $g$ has a derivative, and $(g(x))^{p-1}$ is defined | Don't leave off $g'(x)$. |
 
 ### Rebuild the Quotient Rule
 
@@ -440,22 +440,22 @@ New to this? Read Calculus Volume 1, [section 3.5](https://openstax.org/books/ca
 
 | Question | Answer | When it's true | Why, and what to watch for |
 |---|---|---|---|
-| Derivative of $\sin x$ | $\cos x$ | Radians | At 0, sine climbs with slope 1, and $\cos0=1$. At its top, $\frac\pi2$, sine is flat, and $\cos\frac\pi2=0$.<br>**Watch out:** No minus sign. |
-| Derivative of $\cos x$ | $-\sin x$ | Radians | Cosine starts at its top and goes down, so its slope starts out negative.<br>**Watch out:** This one has a minus sign. |
-| Derivative of $\tan x$ | $\sec^2x$ | Radians; $\cos x\ne0$ | Use the Quotient Rule on $\frac{\sin x}{\cos x}$. The top becomes $\cos^2x+\sin^2x=1$.<br>**Watch out:** Keep the square. |
-| Derivative of $\sec x$ | $\sec x\tan x$ | Radians; $\cos x\ne0$ | Use the Chain Rule on $(\cos x)^{-1}$. You get $\frac{\sin x}{\cos^2x}$.<br>**Watch out:** One of each. |
-| Derivative of $\ln x$ | $\dfrac1x$ | $x>0$ | If $y=\ln x$, then $x=e^y$, which grows $x$ times as fast as $y$. So $y$ grows $\frac1x$ times as fast as $x$.<br>**Watch out:** Not $1/\ln x$. |
-| Derivative of $b^x$ | $b^x\ln b$ | $b>0$, $b\ne1$ | Write $b^x$ as $e^{x\ln b}$. The Chain Rule brings out $\ln b$.<br>**Watch out:** Not $xb^{x-1}$. |
+| Derivative of $\sin x$ <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\cos x$ | Radians | At 0, sine climbs with slope 1, and $\cos0=1$. At its top, $\frac\pi2$, sine is flat, and $\cos\frac\pi2=0$.<br>**Watch out:** No minus sign. |
+| Derivative of $\cos x$ <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $-\sin x$ | Radians | Cosine starts at its top and goes down, so its slope starts out negative.<br>**Watch out:** This one has a minus sign. |
+| Derivative of $\tan x$ <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\sec^2x$ | Radians; $\cos x\ne0$ | Use the Quotient Rule on $\frac{\sin x}{\cos x}$. The top becomes $\cos^2x+\sin^2x=1$.<br>**Watch out:** Keep the square. |
+| Derivative of $\sec x$ <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\sec x\tan x$ | Radians; $\cos x\ne0$ | Use the Chain Rule on $(\cos x)^{-1}$. You get $\frac{\sin x}{\cos^2x}$.<br>**Watch out:** One of each. |
+| Derivative of $\ln x$ <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\dfrac1x$ | $x>0$ | If $y=\ln x$, then $x=e^y$, which grows $x$ times as fast as $y$. So $y$ grows $\frac1x$ times as fast as $x$.<br>**Watch out:** Not $1/\ln x$. |
+| Derivative of $b^x$ <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $b^x\ln b$ | $b>0$, $b\ne1$ | Write $b^x$ as $e^{x\ln b}$. The Chain Rule brings out $\ln b$.<br>**Watch out:** Not $xb^{x-1}$. |
 
 ### Day 7: work out these 5
 
 | Try this | You should get | When it's true | Watch out |
 |---|---|---|---|
-| Derivative of $\cot x$: use the “co-” trick on the $\tan x$ rule | $-\csc^2x$ | Radians; $\sin x\ne0$ | Keep the minus. |
-| Derivative of $\csc x$: use the “co-” trick on the $\sec x$ rule | $-\csc x\cot x$ | Radians; $\sin x\ne0$ | Keep the minus. |
-| Derivative of $\ln\lvert x\rvert$: for negative $x$ it is $\ln(-x)$. Use the Chain Rule | $\dfrac1x$ | $x\ne0$ | Not $\frac1{\lvert x\rvert}$. |
-| Derivative of $\ln\lvert u(x)\rvert$: the rule above, then the Chain Rule | $\dfrac{u'(x)}{u(x)}$ | $u$ has a derivative; $u(x)\ne0$ | Don't forget the top. |
-| Derivative of $\log_bx$, and of $\log_b\lvert x\rvert$: write it as $\frac{\ln x}{\ln b}$ first | $\dfrac1{x\ln b}$ | $b>0$, $b\ne1$; $x>0$, or $x\ne0$ with $\lvert x\rvert$ | $\ln b$ goes on the bottom. |
+| Derivative of $\cot x$: use the “co-” trick on the $\tan x$ rule <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $-\csc^2x$ | Radians; $\sin x\ne0$ | Keep the minus. |
+| Derivative of $\csc x$: use the “co-” trick on the $\sec x$ rule <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $-\csc x\cot x$ | Radians; $\sin x\ne0$ | Keep the minus. |
+| Derivative of $\ln\lvert x\rvert$: for negative $x$ it is $\ln(-x)$. Use the Chain Rule <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\dfrac1x$ | $x\ne0$ | Not $\frac1{\lvert x\rvert}$. |
+| Derivative of $\ln\lvert u(x)\rvert$: the rule above, then the Chain Rule <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\dfrac{u'(x)}{u(x)}$ | $u$ has a derivative; $u(x)\ne0$ | Don't forget the top. |
+| Derivative of $\log_bx$, and of $\log_b\lvert x\rvert$: write it as $\frac{\ln x}{\ln b}$ first <label class="show"><input type="checkbox" autocomplete="off">Show the answer</label> | $\dfrac1{x\ln b}$ | $b>0$, $b\ne1$; $x>0$, or $x\ne0$ with $\lvert x\rvert$ | $\ln b$ goes on the bottom. |
 
 ### Day 7: practice
 
@@ -484,4 +484,4 @@ New to this? Read Calculus Volume 1, [section 3.5](https://openstax.org/books/ca
 
 ## About these sheets
 
-Version 1, December 2026. Made by {club}, a student-run interest group. A computer math program checked every answer, but no class has used the sheets yet. If you find a mistake, [tell us](/student-resources/#ask-for-a-course).
+Version 1, December 2026. Made by {club}, a student-run interest group. A computer math program checked every answer. If you find a mistake, [tell us](/student-resources/#ask-for-a-course).

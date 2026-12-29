@@ -18,7 +18,10 @@ layout: base.njk
 {% if show == "contact" %}
 <div class="prose">
 <h2 id="contact">How to reach the club</h2>
-{% if club.contact_email %}<p>Email <a href="mailto:{{ club.contact_email }}">{{ club.contact_email }}</a>.</p>{% else %}<p>We don’t have a contact address yet. It’s to be announced and will be posted here.</p>{% endif %}
+{% if page.fileSlug == "accessibility" and club.course_request_link %}<p>To report a problem, use our request form. It’s made for course requests, so it also asks for your college and course. It doesn’t ask for your name or email, so we can’t write back.</p>
+<p class="actions"><a class="button" href="{{ club.course_request_link }}">Open the request form</a></p>
+<p>The form opens on Google’s website.</p>
+{% endif %}{% if club.contact_email %}<p>Email <a href="mailto:{{ club.contact_email }}">{{ club.contact_email }}</a>.</p>{% else %}<p>We don’t have a contact address yet. It’s to be announced and will be posted here.</p>{% endif %}
 </div>
 {% endif %}
 </div>

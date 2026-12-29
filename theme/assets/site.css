@@ -75,7 +75,7 @@ svg { display: block; }
 .skip:focus { top: .5rem; }
 
 /* Header and footer */
-.top .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1.5rem; padding-block: 1rem; }
+.top .wrap { position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1.5rem; padding-block: 1rem; }
 .brand { display: flex; align-items: center; gap: .6rem; min-width: 0; flex: 0 1 auto; font: 400 1.2rem/1.15 var(--display); color: var(--heading); text-decoration: none; }
 .brand:hover span { text-decoration: underline; }
 .brand svg { width: 2.9rem; flex: none; }
@@ -102,10 +102,9 @@ svg { display: block; }
 .theme[aria-pressed="true"] .moon, .theme:not([aria-pressed="true"]) .sun { display: none; }
 .theme[hidden] + .menu { margin-left: auto; }
 .menu summary { padding: .35rem .8rem; border: 2px solid var(--text); border-radius: .4rem; cursor: pointer; }
-.menu[open] { flex-basis: 100%; }
-.menu[open] summary { width: fit-content; margin-left: auto; }
-.menu ul { list-style: none; margin: .75rem 0 0; padding: 0; columns: 2; }
-.menu a { padding: .5rem 0; }
+.menu nav { position: absolute; z-index: 1; inset: 100% 0 auto; padding-inline: clamp(1rem, 4vw, 2.5rem); background: var(--paper); }
+.menu ul { list-style: none; margin: 0; padding: 0; columns: 2; }
+.menu a { padding: .5rem 0; white-space: nowrap; }
 .menu [aria-current], .menu .within { font-weight: 650; }
 .foot { margin-top: 4rem; padding-block: 2rem; border-top: 3px solid var(--divider); }
 .foot ul { gap: .25rem 1.5rem; margin-bottom: 1.25rem; }
@@ -122,6 +121,8 @@ svg { display: block; }
   .menu summary { padding-inline: .5rem; }
 }
 @media (max-width: 22rem) { .brand { flex-basis: 100%; } }
+/* The open menu hangs below the header, so its button stays put. This moves the page down by the menu's five lines. */
+@media screen and (max-width: 77.99rem) { .top:has(.menu[open]) { margin-bottom: 13rem; } }
 /* The full menu needs this much room to share a line with the logo and the light/dark button. */
 @media (min-width: 78rem) {
   .nav { display: block; }
@@ -231,6 +232,7 @@ svg { display: block; }
 /* Text pages */
 table { border-collapse: collapse; margin: 0; }
 .table-scroll { overflow-x: auto; margin: 0 0 1.25em; }
+.swipe { display: block; margin-bottom: .3rem; font-size: .95rem; font-weight: 650; }
 .prose th, .prose td { padding: .45rem .8rem .45rem 0; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; }
 .prose th { border-bottom: 3px solid var(--divider); }
 .prose .columns-4 { min-width: 34rem; }
@@ -325,6 +327,7 @@ blockquote > :last-child { margin-bottom: 0; }
 math { font-family: "Cambria Math", "STIX Two Math", "Latin Modern Math", "Noto Sans Math", math; font-size: 1.08em; }
 .keep { white-space: nowrap; }
 .plan :is(th, td) { padding-right: .8rem; }
+.show { display: none; }
 @media screen and (max-width: 40rem) {
   .fact-table, .fact-table :is(tbody, tr, td) { display: block; }
   .fact-table thead { display: none; }
@@ -332,6 +335,15 @@ math { font-family: "Cambria Math", "STIX Two Math", "Latin Modern Math", "Noto 
   .fact-table td { padding: .15rem 0; border: 0; }
   .fact-table td:first-child { font-weight: 650; }
   .fact-table td:not(:first-child)::before { content: attr(data-name) ": "; font-size: .9em; opacity: .85; }
+  /* Answers stay hidden until "Show the answer" is tapped. A browser too old for this shows them all. */
+  @supports selector(:has(*)) {
+    .fact-table tr:has(.show input:not(:checked)) td:not(:first-child) { display: none; }
+    .show { display: block; position: relative; width: fit-content; padding-block: .3rem; color: var(--link); font-weight: 400; cursor: pointer; }
+    .show::before { content: "\25B8 "; content: "\25B8 " / ""; }
+    .show:has(:checked)::before { content: "\25BE "; content: "\25BE " / ""; }
+    .show input { position: absolute; opacity: 0; }
+    .show:has(:focus-visible) { outline: 3px solid var(--text); outline-offset: 3px; border-radius: 2px; }
+  }
 }
 .prose details { margin: 0 0 1.5rem; }
 .prose details summary { width: fit-content; padding-block: .3rem; color: var(--link); cursor: pointer; }
@@ -373,7 +385,7 @@ math { font-family: "Cambria Math", "STIX Two Math", "Latin Modern Math", "Noto 
 @media print {
   :root, :root[data-theme] { --paper: #fff; --text: #000; --heading: #000; --link: #000; --rule: #999; --wall: #000; --divider: #000; --mark: #000; --note: #fff; --quote: #fff; color-scheme: light; }
   html { font-size: 11pt; }
-  .nav, .menu, .theme, .club, .from, .foot nav, .skip, .doors, .button, .sheet-tools, .web-only, .source-mode, .note > button { display: none; }
+  .nav, .menu, .theme, .club, .from, .foot nav, .skip, .doors, .button, .sheet-tools, .web-only, .source-mode, .note > button, .swipe { display: none; }
   .foot { margin-top: 1.5rem; padding-block: .5rem; border-top-width: 1px; }
   .wrap { max-width: none; padding-inline: 0; }
   h2, h3 { break-after: avoid; }
